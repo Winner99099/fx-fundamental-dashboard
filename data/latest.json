@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-11-29T02:40:42.065126+00:00",
+  "generated_at": "2026-11-29T03:38:47.254047+00:00",
   "timezone": "UTC (displayed in SGT)",
   "model": "v8-event-aware-short-term-score",
   "history_window_days": 90,
@@ -30,7 +30,7 @@
   "currencies": [
     {
       "code": "USD",
-      "score": 0.64,
+      "score": 0.66,
       "confidence": "Low",
       "data_status": "Provisional \u00b7 80% model weight covered \u00b7 unemployment latest high-frequency source captured (2026-10) \u00b7 economic-surprise data not connected",
       "country_proxy": "United States",
@@ -43,7 +43,7 @@
       "inflation": 3.737684729064039,
       "inflation_year": 2026,
       "inflation_period": "2026-09",
-      "gdp_growth": 2.065739238,
+      "gdp_growth": 2.290199389,
       "gdp_growth_year": 2026,
       "gdp_growth_period": "2026-Q3",
       "unemployment": 4.1,
@@ -85,19 +85,19 @@
               "value": 3.8108449321217597
             }
           ],
-          "score": -0.82,
+          "score": -1.21,
           "label": "CPI inflation, year-on-year (%)",
           "source": "BLS",
           "url": "https://www.bls.gov/cpi/"
         },
         "gdp_growth": {
-          "value": 2.065739238,
+          "value": 2.290199389,
           "period": "2026-Q3",
           "year": 2026,
           "history": [
             {
               "period": "2026-Q3",
-              "value": 2.065739238
+              "value": 2.290199389
             },
             {
               "period": "2026-Q2",
@@ -120,7 +120,7 @@
               "value": 2.420614103
             }
           ],
-          "score": 0.12,
+          "score": 0.47,
           "label": "Real GDP growth, year-on-year (%)",
           "source": "OECD",
           "url": "https://data-explorer.oecd.org/"
@@ -172,8 +172,8 @@
       "errors": [],
       "score_components": {
         "policy_rate_level": 1.18,
-        "inflation_vs_target": -0.82,
-        "gdp_growth": 0.12,
+        "inflation_vs_target": -1.21,
+        "gdp_growth": 0.47,
         "employment": 1.73,
         "economic_surprises": null
       },
@@ -181,20 +181,20 @@
       "structural_update_note": "Updated: GDP",
       "structural_update_date": "2026-Q3",
       "structural_update_date_basis": "data period",
-      "previous_structural_score": 0.73,
-      "structural_score_delta": -0.09,
-      "fundamental_trend_score": -0.83,
+      "previous_structural_score": 0.64,
+      "structural_score_delta": 0.02,
+      "fundamental_trend_score": 0.83,
       "fundamental_trend_status": "Trend from latest dated GDP, unemployment and inflation-vs-target series",
-      "fundamental_trend_persistence": "Building \u00b7 repeated trend",
-      "fundamental_trend_detail": "gdp growth deteriorating; unemployment improving; inflation deteriorating \u00b7 5/8 recent changes aligned",
+      "fundamental_trend_persistence": "Early \u00b7 needs confirmation",
+      "fundamental_trend_detail": "gdp growth improving; unemployment improving; inflation deteriorating \u00b7 4/8 recent changes aligned",
       "event_score": 5.0,
       "event_surprise_count": 1,
       "event_score_half_life_hours": 36,
       "last_event_surprise_at": "2026-11-24T15:00:00+00:00",
-      "short_term_score": 1.36,
+      "short_term_score": 1.79,
       "short_term_score_components": {
-        "structural": 0.64,
-        "recent_macro_trend": -0.83,
+        "structural": 0.66,
+        "recent_macro_trend": 0.83,
         "verified_event_surprise": 5.0
       },
       "short_term_score_weights": {
@@ -204,9 +204,9 @@
       },
       "short_term_score_status": "Weighted structural + macro trend + verified event surprises; available weights renormalised",
       "momentum_persistence": "Fading",
-      "momentum_persistence_detail": "Latest scored catalyst was 108h ago; event impact decays with a 36h half-life",
+      "momentum_persistence_detail": "Latest scored catalyst was 109h ago; event impact decays with a 36h half-life",
       "momentum_aligned_count": 1,
-      "momentum_latest_age_hours": 107.7,
+      "momentum_latest_age_hours": 108.6,
       "last_release_reference": {
         "title": "Core PCE Price Index m/m",
         "time": "2026-11-25T13:30:00+00:00",
@@ -272,19 +272,19 @@
     },
     {
       "code": "EUR",
-      "score": -1.37,
+      "score": -0.52,
       "confidence": "Low",
       "data_status": "Provisional \u00b7 80% model weight covered \u00b7 unemployment latest high-frequency source captured (2026-09) \u00b7 economic-surprise data not connected",
       "country_proxy": "Euro area",
-      "data_year": 2026,
+      "data_year": 2025,
       "policy_rate": 2.5,
       "policy_rate_display": "2.50%",
       "policy_rate_basis": "ECB deposit facility",
       "policy_rate_as_of": "2026-09-16",
       "policy_rate_source": "https://www.ecb.europa.eu/press/pr/date/2026/html/index.en.html",
-      "inflation": 4.0,
-      "inflation_year": 2026,
-      "inflation_period": "2026-10",
+      "inflation": 1.9,
+      "inflation_year": 2025,
+      "inflation_period": "2025-12",
       "gdp_growth": 1.297297561,
       "gdp_growth_year": 2026,
       "gdp_growth_period": "2026-Q3",
@@ -298,36 +298,36 @@
       "abs_employment_period": null,
       "metrics": {
         "inflation": {
-          "value": 4.0,
-          "period": "2026-10",
-          "year": 2026,
+          "value": 1.9,
+          "period": "2025-12",
+          "year": 2025,
           "history": [
             {
-              "period": "2026-10",
-              "value": 4.0
+              "period": "2025-12",
+              "value": 1.9
             },
             {
-              "period": "2026-09",
-              "value": 3.8
+              "period": "2025-11",
+              "value": 2.1
             },
             {
-              "period": "2026-08",
-              "value": 3.2
+              "period": "2025-10",
+              "value": 2.1
             },
             {
-              "period": "2026-07",
-              "value": 3.0
+              "period": "2025-09",
+              "value": 2.2
             },
             {
-              "period": "2026-06",
-              "value": 2.8
+              "period": "2025-08",
+              "value": 2.0
             },
             {
-              "period": "2026-05",
-              "value": 3.2
+              "period": "2025-07",
+              "value": 2.0
             }
           ],
-          "score": -1.77,
+          "score": 2.88,
           "label": "CPI inflation, year-on-year (%)",
           "source": "Eurostat",
           "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table?lang=en"
@@ -362,7 +362,7 @@
               "value": 1.377214457
             }
           ],
-          "score": -1.33,
+          "score": -1.4,
           "label": "Real GDP growth, year-on-year (%)",
           "source": "OECD",
           "url": "https://data-explorer.oecd.org/"
@@ -414,33 +414,31 @@
       "errors": [],
       "score_components": {
         "policy_rate_level": -0.11,
-        "inflation_vs_target": -1.77,
-        "gdp_growth": -1.33,
+        "inflation_vs_target": 2.88,
+        "gdp_growth": -1.4,
         "employment": -3.55,
         "economic_surprises": null
       },
-      "structural_update_status": "relative_score_changed",
-      "structural_update_note": "Relative score changed after peer-currency data updates",
-      "structural_update_date": "2026-11-29",
-      "structural_update_date_basis": "snapshot date",
-      "previous_structural_score": -1.39,
-      "structural_score_delta": 0.02,
-      "fundamental_trend_score": 0.0,
-      "fundamental_trend_status": "Trend from latest dated GDP, unemployment and inflation-vs-target series",
-      "fundamental_trend_persistence": "Mixed \u00b7 losing alignment",
-      "fundamental_trend_detail": "gdp growth improving; inflation deteriorating \u00b7 0/7 recent changes aligned",
+      "structural_update_status": "core_data_updated",
+      "structural_update_note": "Updated: Inflation",
+      "structural_update_date": "2025-12",
+      "structural_update_date_basis": "data period",
+      "previous_structural_score": -1.37,
+      "structural_score_delta": 0.85,
+      "fundamental_trend_score": null,
+      "fundamental_trend_status": "Insufficient dated trend series (need at least two)",
+      "fundamental_trend_persistence": "Unconfirmed",
+      "fundamental_trend_detail": "Not enough comparable recent macro history",
       "event_score": null,
       "event_surprise_count": 0,
       "event_score_half_life_hours": 36,
       "last_event_surprise_at": null,
-      "short_term_score": -0.91,
+      "short_term_score": -0.52,
       "short_term_score_components": {
-        "structural": -1.37,
-        "recent_macro_trend": 0.0
+        "structural": -0.52
       },
       "short_term_score_weights": {
-        "structural": 66.7,
-        "recent_macro_trend": 33.3
+        "structural": 100.0
       },
       "short_term_score_status": "Weighted structural + macro trend + verified event surprises; available weights renormalised",
       "momentum_persistence": "Unconfirmed",
@@ -510,7 +508,7 @@
     },
     {
       "code": "GBP",
-      "score": 0.47,
+      "score": 0.35,
       "confidence": "Low",
       "data_status": "Provisional \u00b7 80% model weight covered \u00b7 unemployment latest high-frequency source captured (2026-08) \u00b7 economic-surprise data not connected",
       "country_proxy": "United Kingdom",
@@ -565,7 +563,7 @@
               "value": 2.8
             }
           ],
-          "score": -0.32,
+          "score": -0.87,
           "label": "CPI inflation, year-on-year (%)",
           "source": "OECD",
           "url": "https://data-explorer.oecd.org/"
@@ -600,7 +598,7 @@
               "value": 1.142021345
             }
           ],
-          "score": -0.12,
+          "score": -0.18,
           "label": "Real GDP growth, year-on-year (%)",
           "source": "OECD",
           "url": "https://data-explorer.oecd.org/"
@@ -652,8 +650,8 @@
       "errors": [],
       "score_components": {
         "policy_rate_level": 1.18,
-        "inflation_vs_target": -0.32,
-        "gdp_growth": -0.12,
+        "inflation_vs_target": -0.87,
+        "gdp_growth": -0.18,
         "employment": 0.63,
         "economic_surprises": null
       },
@@ -661,8 +659,8 @@
       "structural_update_note": "Relative score changed after peer-currency data updates",
       "structural_update_date": "2026-11-29",
       "structural_update_date_basis": "snapshot date",
-      "previous_structural_score": 0.46,
-      "structural_score_delta": 0.01,
+      "previous_structural_score": 0.47,
+      "structural_score_delta": -0.12,
       "fundamental_trend_score": 0.83,
       "fundamental_trend_status": "Trend from latest dated GDP, unemployment and inflation-vs-target series",
       "fundamental_trend_persistence": "Building \u00b7 repeated trend",
@@ -671,9 +669,9 @@
       "event_surprise_count": 0,
       "event_score_half_life_hours": 36,
       "last_event_surprise_at": null,
-      "short_term_score": 0.59,
+      "short_term_score": 0.51,
       "short_term_score_components": {
-        "structural": 0.47,
+        "structural": 0.35,
         "recent_macro_trend": 0.83
       },
       "short_term_score_weights": {
@@ -750,7 +748,7 @@
     },
     {
       "code": "JPY",
-      "score": 0.92,
+      "score": 0.53,
       "confidence": "Low",
       "data_status": "Provisional \u00b7 80% model weight covered \u00b7 unemployment latest high-frequency source captured (2026-09) \u00b7 economic-surprise data not connected",
       "country_proxy": "Japan",
@@ -805,7 +803,7 @@
               "value": 1.5
             }
           ],
-          "score": 4.38,
+          "score": 2.38,
           "label": "CPI inflation, year-on-year (%)",
           "source": "OECD",
           "url": "https://data-explorer.oecd.org/"
@@ -840,7 +838,7 @@
               "value": 1.887704145
             }
           ],
-          "score": -1.6,
+          "score": -1.66,
           "label": "Real GDP growth, year-on-year (%)",
           "source": "OECD",
           "url": "https://data-explorer.oecd.org/"
@@ -892,8 +890,8 @@
       "errors": [],
       "score_components": {
         "policy_rate_level": -1.18,
-        "inflation_vs_target": 4.38,
-        "gdp_growth": -1.6,
+        "inflation_vs_target": 2.38,
+        "gdp_growth": -1.66,
         "employment": 5.0,
         "economic_surprises": null
       },
@@ -901,8 +899,8 @@
       "structural_update_note": "Relative score changed after peer-currency data updates",
       "structural_update_date": "2026-11-29",
       "structural_update_date_basis": "snapshot date",
-      "previous_structural_score": 0.9,
-      "structural_score_delta": 0.02,
+      "previous_structural_score": 0.92,
+      "structural_score_delta": -0.39,
       "fundamental_trend_score": 0.83,
       "fundamental_trend_status": "Trend from latest dated GDP, unemployment and inflation-vs-target series",
       "fundamental_trend_persistence": "Early \u00b7 needs confirmation",
@@ -911,9 +909,9 @@
       "event_surprise_count": 0,
       "event_score_half_life_hours": 36,
       "last_event_surprise_at": null,
-      "short_term_score": 0.89,
+      "short_term_score": 0.63,
       "short_term_score_components": {
-        "structural": 0.92,
+        "structural": 0.53,
         "recent_macro_trend": 0.83
       },
       "short_term_score_weights": {
@@ -988,7 +986,7 @@
     },
     {
       "code": "CHF",
-      "score": 0.41,
+      "score": 0.03,
       "confidence": "Low",
       "data_status": "Provisional \u00b7 80% model weight covered \u00b7 unemployment annual fallback \u00b7 stale for short-term analysis (2025) \u00b7 economic-surprise data not connected",
       "country_proxy": "Switzerland",
@@ -1043,7 +1041,7 @@
               "value": 0.9
             }
           ],
-          "score": 4.02,
+          "score": 2.13,
           "label": "CPI inflation, year-on-year (%)",
           "source": "Eurostat",
           "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table?lang=en"
@@ -1078,7 +1076,7 @@
               "value": 1.816882705
             }
           ],
-          "score": 1.96,
+          "score": 1.89,
           "label": "Real GDP growth, year-on-year (%)",
           "source": "OECD",
           "url": "https://data-explorer.oecd.org/"
@@ -1129,8 +1127,8 @@
       "errors": [],
       "score_components": {
         "policy_rate_level": -2.25,
-        "inflation_vs_target": 4.02,
-        "gdp_growth": 1.96,
+        "inflation_vs_target": 2.13,
+        "gdp_growth": 1.89,
         "employment": 0.03,
         "economic_surprises": null
       },
@@ -1138,8 +1136,8 @@
       "structural_update_note": "Relative score changed after peer-currency data updates",
       "structural_update_date": "2026-11-29",
       "structural_update_date_basis": "snapshot date",
-      "previous_structural_score": 0.39,
-      "structural_score_delta": 0.02,
+      "previous_structural_score": 0.41,
+      "structural_score_delta": -0.38,
       "fundamental_trend_score": 2.5,
       "fundamental_trend_status": "Trend from latest dated GDP, unemployment and inflation-vs-target series",
       "fundamental_trend_persistence": "Persistent \u00b7 broadening",
@@ -1148,9 +1146,9 @@
       "event_surprise_count": 0,
       "event_score_half_life_hours": 36,
       "last_event_surprise_at": null,
-      "short_term_score": 1.11,
+      "short_term_score": 0.85,
       "short_term_score_components": {
-        "structural": 0.41,
+        "structural": 0.03,
         "recent_macro_trend": 2.5
       },
       "short_term_score_weights": {
@@ -1225,7 +1223,7 @@
     },
     {
       "code": "CAD",
-      "score": -1.0,
+      "score": -1.22,
       "confidence": "Low",
       "data_status": "Provisional \u00b7 80% model weight covered \u00b7 unemployment latest high-frequency source captured (2026-10) \u00b7 economic-surprise data not connected",
       "country_proxy": "Canada",
@@ -1280,7 +1278,7 @@
               "value": 3.225806
             }
           ],
-          "score": 1.54,
+          "score": 0.42,
           "label": "CPI inflation, year-on-year (%)",
           "source": "OECD",
           "url": "https://data-explorer.oecd.org/"
@@ -1315,7 +1313,7 @@
               "value": 2.005056984
             }
           ],
-          "score": -1.98,
+          "score": -2.04,
           "label": "Real GDP growth, year-on-year (%)",
           "source": "OECD",
           "url": "https://data-explorer.oecd.org/"
@@ -1367,8 +1365,8 @@
       "errors": [],
       "score_components": {
         "policy_rate_level": -0.11,
-        "inflation_vs_target": 1.54,
-        "gdp_growth": -1.98,
+        "inflation_vs_target": 0.42,
+        "gdp_growth": -2.04,
         "employment": -3.99,
         "economic_surprises": null
       },
@@ -1376,8 +1374,8 @@
       "structural_update_note": "Relative score changed after peer-currency data updates",
       "structural_update_date": "2026-11-29",
       "structural_update_date_basis": "snapshot date",
-      "previous_structural_score": -1.01,
-      "structural_score_delta": 0.01,
+      "previous_structural_score": -1.0,
+      "structural_score_delta": -0.22,
       "fundamental_trend_score": -0.83,
       "fundamental_trend_status": "Trend from latest dated GDP, unemployment and inflation-vs-target series",
       "fundamental_trend_persistence": "Persistent \u00b7 broadening",
@@ -1386,9 +1384,9 @@
       "event_surprise_count": 0,
       "event_score_half_life_hours": 36,
       "last_event_surprise_at": null,
-      "short_term_score": -0.94,
+      "short_term_score": -1.09,
       "short_term_score_components": {
-        "structural": -1.0,
+        "structural": -1.22,
         "recent_macro_trend": -0.83
       },
       "short_term_score_weights": {
@@ -1463,7 +1461,7 @@
     },
     {
       "code": "AUD",
-      "score": 0.83,
+      "score": 0.68,
       "confidence": "Low",
       "data_status": "Provisional \u00b7 80% model weight covered \u00b7 unemployment latest high-frequency source captured (October 2026) \u00b7 economic-surprise data not connected",
       "country_proxy": "Australia",
@@ -1518,7 +1516,7 @@
               "value": 2.120447
             }
           ],
-          "score": 0.32,
+          "score": -0.42,
           "label": "CPI inflation, year-on-year (%)",
           "source": "OECD",
           "url": "https://data-explorer.oecd.org/"
@@ -1553,7 +1551,7 @@
               "value": 1.28031431
             }
           ],
-          "score": 0.25,
+          "score": 0.18,
           "label": "Real GDP growth, year-on-year (%)",
           "source": "OECD",
           "url": "https://data-explorer.oecd.org/"
@@ -1609,8 +1607,8 @@
       "errors": [],
       "score_components": {
         "policy_rate_level": 1.91,
-        "inflation_vs_target": 0.32,
-        "gdp_growth": 0.25,
+        "inflation_vs_target": -0.42,
+        "gdp_growth": 0.18,
         "employment": -0.03,
         "economic_surprises": null
       },
@@ -1618,8 +1616,8 @@
       "structural_update_note": "Relative score changed after peer-currency data updates",
       "structural_update_date": "2026-11-29",
       "structural_update_date_basis": "snapshot date",
-      "previous_structural_score": 0.82,
-      "structural_score_delta": 0.01,
+      "previous_structural_score": 0.83,
+      "structural_score_delta": -0.15,
       "fundamental_trend_score": -0.83,
       "fundamental_trend_status": "Trend from latest dated GDP, unemployment and inflation-vs-target series",
       "fundamental_trend_persistence": "Building \u00b7 repeated trend",
@@ -1628,9 +1626,9 @@
       "event_surprise_count": 0,
       "event_score_half_life_hours": 36,
       "last_event_surprise_at": null,
-      "short_term_score": 0.28,
+      "short_term_score": 0.18,
       "short_term_score_components": {
-        "structural": 0.83,
+        "structural": 0.68,
         "recent_macro_trend": -0.83
       },
       "short_term_score_weights": {
@@ -1705,7 +1703,7 @@
     },
     {
       "code": "NZD",
-      "score": 0.08,
+      "score": -0.01,
       "confidence": "Low",
       "data_status": "Provisional \u00b7 80% model weight covered \u00b7 unemployment annual fallback \u00b7 stale for short-term analysis (2025) \u00b7 economic-surprise data not connected",
       "country_proxy": "New Zealand",
@@ -1760,7 +1758,7 @@
               "value": 2.672956
             }
           ],
-          "score": -0.74,
+          "score": -1.15,
           "label": "CPI inflation, year-on-year (%)",
           "source": "OECD",
           "url": "https://data-explorer.oecd.org/"
@@ -1795,7 +1793,7 @@
               "value": -0.715886191
             }
           ],
-          "score": 1.03,
+          "score": 0.96,
           "label": "Real GDP growth, year-on-year (%)",
           "source": "OECD",
           "url": "https://data-explorer.oecd.org/"
@@ -1846,8 +1844,8 @@
       "errors": [],
       "score_components": {
         "policy_rate_level": 0.11,
-        "inflation_vs_target": -0.74,
-        "gdp_growth": 1.03,
+        "inflation_vs_target": -1.15,
+        "gdp_growth": 0.96,
         "employment": -0.42,
         "economic_surprises": null
       },
@@ -1855,8 +1853,8 @@
       "structural_update_note": "Relative score changed after peer-currency data updates",
       "structural_update_date": "2026-11-29",
       "structural_update_date_basis": "snapshot date",
-      "previous_structural_score": 0.06,
-      "structural_score_delta": 0.02,
+      "previous_structural_score": 0.08,
+      "structural_score_delta": -0.09,
       "fundamental_trend_score": 2.5,
       "fundamental_trend_status": "Trend from latest dated GDP, unemployment and inflation-vs-target series",
       "fundamental_trend_persistence": "Persistent \u00b7 broadening",
@@ -1865,9 +1863,9 @@
       "event_surprise_count": 0,
       "event_score_half_life_hours": 36,
       "last_event_surprise_at": null,
-      "short_term_score": 0.89,
+      "short_term_score": 0.83,
       "short_term_score_components": {
-        "structural": 0.08,
+        "structural": -0.01,
         "recent_macro_trend": 2.5
       },
       "short_term_score_weights": {
@@ -7202,7 +7200,7 @@
       "event_type": "economic_calendar",
       "actual_source": "The Conference Board \u00b7 November 2026 release",
       "verification_source": "https://www.conference-board.org/topics/consumer-confidence/",
-      "actual_verified_at": "2026-11-29T02:40:42.065126+00:00",
+      "actual_verified_at": "2026-11-29T03:38:47.254047+00:00",
       "bias": "Scheduled data release",
       "direction": "Compare actual vs forecast",
       "surprise_score": 5.0,
@@ -11623,7 +11621,7 @@
       "name": "Federal Reserve",
       "url": "https://www.federalreserve.gov/feeds/press_all.xml",
       "status": "ok",
-      "checked_at": "2026-11-29T02:40:42.065126+00:00",
+      "checked_at": "2026-11-29T03:38:47.254047+00:00",
       "dated_releases_in_feed_90d": 20,
       "new_releases_added": 0
     },
@@ -11631,7 +11629,7 @@
       "name": "European Central Bank",
       "url": "https://www.ecb.europa.eu/rss/press.html",
       "status": "ok",
-      "checked_at": "2026-11-29T02:40:42.065126+00:00",
+      "checked_at": "2026-11-29T03:38:47.254047+00:00",
       "dated_releases_in_feed_90d": 15,
       "new_releases_added": 0
     },
@@ -11639,7 +11637,7 @@
       "name": "Bank of England",
       "url": "https://www.bankofengland.co.uk/rss/news",
       "status": "ok",
-      "checked_at": "2026-11-29T02:40:42.065126+00:00",
+      "checked_at": "2026-11-29T03:38:47.254047+00:00",
       "dated_releases_in_feed_90d": 47,
       "new_releases_added": 0
     },
@@ -11647,7 +11645,7 @@
       "name": "Bank of Japan",
       "url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
       "status": "ok",
-      "checked_at": "2026-11-29T02:40:42.065126+00:00",
+      "checked_at": "2026-11-29T03:38:47.254047+00:00",
       "dated_releases_in_feed_90d": 47,
       "new_releases_added": 0
     },
@@ -11655,7 +11653,7 @@
       "name": "Swiss National Bank",
       "url": "https://www.snb.ch/public/en/rss/news",
       "status": "ok",
-      "checked_at": "2026-11-29T02:40:42.065126+00:00",
+      "checked_at": "2026-11-29T03:38:47.254047+00:00",
       "dated_releases_in_feed_90d": 0,
       "new_releases_added": 0
     },
@@ -11663,7 +11661,7 @@
       "name": "Bank of Canada",
       "url": "https://www.bankofcanada.ca/content_type/press-releases/feed/",
       "status": "ok",
-      "checked_at": "2026-11-29T02:40:42.065126+00:00",
+      "checked_at": "2026-11-29T03:38:47.254047+00:00",
       "dated_releases_in_feed_90d": 0,
       "new_releases_added": 0
     },
@@ -11671,7 +11669,7 @@
       "name": "Reserve Bank of Australia",
       "url": "https://www.rba.gov.au/rss/rss-cb-media-releases.xml",
       "status": "ok",
-      "checked_at": "2026-11-29T02:40:42.065126+00:00",
+      "checked_at": "2026-11-29T03:38:47.254047+00:00",
       "dated_releases_in_feed_90d": 0,
       "new_releases_added": 0
     },
@@ -11679,7 +11677,7 @@
       "name": "Reserve Bank of New Zealand",
       "url": "https://www.rbnz.govt.nz/feeds/news",
       "status": "ok",
-      "checked_at": "2026-11-29T02:40:42.065126+00:00",
+      "checked_at": "2026-11-29T03:38:47.254047+00:00",
       "dated_releases_in_feed_90d": 27,
       "new_releases_added": 0
     },
@@ -11687,7 +11685,7 @@
       "name": "Forex Factory Economic Calendar",
       "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.xml",
       "status": "ok",
-      "checked_at": "2026-11-29T02:40:42.065126+00:00",
+      "checked_at": "2026-11-29T03:38:47.254047+00:00",
       "events_in_rolling_window": 74,
       "new_or_updated_events": 74,
       "html_secondary_rows_checked": 0,
@@ -11698,7 +11696,7 @@
       "name": "OECD Monthly Unemployment Rates",
       "url": "https://data-explorer.oecd.org/s/2ai",
       "status": "partial",
-      "checked_at": "2026-11-29T02:40:42.065126+00:00",
+      "checked_at": "2026-11-29T03:38:47.254047+00:00",
       "currencies_covered": [
         "USD",
         "EUR",
@@ -11712,14 +11710,14 @@
       "name": "Australian Bureau of Statistics \u00b7 Labour Force",
       "url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/latest-release",
       "status": "ok",
-      "checked_at": "2026-11-29T02:40:42.065126+00:00",
+      "checked_at": "2026-11-29T03:38:47.254047+00:00",
       "reference_period": "October 2026"
     },
     {
       "name": "Official / OECD macro data \u00b7 United States",
       "url": "https://data-explorer.oecd.org/",
       "status": "ok",
-      "checked_at": "2026-11-29T02:40:42.065126+00:00",
+      "checked_at": "2026-11-29T03:38:47.254047+00:00",
       "data_year": 2026,
       "indicators_available": 3,
       "unemployment_period": "2026-10",
@@ -11729,8 +11727,8 @@
       "name": "Official / OECD macro data \u00b7 Euro area",
       "url": "https://data-explorer.oecd.org/",
       "status": "ok",
-      "checked_at": "2026-11-29T02:40:42.065126+00:00",
-      "data_year": 2026,
+      "checked_at": "2026-11-29T03:38:47.254047+00:00",
+      "data_year": 2025,
       "indicators_available": 3,
       "unemployment_period": "2026-09",
       "unemployment_source": "OECD"
@@ -11739,7 +11737,7 @@
       "name": "Official / OECD macro data \u00b7 United Kingdom",
       "url": "https://data-explorer.oecd.org/",
       "status": "ok",
-      "checked_at": "2026-11-29T02:40:42.065126+00:00",
+      "checked_at": "2026-11-29T03:38:47.254047+00:00",
       "data_year": 2026,
       "indicators_available": 3,
       "unemployment_period": "2026-08",
@@ -11749,7 +11747,7 @@
       "name": "Official / OECD macro data \u00b7 Japan",
       "url": "https://data-explorer.oecd.org/",
       "status": "ok",
-      "checked_at": "2026-11-29T02:40:42.065126+00:00",
+      "checked_at": "2026-11-29T03:38:47.254047+00:00",
       "data_year": 2026,
       "indicators_available": 3,
       "unemployment_period": "2026-09",
@@ -11759,7 +11757,7 @@
       "name": "Official / OECD macro data \u00b7 Switzerland",
       "url": "https://data-explorer.oecd.org/",
       "status": "partial",
-      "checked_at": "2026-11-29T02:40:42.065126+00:00",
+      "checked_at": "2026-11-29T03:38:47.254047+00:00",
       "data_year": 2025,
       "indicators_available": 3,
       "unemployment_period": "2025",
@@ -11769,7 +11767,7 @@
       "name": "Official / OECD macro data \u00b7 Canada",
       "url": "https://data-explorer.oecd.org/",
       "status": "ok",
-      "checked_at": "2026-11-29T02:40:42.065126+00:00",
+      "checked_at": "2026-11-29T03:38:47.254047+00:00",
       "data_year": 2026,
       "indicators_available": 3,
       "unemployment_period": "2026-10",
@@ -11779,7 +11777,7 @@
       "name": "Official / OECD macro data \u00b7 Australia",
       "url": "https://data-explorer.oecd.org/",
       "status": "ok",
-      "checked_at": "2026-11-29T02:40:42.065126+00:00",
+      "checked_at": "2026-11-29T03:38:47.254047+00:00",
       "data_year": 2026,
       "indicators_available": 3,
       "unemployment_period": "October 2026",
@@ -11789,7 +11787,7 @@
       "name": "Official / OECD macro data \u00b7 New Zealand",
       "url": "https://data-explorer.oecd.org/",
       "status": "partial",
-      "checked_at": "2026-11-29T02:40:42.065126+00:00",
+      "checked_at": "2026-11-29T03:38:47.254047+00:00",
       "data_year": 2025,
       "indicators_available": 3,
       "unemployment_period": "2025",
