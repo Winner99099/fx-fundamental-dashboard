@@ -203,7 +203,8 @@ function newsSummary(e) {
   return (e.source||"The central bank")+" published an update concerning "+topic+". The feed did not include a detailed explanation; open the original release for figures, context and policy implications.";
 }
 function renderNews(targetId, filter="ALL", limit=100) {
-  const items = (snapshot?.events || []).filter(e => (filter==="ALL" || e.currency===filter) && (targetId!=="calendar-list" || e.source==="Forex Factory")).slice(0,limit);
+  const calendarCurrencies = targetId==="calendar-list" ? selectedCalendarCurrencies() : null;
+  const items = (snapshot?.events || []).filter(e => (filter==="ALL" || e.currency===filter) && (targetId!=="calendar-list" || (e.source==="Forex Factory" && calendarCurrencies.includes(e.currency)))).slice(0,limit);
   $(targetId).innerHTML = items.length ? items.map(e => {
     const href = /^https?:\/\//i.test(e.url || "") ? e.url : "#";
     const calendarFigures = e.source === "Forex Factory" ? `<div class="ff-figures"><span class="ff-figure ff-actual"><small>ACTUAL</small><b>${escapeHtml(e.actual || "Pending")}</b></span><span class="ff-figure ff-forecast"><small>FORECAST</small><b>${escapeHtml(e.forecast || "—")}</b></span><span class="ff-figure ff-previous"><small>PREVIOUS</small><b>${escapeHtml(e.previous || "—")}</b></span></div>` : "";
@@ -264,6 +265,16 @@ function biasDrivers(c,role){
  const items=Object.entries(c?.score_components||{}).filter(([k,v])=>labels[k]&&v!=null&&Number.isFinite(Number(v))).sort((a,b)=>Math.abs(b[1])-Math.abs(a[1])).slice(0,3);
  const drivers=items.length?items.map(([k,v])=>'<span class="driver-chip '+(Number(v)>=0?'driver-positive':'driver-negative')+'">'+labels[k]+' '+(Number(v)>0?'+':'')+Number(v).toFixed(2)+'</span>').join(''):'<small class="driver-empty">No scored driver components available</small>';
  return '<div class="driver-currency"><b>'+safeText(c?.code,'Unknown')+' · '+role+'</b><div class="driver-wrap-inner">'+drivers+'</div></div>';
+}
+function selectedCalendarCurrencies(){return [...document.querySelectorAll('.calendar-currency-check:checked')].map(x=>x.value);}
+function updateCalendarCurrencyCount(){const count=$('calendar-selection-count'),selected=selectedCalendarCurrencies().length;if(count)count.textContent=selected+' / 8 SELECTED';}
+function setupCalendarCurrencyFilter(){
+ const root=$('calendar-currency-filter');if(!root||root.dataset.ready)return;
+ root.dataset.ready='1';
+ root.querySelectorAll('.calendar-currency-check').forEach(box=>box.addEventListener('change',()=>{updateCalendarCurrencyCount();renderNews('calendar-list','ALL',100);}));
+ $('calendar-select-all')?.addEventListener('click',()=>{root.querySelectorAll('.calendar-currency-check').forEach(x=>x.checked=true);updateCalendarCurrencyCount();renderNews('calendar-list','ALL',100);});
+ $('calendar-clear-all')?.addEventListener('click',()=>{root.querySelectorAll('.calendar-currency-check').forEach(x=>x.checked=false);updateCalendarCurrencyCount();renderNews('calendar-list','ALL',100);});
+ updateCalendarCurrencyCount();
 }
 function selectedBiasCurrencies(){return [...document.querySelectorAll('.bias-currency-check:checked')].map(x=>x.value);}
 function updateBiasCurrencyCount(){const count=$('bias-selection-count'),selected=selectedBiasCurrencies().length;if(count)count.textContent=selected+' / 8 SELECTED';}
@@ -484,6 +495,7 @@ async function loadSnapshot() {
     try { const aiResponse=await fetch('data/ai_review.json?ts='+Date.now(),{cache:'no-store'}); aiReview=aiResponse.ok?await aiResponse.json():null; } catch(_aiError) { aiReview=null; }
     setupStrengthCurrencyFilter();
     setupOverviewCurrencyFilter();
+    setupCalendarCurrencyFilter();
     renderOverviewCoreRows(); renderOverviewCurrencyStrength(); renderUpcomingHighImpactNews(); renderCurrencyStrengthRows();
     renderNews("overview-news","ALL",5); renderNews("news-list",$("news-filter").value); renderNews("calendar-list","ALL",100);
     renderPairs(); renderBiasCards(); renderAIReview(); renderWorkflow(); renderSources(); renderReleaseTracker();
