@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-04T06:44:27.978670+00:00",
+  "generated_at": "2026-12-04T14:44:03.821162+00:00",
   "source_status": "OK",
   "available_indicators": 8,
   "indicators": {
@@ -123,14 +123,10 @@
       ]
     },
     "nfp": {
-      "value": 165.0,
-      "date": "2026-10-01",
-      "change": 105.0,
+      "value": -6.0,
+      "date": "2026-11-01",
+      "change": -150.0,
       "history": [
-        {
-          "date": "2024-11-01",
-          "value": 134.0
-        },
         {
           "date": "2024-12-01",
           "value": 237.0
@@ -217,11 +213,15 @@
         },
         {
           "date": "2026-09-01",
-          "value": 60.0
+          "value": 3.0
         },
         {
           "date": "2026-10-01",
-          "value": 165.0
+          "value": 144.0
+        },
+        {
+          "date": "2026-11-01",
+          "value": -6.0
         }
       ]
     },
