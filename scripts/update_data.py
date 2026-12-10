@@ -75,7 +75,7 @@ POLICY_RATES = {
     "GBP": {"value": 4.00, "display": "4.00%", "basis": "BoE Bank Rate", "as_of": "2026-11-05", "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026"},
     "JPY": {"value": 1.25, "display": "1.25%", "basis": "BoJ short-term policy rate", "as_of": "2026-10-30", "url": "https://www.boj.or.jp/en/"},
     "CHF": {"value": 0.00, "display": "0.00%", "basis": "SNB policy rate", "as_of": "2026-09-24", "url": "https://www.snb.ch/en/"},
-    "CAD": {"value": 2.50, "display": "2.50%", "basis": "BoC overnight rate target", "as_of": "2026-10-28", "url": "https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/"},
+    "CAD": {"value": 2.75, "display": "2.75%", "basis": "BoC overnight rate target", "as_of": "2026-12-09", "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"},
     "AUD": {"value": 4.85, "display": "4.85%", "basis": "RBA cash rate target", "as_of": "2026-11-04", "url": "https://www.rba.gov.au/"},
     "NZD": {"value": 2.75, "display": "2.75%", "basis": "RBNZ official cash rate", "as_of": "2026-10-28", "url": "https://www.rbnz.govt.nz/"},
 }
@@ -896,6 +896,25 @@ def apply_v4_scores(items):
 
 currencies = apply_v4_scores(currencies)
 
+events = list(events_by_id.values())
+
+# Official Bank of Canada policy decision fallback.
+# The BoC press-release RSS endpoint has returned HTTP 403, so explicitly
+# preserve the verified 9-Dec-2026 decision until the feed/API path is restored.
+boc_decision = {
+    "event_id": "boc-policy-rate-decision-2026-12-09",
+    "currency": "CAD",
+    "title": "Bank of Canada raises policy rate to 2.75%",
+    "summary": "Official policy decision: the Bank of Canada raised the target for the overnight rate by 25 basis points from 2.50% to 2.75% on 9 December 2026. The Bank said inflation remains too high and cost pressures elevated, while economic activity has been stronger than expected. It removed the previous statement's explicit signal that further increases might be needed; future decisions depend on incoming growth and inflation data.",
+    "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+    "time": "2026-12-09T14:45:00+00:00",
+    "published_at": "2026-12-09T14:45:00+00:00",
+    "source": "Bank of Canada",
+    "event_type": "central_bank_policy",
+    "impact": "High",
+    "verification_source": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+}
+events_by_id[boc_decision["event_id"]] = boc_decision
 events = list(events_by_id.values())
 
 # Verified correction for the 13-Nov-2026 US Core PPI release.
