@@ -20,6 +20,7 @@
       <button class="nav-item active" data-view="overview"><span>◫</span> Overview</button>
       <button class="nav-item" data-view="pair-divergence"><span>⇄</span> Pair Divergence Watch</button>
       <button class="nav-item" data-view="bias"><span>⇄</span> Pair Bias</button>
+      <button class="nav-item" data-view="news-releases"><span>▤</span> News &amp; Releases</button>
       <button class="nav-item" data-view="centralbank"><span>◎</span> Central Bank Intelligence</button>
       <button class="nav-item" data-view="currencies"><span>◎</span> Currency Strength</button>
       <button class="nav-item" data-view="calendar"><span>▦</span> Event Risk</button>
@@ -53,10 +54,6 @@
     
 <section class="view active" id="view-overview">
       <div class="panel" id="overview-currency-strength-panel"><div class="panel-head"><div><b>Individual currency strength</b><p>All eight currencies · structural score and short-term score</p></div><button class="text-button" data-go="currencies">Full strength analysis ↗</button></div><div id="overview-currency-strength" class="overview-strength-grid"><div class="empty">Loading currency strength…</div></div></div>
-      <div class="panel" id="overview-high-impact-panel">
-        <div class="panel-head"><div><b>Upcoming high-impact news</b><p>Forex Factory red-folder events · all eight tracked currencies · Singapore time</p></div><div class="high-impact-head-actions"><span class="tag impact-high">RED FOLDER</span><button type="button" class="text-button" id="high-impact-toggle" aria-expanded="false">Show all</button></div></div>
-        <div id="overview-high-impact-news" class="high-impact-list"><div class="empty">Loading high-impact calendar…</div></div>
-      </div>
 <div class="section-heading"><div><div class="eyebrow">RELATIVE MACRO BACKDROP</div><h2>Currency fundamentals</h2></div><button class="text-button" data-go="currencies">Full analysis ↗</button></div>
       <div class="strength-filter overview-currency-filter" id="overview-currency-filter">
         <div class="strength-filter-actions">
@@ -79,7 +76,6 @@
         <div class="panel-head"><div><b>Eight-currency scorecard</b></div></div>
         <div class="table-wrap"><table><thead><tr><th>CCY</th><th>Structural score</th><th>Short-term score</th><th>Fundamental interpretation</th><th>Policy rate</th><th>Inflation</th><th>GDP</th><th>Unemployment</th></tr></thead><tbody id="currency-rows"><tr><td colspan="8" class="empty">Loading currency snapshot…</td></tr></tbody></table></div>
       </div>
-      <div class="panel"><div class="panel-head"><div><b>Latest official releases</b><p>Source-linked central-bank news</p></div><button class="text-button" data-go="news">News wire ↗</button></div><div id="overview-news" class="news-list"><div class="empty">Loading releases…</div></div></div>
     </section>
 
     <section class="view" id="view-workflow">
@@ -95,6 +91,15 @@
       <div class="notice"><b>How to read this watchlist</b><p>The spread is calculated as the base currency's Structural Score minus the quote currency's Structural Score. Positive readings favour the base currency; negative readings favour the quote currency. This is a relative fundamental ranking, not an entry signal. Check Short-Term Score, event risk and technical structure before trading.</p></div>
     </section>
 
+
+    <section class="view" id="view-news-releases">
+      <div class="section-heading"><div><div class="eyebrow">ECONOMIC CALENDAR &amp; OFFICIAL COMMUNICATIONS</div><h2>News &amp; Releases</h2><p>Monitor upcoming high-impact economic events and review the latest source-linked central-bank and official releases for all eight currencies. Times are shown in Singapore time where available.</p></div></div>
+      <div class="panel" id="overview-high-impact-panel">
+        <div class="panel-head"><div><b>Upcoming high-impact news</b><p>Forex Factory red-folder events · all eight tracked currencies · Singapore time</p></div><div class="high-impact-head-actions"><span class="tag impact-high">RED FOLDER</span><button type="button" class="text-button" id="high-impact-toggle" aria-expanded="false">Show all</button></div></div>
+        <div id="overview-high-impact-news" class="high-impact-list"><div class="empty">Loading high-impact calendar…</div></div>
+      </div>
+      <div class="panel"><div class="panel-head"><div><b>Latest official releases</b><p>Source-linked central-bank news and official economic releases</p></div><button class="text-button" data-go="news">Open full news wire ↗</button></div><div id="release-news-list" class="news-list"><div class="empty">Loading official releases…</div></div></div>
+    </section>
 
     <section class="view" id="view-centralbank">
       <div class="status-strip"><div><span class="status-dot" id="cb-dot"></span><b id="cb-status">Loading policy assessment…</b><span class="muted" id="cb-reviewed"></span></div><div class="status-right"><span>MODULE <b>GLOBAL POLICY MONITOR</b></span><span>CCY <b>8 MAJORS</b></span><button class="btn btn-quiet" id="cb-refresh">↻ Refresh analysis</button></div></div>
