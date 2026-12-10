@@ -4,7 +4,6 @@ on:
   push:
     paths:
       - 'scripts/update_data.py'
-      - 'scripts/update_us_macro.py'
       - '.github/workflows/refresh.yml'
   schedule:
     # Refresh the eight-currency fundamentals every four hours (UTC).
@@ -26,11 +25,8 @@ jobs:
       - name: Validate collector syntax
         run: |
           python -m py_compile scripts/update_data.py
-          python -m py_compile scripts/update_us_macro.py
       - name: Build FX fundamentals snapshot
         run: python scripts/update_data.py
-      - name: Build US macro snapshot
-        run: python scripts/update_us_macro.py
       - name: Validate generated FX snapshot
         run: |
           python - <<'PY'
@@ -67,7 +63,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/latest.json data/us_macro.json
+          git add data/latest.json
           if git diff --cached --quiet; then
             echo "No snapshot changes."
             exit 0
