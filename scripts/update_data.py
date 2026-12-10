@@ -836,15 +836,28 @@ def robust_relative_scores(values):
     return {k: round(clamp(((v - center) / scale) * 1.75), 2) for k, v in valid.items()}
 
 def apply_v4_scores(items):
+    # Exclude annual World Bank fallback observations from relative scoring.
+    # They may be useful as historical context, but are too stale for current FX
+    # momentum. Missing high-frequency observations reduce coverage rather than
+    # silently making an old annual figure look current.
+    def current_series_value(currency, key, value_key):
+        metric = (currency.get("metrics") or {}).get(key) or {}
+        if metric.get("source") == "World Bank":
+            return None
+        return metric.get(value_key)
+
     raw = {
         "policy_rate_level": {c["code"]: c.get("policy_rate") for c in items},
         "inflation_vs_target": {
-            c["code"]: -abs(float(c["inflation"]) - INFLATION_TARGETS[c["code"]])
-            if c.get("inflation") is not None else None for c in items
+            c["code"]: -abs(float(current_series_value(c, "inflation", "value")) - INFLATION_TARGETS[c["code"]])
+            if current_series_value(c, "inflation", "value") is not None else None for c in items
         },
-        "gdp_growth": {c["code"]: c.get("gdp_growth") for c in items},
+        "gdp_growth": {
+            c["code"]: current_series_value(c, "gdp_growth", "value") for c in items
+        },
         "employment": {
-            c["code"]: -float(c["unemployment"]) if c.get("unemployment") is not None else None
+            c["code"]: -float(current_series_value(c, "unemployment", "value"))
+            if current_series_value(c, "unemployment", "value") is not None else None
             for c in items
         },
     }
