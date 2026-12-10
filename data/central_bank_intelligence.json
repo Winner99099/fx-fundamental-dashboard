@@ -1,33 +1,33 @@
 {
   "schema_version": 2,
-  "coverage_reviewed_at": "27 Nov 2026",
-  "reviewed_at": "2026-11-27T07:00:00+08:00",
+  "coverage_reviewed_at": "10 Dec 2026",
+  "reviewed_at": "2026-12-10T15:00:00+08:00",
   "timezone": "Singapore time (SGT)",
-  "coverage_note": "Reviewed against official central-bank releases and policy accounts available by 27 November 2026. Rates and operating frameworks differ. A policy-tone label is an editorial assessment, not a market-implied rate forecast. The next-meeting dates are scheduled dates and should be rechecked if a bank changes its calendar.",
+  "coverage_note": "Reviewed against official central-bank policy decisions and communications available by 10 December 2026 (Singapore time). Benchmark rates, operating frameworks and next-meeting dates differ. Policy-tone labels are editorial assessments, not market-implied rate forecasts. The separate macro snapshot refreshes every four hours; this qualitative policy assessment requires review after material central-bank decisions or communications.",
   "methodology": {
     "stance": "Hawkish / neutral / dovish describes the communication and balance of risks, not simply whether the last decision was a hike or hold.",
     "next_direction": "A conditional directional assessment, not a promise or market pricing. Update after decisions, minutes, forecasts and material governor communications.",
     "relative": "Pair comparison is ordinal and qualitative. A firmer tone supports a currency only if it is more hawkish than expected and than its counterpart; it is not a trade signal.",
-    "refresh": "This snapshot is manually curated. The dashboard does not yet automatically interpret new speeches or minutes. Review daily and refresh after material policy communication."
+    "refresh": "The underlying macro snapshot is scheduled every four hours. This qualitative policy assessment is reviewed separately against official central-bank releases; it is not automatically inferred from headlines. Review after each policy decision and material minutes, forecast or governor communication. The dashboard flags this assessment for review when its review date is more than seven days old."
   },
   "central_banks": [
     {
       "code": "USD",
       "name": "Federal Reserve",
       "currency": "USD",
-      "rate": "3.75–4.00%",
+      "rate": "4.00–4.25%",
       "rate_basis": "Federal funds target range",
-      "last_decision": "28 Oct 2026 · Held",
-      "stance": "Hawkish hold",
+      "last_decision": "9 Dec 2026 · +25 bp",
+      "stance": "Hawkish tightening",
       "stance_kind": "hawkish",
-      "next_direction": "Further hike remains a live risk",
+      "next_direction": "Further tightening remains possible; data-dependent",
       "confidence": "Medium–High",
-      "communication_date": "18 Nov 2026 · FOMC minutes",
-      "summary": "The Committee held rates, but the October minutes showed broad support for further tightening under the baseline outlook; two members preferred a 25 bp increase at the meeting. Inflation remained elevated. This is a hawkish hold, not a rate increase.",
-      "next_meeting": "8–9 Dec 2026",
-      "source_name": "FOMC minutes · 27–28 October",
-      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm",
-      "tone_rank": 3
+      "communication_date": "9 Dec 2026 · FOMC statement",
+      "summary": "The FOMC raised the federal funds target range by 25 bp to 4.00%–4.25%. The Committee said economic activity is expanding at a strong pace, domestic spending is resilient and inflation remains elevated. The move reinforces an inflation-focused, restrictive stance; the future path remains data-dependent.",
+      "next_meeting": "January 2027 (scheduled FOMC meeting)",
+      "source_name": "FOMC statement · 9 December 2026",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "tone_rank": 4
     },
     {
       "code": "EUR",
@@ -105,18 +105,18 @@
       "code": "CAD",
       "name": "Bank of Canada",
       "currency": "CAD",
-      "rate": "2.50%",
+      "rate": "2.75%",
       "rate_basis": "Overnight rate target",
-      "last_decision": "28 Oct 2026 · +25 bp",
+      "last_decision": "9 Dec 2026 · +25 bp",
       "stance": "Hawkish tightening",
       "stance_kind": "hawkish",
-      "next_direction": "Further hike possible, proceed carefully",
+      "next_direction": "Further increases not signalled; future decisions data-dependent",
       "confidence": "Medium–High",
-      "communication_date": "28 Oct 2026 · Policy decision",
-      "summary": "The Bank raised its overnight rate by 25 bp to 2.50%. It said inflation is higher and more persistent than previously projected and that another increase may be needed, while emphasising a careful, data-dependent approach.",
-      "next_meeting": "9 Dec 2026",
-      "source_name": "Bank of Canada policy decision · 28 October",
-      "source_url": "https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/",
+      "communication_date": "9 Dec 2026 · Policy decision",
+      "summary": "The Bank raised its overnight rate target by 25 bp to 2.75%, citing resilient activity, elevated inflation and cost pressures. The statement removed the prior explicit suggestion that another increase might be needed. Future decisions will depend on incoming growth and inflation data.",
+      "next_meeting": "27 Jan 2027",
+      "source_name": "Bank of Canada policy decision · 9 December 2026",
+      "source_url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
       "tone_rank": 4
     },
     {
@@ -125,177 +125,177 @@
       "currency": "AUD",
       "rate": "4.85%",
       "rate_basis": "Cash rate target",
-      "last_decision": "3 Nov 2026 · +25 bp",
-      "stance": "Strongly hawkish",
+      "last_decision": "8 Dec 2026 · Held",
+      "stance": "Hawkish hold",
       "stance_kind": "hawkish",
-      "next_direction": "Further tightening risk if inflation stays broad-based",
-      "confidence": "High",
-      "communication_date": "3 Nov 2026 · Monetary Policy Decision",
-      "summary": "The RBA raised the cash rate by 25 bp to 4.85%. Six members voted to increase and three preferred a hold. Inflation was broad-based, capacity pressures remained tight and the Board judged tighter financial conditions warranted.",
-      "next_meeting": "8 Dec 2026",
-      "source_name": "RBA monetary policy decision · 3 November",
-      "source_url": "https://www.rba.gov.au/media-releases/2026/mr-26-30.html",
-      "tone_rank": 5
+      "next_direction": "Maintain restrictive settings; further moves depend on inflation and demand",
+      "confidence": "Medium–High",
+      "communication_date": "8 Dec 2026 · Monetary Policy Decision and press conference",
+      "summary": "The Board unanimously held the cash rate at 4.85%. Inflation remains elevated and broad-based, while demand for labour has eased and restrictive financial conditions are weighing on activity. The Board judged that conditions should remain restrictive for a time; the next move is not pre-committed.",
+      "next_meeting": "9 Feb 2027",
+      "source_name": "RBA monetary policy decision · 8 December 2026",
+      "source_url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
+      "tone_rank": 4
     },
     {
       "code": "NZD",
       "name": "Reserve Bank of New Zealand",
       "currency": "NZD",
-      "rate": "2.75%",
+      "rate": "3.00%",
       "rate_basis": "Official Cash Rate",
-      "last_decision": "28 Oct 2026 · Held",
-      "stance": "Conditional / neutral",
-      "stance_kind": "neutral",
-      "next_direction": "Hold while assessing inflation and uneven recovery",
-      "confidence": "Medium",
-      "communication_date": "28 Oct 2026 · OCR update",
-      "summary": "The RBNZ maintained the OCR at 2.75%. Inflation is above target, largely reflecting global fuel costs, while the recovery remains gradual and uneven. The Bank says it will adjust the OCR as needed to return inflation to 2%.",
-      "next_meeting": "9 Dec 2026",
-      "source_name": "RBNZ official cash rate · updated 28 October",
+      "last_decision": "9 Dec 2026 · +25 bp",
+      "stance": "Hawkish tightening",
+      "stance_kind": "hawkish",
+      "next_direction": "Further increases likely; timing depends on the medium-term outlook",
+      "confidence": "Medium–High",
+      "communication_date": "9 Dec 2026 · December Monetary Policy Statement",
+      "summary": "The Monetary Policy Committee increased the OCR by 25 bp to 3.00%. It judged the increase appropriate to guard against near-term inflation becoming persistent and said further increases are likely to be required. The timing and extent depend on the medium-term inflation outlook.",
+      "next_meeting": "10 Feb 2027",
+      "source_name": "RBNZ OCR decision · 9 December 2026",
       "source_url": "https://www.rbnz.govt.nz/monetary-policy/about-monetary-policy/the-official-cash-rate",
-      "tone_rank": 2
+      "tone_rank": 4
     }
   ],
   "relative_pairs": [
     {
       "pair": "USD/EUR",
-      "tilt": "No clear policy-tone edge",
-      "detail": "Latest communications are broadly similar in policy direction. Compare expected rate paths, inflation, growth and market pricing."
+      "tilt": "USD policy tone firmer",
+      "detail": "The USD central bank currently communicates a relatively firmer policy stance. This is a qualitative policy contrast; check what markets already price and the economic outlook on both sides."
     },
     {
       "pair": "USD/GBP",
-      "tilt": "GBP policy tone firmer",
-      "detail": "The GBP central bank currently communicates a relatively firmer policy stance. This is only a qualitative policy contrast; check what markets already price and the economic outlook on both sides."
+      "tilt": "No clear policy-tone edge",
+      "detail": "Latest communications show broadly similar policy tone. Compare expected rate paths, inflation, growth and market pricing."
     },
     {
       "pair": "USD/JPY",
-      "tilt": "No clear policy-tone edge",
-      "detail": "Latest communications are broadly similar in policy direction. Compare expected rate paths, inflation, growth and market pricing."
+      "tilt": "USD policy tone firmer",
+      "detail": "The USD central bank currently communicates a relatively firmer policy stance. This is a qualitative policy contrast; check what markets already price and the economic outlook on both sides."
     },
     {
       "pair": "USD/CHF",
       "tilt": "USD policy tone firmer",
-      "detail": "The USD central bank currently communicates a relatively firmer policy stance. This is only a qualitative policy contrast; check what markets already price and the economic outlook on both sides."
+      "detail": "The USD central bank currently communicates a relatively firmer policy stance. This is a qualitative policy contrast; check what markets already price and the economic outlook on both sides."
     },
     {
       "pair": "USD/CAD",
-      "tilt": "CAD policy tone firmer",
-      "detail": "The CAD central bank currently communicates a relatively firmer policy stance. This is only a qualitative policy contrast; check what markets already price and the economic outlook on both sides."
+      "tilt": "No clear policy-tone edge",
+      "detail": "Latest communications show broadly similar policy tone. Compare expected rate paths, inflation, growth and market pricing."
     },
     {
       "pair": "USD/AUD",
-      "tilt": "AUD policy tone firmer",
-      "detail": "The AUD central bank currently communicates a relatively firmer policy stance. This is only a qualitative policy contrast; check what markets already price and the economic outlook on both sides."
+      "tilt": "No clear policy-tone edge",
+      "detail": "Latest communications show broadly similar policy tone. Compare expected rate paths, inflation, growth and market pricing."
     },
     {
       "pair": "USD/NZD",
-      "tilt": "USD policy tone firmer",
-      "detail": "The USD central bank currently communicates a relatively firmer policy stance. This is only a qualitative policy contrast; check what markets already price and the economic outlook on both sides."
+      "tilt": "No clear policy-tone edge",
+      "detail": "Latest communications show broadly similar policy tone. Compare expected rate paths, inflation, growth and market pricing."
     },
     {
       "pair": "EUR/GBP",
       "tilt": "GBP policy tone firmer",
-      "detail": "The GBP central bank currently communicates a relatively firmer policy stance. This is only a qualitative policy contrast; check what markets already price and the economic outlook on both sides."
+      "detail": "The GBP central bank currently communicates a relatively firmer policy stance. This is a qualitative policy contrast; check what markets already price and the economic outlook on both sides."
     },
     {
       "pair": "EUR/JPY",
       "tilt": "No clear policy-tone edge",
-      "detail": "Latest communications are broadly similar in policy direction. Compare expected rate paths, inflation, growth and market pricing."
+      "detail": "Latest communications show broadly similar policy tone. Compare expected rate paths, inflation, growth and market pricing."
     },
     {
       "pair": "EUR/CHF",
       "tilt": "EUR policy tone firmer",
-      "detail": "The EUR central bank currently communicates a relatively firmer policy stance. This is only a qualitative policy contrast; check what markets already price and the economic outlook on both sides."
+      "detail": "The EUR central bank currently communicates a relatively firmer policy stance. This is a qualitative policy contrast; check what markets already price and the economic outlook on both sides."
     },
     {
       "pair": "EUR/CAD",
       "tilt": "CAD policy tone firmer",
-      "detail": "The CAD central bank currently communicates a relatively firmer policy stance. This is only a qualitative policy contrast; check what markets already price and the economic outlook on both sides."
+      "detail": "The CAD central bank currently communicates a relatively firmer policy stance. This is a qualitative policy contrast; check what markets already price and the economic outlook on both sides."
     },
     {
       "pair": "EUR/AUD",
       "tilt": "AUD policy tone firmer",
-      "detail": "The AUD central bank currently communicates a relatively firmer policy stance. This is only a qualitative policy contrast; check what markets already price and the economic outlook on both sides."
+      "detail": "The AUD central bank currently communicates a relatively firmer policy stance. This is a qualitative policy contrast; check what markets already price and the economic outlook on both sides."
     },
     {
       "pair": "EUR/NZD",
-      "tilt": "EUR policy tone firmer",
-      "detail": "The EUR central bank currently communicates a relatively firmer policy stance. This is only a qualitative policy contrast; check what markets already price and the economic outlook on both sides."
+      "tilt": "NZD policy tone firmer",
+      "detail": "The NZD central bank currently communicates a relatively firmer policy stance. This is a qualitative policy contrast; check what markets already price and the economic outlook on both sides."
     },
     {
       "pair": "GBP/JPY",
       "tilt": "GBP policy tone firmer",
-      "detail": "The GBP central bank currently communicates a relatively firmer policy stance. This is only a qualitative policy contrast; check what markets already price and the economic outlook on both sides."
+      "detail": "The GBP central bank currently communicates a relatively firmer policy stance. This is a qualitative policy contrast; check what markets already price and the economic outlook on both sides."
     },
     {
       "pair": "GBP/CHF",
       "tilt": "GBP policy tone firmer",
-      "detail": "The GBP central bank currently communicates a relatively firmer policy stance. This is only a qualitative policy contrast; check what markets already price and the economic outlook on both sides."
+      "detail": "The GBP central bank currently communicates a relatively firmer policy stance. This is a qualitative policy contrast; check what markets already price and the economic outlook on both sides."
     },
     {
       "pair": "GBP/CAD",
       "tilt": "No clear policy-tone edge",
-      "detail": "Latest communications are broadly similar in policy direction. Compare expected rate paths, inflation, growth and market pricing."
+      "detail": "Latest communications show broadly similar policy tone. Compare expected rate paths, inflation, growth and market pricing."
     },
     {
       "pair": "GBP/AUD",
-      "tilt": "AUD policy tone firmer",
-      "detail": "The AUD central bank currently communicates a relatively firmer policy stance. This is only a qualitative policy contrast; check what markets already price and the economic outlook on both sides."
+      "tilt": "No clear policy-tone edge",
+      "detail": "Latest communications show broadly similar policy tone. Compare expected rate paths, inflation, growth and market pricing."
     },
     {
       "pair": "GBP/NZD",
-      "tilt": "GBP policy tone firmer",
-      "detail": "The GBP central bank currently communicates a relatively firmer policy stance. This is only a qualitative policy contrast; check what markets already price and the economic outlook on both sides."
+      "tilt": "No clear policy-tone edge",
+      "detail": "Latest communications show broadly similar policy tone. Compare expected rate paths, inflation, growth and market pricing."
     },
     {
       "pair": "JPY/CHF",
       "tilt": "JPY policy tone firmer",
-      "detail": "The JPY central bank currently communicates a relatively firmer policy stance. This is only a qualitative policy contrast; check what markets already price and the economic outlook on both sides."
+      "detail": "The JPY central bank currently communicates a relatively firmer policy stance. This is a qualitative policy contrast; check what markets already price and the economic outlook on both sides."
     },
     {
       "pair": "JPY/CAD",
       "tilt": "CAD policy tone firmer",
-      "detail": "The CAD central bank currently communicates a relatively firmer policy stance. This is only a qualitative policy contrast; check what markets already price and the economic outlook on both sides."
+      "detail": "The CAD central bank currently communicates a relatively firmer policy stance. This is a qualitative policy contrast; check what markets already price and the economic outlook on both sides."
     },
     {
       "pair": "JPY/AUD",
       "tilt": "AUD policy tone firmer",
-      "detail": "The AUD central bank currently communicates a relatively firmer policy stance. This is only a qualitative policy contrast; check what markets already price and the economic outlook on both sides."
+      "detail": "The AUD central bank currently communicates a relatively firmer policy stance. This is a qualitative policy contrast; check what markets already price and the economic outlook on both sides."
     },
     {
       "pair": "JPY/NZD",
-      "tilt": "JPY policy tone firmer",
-      "detail": "The JPY central bank currently communicates a relatively firmer policy stance. This is only a qualitative policy contrast; check what markets already price and the economic outlook on both sides."
+      "tilt": "NZD policy tone firmer",
+      "detail": "The NZD central bank currently communicates a relatively firmer policy stance. This is a qualitative policy contrast; check what markets already price and the economic outlook on both sides."
     },
     {
       "pair": "CHF/CAD",
       "tilt": "CAD policy tone firmer",
-      "detail": "The CAD central bank currently communicates a relatively firmer policy stance. This is only a qualitative policy contrast; check what markets already price and the economic outlook on both sides."
+      "detail": "The CAD central bank currently communicates a relatively firmer policy stance. This is a qualitative policy contrast; check what markets already price and the economic outlook on both sides."
     },
     {
       "pair": "CHF/AUD",
       "tilt": "AUD policy tone firmer",
-      "detail": "The AUD central bank currently communicates a relatively firmer policy stance. This is only a qualitative policy contrast; check what markets already price and the economic outlook on both sides."
+      "detail": "The AUD central bank currently communicates a relatively firmer policy stance. This is a qualitative policy contrast; check what markets already price and the economic outlook on both sides."
     },
     {
       "pair": "CHF/NZD",
       "tilt": "NZD policy tone firmer",
-      "detail": "The NZD central bank currently communicates a relatively firmer policy stance. This is only a qualitative policy contrast; check what markets already price and the economic outlook on both sides."
+      "detail": "The NZD central bank currently communicates a relatively firmer policy stance. This is a qualitative policy contrast; check what markets already price and the economic outlook on both sides."
     },
     {
       "pair": "CAD/AUD",
-      "tilt": "AUD policy tone firmer",
-      "detail": "The AUD central bank currently communicates a relatively firmer policy stance. This is only a qualitative policy contrast; check what markets already price and the economic outlook on both sides."
+      "tilt": "No clear policy-tone edge",
+      "detail": "Latest communications show broadly similar policy tone. Compare expected rate paths, inflation, growth and market pricing."
     },
     {
       "pair": "CAD/NZD",
-      "tilt": "CAD policy tone firmer",
-      "detail": "The CAD central bank currently communicates a relatively firmer policy stance. This is only a qualitative policy contrast; check what markets already price and the economic outlook on both sides."
+      "tilt": "No clear policy-tone edge",
+      "detail": "Latest communications show broadly similar policy tone. Compare expected rate paths, inflation, growth and market pricing."
     },
     {
       "pair": "AUD/NZD",
-      "tilt": "AUD policy tone firmer",
-      "detail": "The AUD central bank currently communicates a relatively firmer policy stance. This is only a qualitative policy contrast; check what markets already price and the economic outlook on both sides."
+      "tilt": "No clear policy-tone edge",
+      "detail": "Latest communications show broadly similar policy tone. Compare expected rate paths, inflation, growth and market pricing."
     }
   ]
 }
