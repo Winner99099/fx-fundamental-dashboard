@@ -70,14 +70,14 @@ WEIGHTS = {"inflation": 25.0, "gdp_growth": 20.0, "unemployment": 15.0}
 # USD uses the upper end of the Fed target range for numeric comparisons; the
 # display label preserves the full target range. Recheck after each policy decision.
 POLICY_RATES = {
-    "USD": {"value": 4.00, "display": "3.75–4.00%", "basis": "Fed target range", "as_of": "2026-10-29", "url": "https://www.federalreserve.gov/economy-at-a-glance-policy-rate.htm"},
+    "USD": {"value": 4.25, "display": "4.00–4.25%", "basis": "Fed target range", "as_of": "2026-12-09", "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"},
     "EUR": {"value": 2.50, "display": "2.50%", "basis": "ECB deposit facility", "as_of": "2026-09-16", "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/index.en.html"},
     "GBP": {"value": 4.00, "display": "4.00%", "basis": "BoE Bank Rate", "as_of": "2026-11-05", "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026"},
     "JPY": {"value": 1.25, "display": "1.25%", "basis": "BoJ short-term policy rate", "as_of": "2026-10-30", "url": "https://www.boj.or.jp/en/"},
     "CHF": {"value": 0.00, "display": "0.00%", "basis": "SNB policy rate", "as_of": "2026-09-24", "url": "https://www.snb.ch/en/"},
     "CAD": {"value": 2.75, "display": "2.75%", "basis": "BoC overnight rate target", "as_of": "2026-12-09", "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"},
     "AUD": {"value": 4.85, "display": "4.85%", "basis": "RBA cash rate target", "as_of": "2026-11-04", "url": "https://www.rba.gov.au/"},
-    "NZD": {"value": 2.75, "display": "2.75%", "basis": "RBNZ official cash rate", "as_of": "2026-10-28", "url": "https://www.rbnz.govt.nz/"},
+    "NZD": {"value": 3.00, "display": "3.00%", "basis": "RBNZ official cash rate", "as_of": "2026-12-09", "url": "https://www.rbnz.govt.nz/monetary-policy/about-monetary-policy/the-official-cash-rate"},
 }
 
 
@@ -915,6 +915,44 @@ boc_decision = {
     "verification_source": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
 }
 events_by_id[boc_decision["event_id"]] = boc_decision
+
+# Official Federal Reserve policy decision fallback. The 9-Dec-2026 FOMC
+# statement raised the target range to 4.00%-4.25%.
+fed_decision = {
+    "event_id": "fed-policy-rate-decision-2026-12-09",
+    "currency": "USD",
+    "title": "Federal Reserve raises federal funds target range to 4.00%-4.25%",
+    "summary": "Official FOMC decision: on 9 December 2026, the Federal Reserve raised the federal funds target range by 25 basis points to 4.00%-4.25%. The Committee said economic activity is expanding at a strong pace, domestic spending is resilient and inflation remains elevated. The decision reinforces a restrictive, inflation-focused policy stance.",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "time": "2026-12-09T19:00:00+00:00",
+    "published_at": "2026-12-09T19:00:00+00:00",
+    "source": "Federal Reserve",
+    "event_type": "central_bank_policy",
+    "impact": "High",
+    "bias": "Hawkish tightening",
+    "direction": "Potentially supportive",
+    "verification_source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+}
+events_by_id[fed_decision["event_id"]] = fed_decision
+
+# Official Reserve Bank of New Zealand policy decision fallback. The 9-Dec-2026
+# Monetary Policy Committee increased the OCR by 25 basis points to 3.00%.
+rbnz_decision = {
+    "event_id": "rbnz-policy-rate-decision-2026-12-09",
+    "currency": "NZD",
+    "title": "Reserve Bank of New Zealand raises OCR to 3.00%",
+    "summary": "Official RBNZ decision: on 9 December 2026, the Monetary Policy Committee increased the Official Cash Rate by 25 basis points to 3.00%. The Bank cited elevated near-term inflation risks and judged that further increases are likely to be required; timing and extent depend on the medium-term inflation outlook.",
+    "url": "https://www.rbnz.govt.nz/monetary-policy/about-monetary-policy/the-official-cash-rate",
+    "time": "2026-12-09T01:00:00+00:00",
+    "published_at": "2026-12-09T01:00:00+00:00",
+    "source": "Reserve Bank of New Zealand",
+    "event_type": "central_bank_policy",
+    "impact": "High",
+    "bias": "Hawkish tightening",
+    "direction": "Potentially supportive",
+    "verification_source": "https://www.rbnz.govt.nz/monetary-policy/about-monetary-policy/the-official-cash-rate",
+}
+events_by_id[rbnz_decision["event_id"]] = rbnz_decision
 events = list(events_by_id.values())
 
 # Verified correction for the 13-Nov-2026 US Core PPI release.
