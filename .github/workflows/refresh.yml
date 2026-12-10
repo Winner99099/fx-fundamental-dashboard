@@ -5,11 +5,10 @@ on:
     paths:
       - 'scripts/update_data.py'
       - 'scripts/update_us_macro.py'
-      # The macro collector also imports the Forex Factory weekly economic calendar.
       - '.github/workflows/refresh.yml'
   schedule:
-    # Five-minute target; GitHub scheduled runs are best-effort and may be delayed.
-    - cron: "*/5 * * * *"
+    # Refresh the eight-currency fundamentals every four hours (UTC).
+    - cron: "0 */4 * * *"
 permissions:
   contents: write
 concurrency:
@@ -18,6 +17,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -31,6 +31,38 @@ jobs:
         run: python scripts/update_data.py
       - name: Build US macro snapshot
         run: python scripts/update_us_macro.py
+      - name: Validate generated FX snapshot
+        run: |
+          python - <<'PY'
+          import json
+          from datetime import datetime, timezone
+          from pathlib import Path
+
+          path = Path("data/latest.json")
+          data = json.loads(path.read_text(encoding="utf-8"))
+          generated = datetime.fromisoformat(data["generated_at"].replace("Z", "+00:00"))
+          age = (datetime.now(timezone.utc) - generated).total_seconds() / 3600
+          currencies = data.get("currencies", [])
+          codes = {item.get("code") for item in currencies}
+          expected = {"USD", "EUR", "GBP", "JPY", "CHF", "CAD", "AUD", "NZD"}
+          if age < -0.1 or age > 1:
+              raise SystemExit(f"Invalid snapshot timestamp: age={age:.2f} hours")
+          if codes != expected or len(currencies) != 8:
+              raise SystemExit(f"Expected all eight currencies; got {sorted(codes)}")
+          for item in currencies:
+              if item.get("score") is None:
+                  raise SystemExit(f"Missing structural score for {item.get('code')}")
+          print(f"Snapshot generated {age:.2f} hours ago; all eight currency records and scores present.")
+          for source in data.get("sources", []):
+              if source.get("status") != "ok":
+                  print("DATA QUALITY WARNING:", source.get("name"), source.get("status"))
+          for item in currencies:
+              for key in ("inflation", "gdp_growth", "unemployment"):
+                  metric = (item.get("metrics") or {}).get(key) or {}
+                  period = metric.get("period") or metric.get("year")
+                  if period:
+                      print(item["code"], key, period, metric.get("source"), metric.get("value"))
+          PY
       - name: Commit refreshed snapshots safely
         run: |
           git config user.name "github-actions[bot]"
