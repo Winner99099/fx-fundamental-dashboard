@@ -66,9 +66,9 @@ INDICATORS = {
 }
 WEIGHTS = {"inflation": 25.0, "gdp_growth": 20.0, "unemployment": 15.0}
 
-# Headline policy rates verified against central-bank publications on 10 Nov 2026.
+# Headline policy rates checked against official central-bank publications on 10 Dec 2026.
 # USD uses the upper end of the Fed target range for numeric comparisons; the
-# display label preserves the full target range. Recheck after each policy decision.
+# display label preserves the full target range. These values are reviewed manually after policy decisions.
 POLICY_RATES = {
     "USD": {"value": 4.25, "display": "4.00–4.25%", "basis": "Fed target range", "as_of": "2026-12-09", "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"},
     "EUR": {"value": 2.50, "display": "2.50%", "basis": "ECB deposit facility", "as_of": "2026-09-16", "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/index.en.html"},
@@ -76,7 +76,7 @@ POLICY_RATES = {
     "JPY": {"value": 1.25, "display": "1.25%", "basis": "BoJ short-term policy rate", "as_of": "2026-10-30", "url": "https://www.boj.or.jp/en/"},
     "CHF": {"value": 0.00, "display": "0.00%", "basis": "SNB policy rate", "as_of": "2026-09-24", "url": "https://www.snb.ch/en/"},
     "CAD": {"value": 2.75, "display": "2.75%", "basis": "BoC overnight rate target", "as_of": "2026-12-09", "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"},
-    "AUD": {"value": 4.85, "display": "4.85%", "basis": "RBA cash rate target", "as_of": "2026-11-04", "url": "https://www.rba.gov.au/"},
+    "AUD": {"value": 4.85, "display": "4.85%", "basis": "RBA cash rate target", "as_of": "2026-12-09", "url": "https://www.rba.gov.au/cash-rate-target-overview.html"},
     "NZD": {"value": 3.00, "display": "3.00%", "basis": "RBNZ official cash rate", "as_of": "2026-12-09", "url": "https://www.rbnz.govt.nz/monetary-policy/about-monetary-policy/the-official-cash-rate"},
 }
 
@@ -953,6 +953,25 @@ rbnz_decision = {
     "verification_source": "https://www.rbnz.govt.nz/monetary-policy/about-monetary-policy/the-official-cash-rate",
 }
 events_by_id[rbnz_decision["event_id"]] = rbnz_decision
+
+# Official Reserve Bank of Australia December decision fallback. The Board
+# held the cash rate at 4.85% on 8-Dec; the rate remained effective 9-Dec.
+rba_decision = {
+    "event_id": "rba-policy-rate-decision-2026-12-08",
+    "currency": "AUD",
+    "title": "Reserve Bank of Australia holds cash rate at 4.85%",
+    "summary": "Official RBA decision: on 8 December 2026, the Board unanimously held the cash rate target at 4.85%. Inflation remains elevated and broad-based, while demand for labour has eased. The Board judged that financial conditions should remain restrictive for a time; future decisions depend on the data and evolving outlook.",
+    "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
+    "time": "2026-12-08T03:30:00+00:00",
+    "published_at": "2026-12-08T03:30:00+00:00",
+    "source": "Reserve Bank of Australia",
+    "event_type": "central_bank_policy",
+    "impact": "High",
+    "bias": "Restrictive hold",
+    "direction": "Supportive but conditional",
+    "verification_source": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
+}
+events_by_id[rba_decision["event_id"]] = rba_decision
 events = list(events_by_id.values())
 
 # Verified correction for the 13-Nov-2026 US Core PPI release.
