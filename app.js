@@ -203,6 +203,8 @@ function newsSummary(e) {
   return (e.source||"The central bank")+" published an update concerning "+topic+". The feed did not include a detailed explanation; open the original release for figures, context and policy implications.";
 }
 function renderNews(targetId, filter="ALL", limit=100) {
+  const target=$(targetId);
+  if(!target) return;
   const calendarCurrencies = targetId==="calendar-list" ? selectedCalendarCurrencies() : null;
   const items = (snapshot?.events || []).filter(e => (filter==="ALL" || e.currency===filter) && (targetId!=="calendar-list" || (e.source==="Forex Factory" && calendarCurrencies.includes(e.currency)))).slice(0,limit);
   $(targetId).innerHTML = items.length ? items.map(e => {
@@ -497,7 +499,7 @@ async function loadSnapshot() {
     setupOverviewCurrencyFilter();
     setupCalendarCurrencyFilter();
     renderOverviewCoreRows(); renderOverviewCurrencyStrength(); renderUpcomingHighImpactNews(); renderCurrencyStrengthRows();
-    renderNews("overview-news","ALL",5); renderNews("news-list",$("news-filter").value); renderNews("calendar-list","ALL",100);
+    renderNews("release-news-list","ALL",100); renderNews("news-list",$("news-filter").value); renderNews("calendar-list","ALL",100);
     renderPairs(); renderBiasCards(); renderAIReview(); renderWorkflow(); renderSources(); renderReleaseTracker();
     const metricNews=$("metric-news"); if(metricNews) metricNews.textContent=data.events.length;
     const ok=(data.sources||[]).filter(s=>s.status==="ok").length;
@@ -514,7 +516,7 @@ async function loadSnapshot() {
     $("currency-rows").innerHTML=`<tr><td colspan="9" class="empty">Core data unavailable. ${error.message}</td></tr>`; $("currency-rows-full").innerHTML=`<tr><td colspan="4" class="empty">Currency analysis unavailable until the shared snapshot loads.</td></tr>`;
   } finally { $("refresh-btn").disabled=false; $("refresh-btn").textContent="↻ Refresh"; }
 }
-const titles={workflow:"Trading Workflow",overview:"Overview","pair-divergence":"Pair Divergence Watch",currencies:"Currency Strength",bias:"Pair Bias","ai-review":"AI Momentum Review",centralbank:"Central Bank Intelligence",pairs:"Pair Universe",technical:"Technical Entry",risk:"Risk Management",swap:"Swap Intelligence",news:"News Intelligence",calendar:"Event Risk",positioning:"CFTC Positioning",journal:"Trading Journal"};
+const titles={workflow:"Trading Workflow",overview:"Overview","pair-divergence":"Pair Divergence Watch",currencies:"Currency Strength",bias:"Pair Bias","ai-review":"AI Momentum Review","news-releases":"News & Releases",centralbank:"Central Bank Intelligence",pairs:"Pair Universe",technical:"Technical Entry",risk:"Risk Management",swap:"Swap Intelligence",news:"News Intelligence",calendar:"Event Risk",positioning:"CFTC Positioning",journal:"Trading Journal"};
 function navigate(view) {
   document.querySelectorAll(".view").forEach(v=>v.classList.toggle("active",v.id===`view-${view}`));
   document.querySelectorAll(".nav-item").forEach(b=>b.classList.toggle("active",b.dataset.view===view));
