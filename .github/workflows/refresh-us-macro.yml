@@ -7,7 +7,8 @@ on:
       - "scripts/update_us_macro.py"
       - ".github/workflows/refresh-us-macro.yml"
   schedule:
-    - cron: "*/15 * * * *"
+    # Stagger the US-only refresh 20 minutes after the main four-hour cycle.
+    - cron: "20 */4 * * *"
 
 concurrency:
   group: fx-dashboard-data-refresh
@@ -31,8 +32,11 @@ jobs:
         run: |
           python - <<'PY'
           import json
+          from datetime import datetime, timezone
           from pathlib import Path
           data = json.loads(Path("data/us_macro.json").read_text())
+          generated = datetime.fromisoformat(data["generated_at"].replace("Z", "+00:00"))
+          age = (datetime.now(timezone.utc) - generated).total_seconds() / 3600
           indicators = data.get("indicators", {})
           required = ["core_cpi", "core_pce", "nfp", "treasury_2y", "treasury_10y", "treasury_10y_real", "dxy", "yield_spread"]
           for key in required:
@@ -40,6 +44,8 @@ jobs:
               print(f"{key}: {item.get('value')} ({item.get('date')})")
           print("source_status:", data.get("source_status"))
           print("errors:", data.get("errors", {}))
+          if age < -0.1 or age > 1:
+              raise SystemExit(f"Invalid US macro snapshot timestamp: age={age:.2f} hours")
           if sum(indicators.get(key, {}).get("value") is not None for key in required) < 5:
               raise SystemExit("Collector returned insufficient usable indicator values")
           PY
