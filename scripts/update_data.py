@@ -1509,7 +1509,7 @@ for i, base_code in enumerate(pair_codes):
             record.setdefault("history", []).append(entry)
             record["history"] = record["history"][-120:]
             record["last_changed_at"] = now.isoformat()
-            if old is None:
+            if old is None or bias != old:
                 record["first_detected_at"] = now.isoformat()
             pair_change_count += 1
         elif not record.get("first_detected_at"):
