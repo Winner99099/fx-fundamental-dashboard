@@ -1465,6 +1465,64 @@ for currency in currencies:
     currency["release_tracker"] = tracker
 
 
+# Pair divergence history: persist pair-level bias changes across scheduled builds.
+PAIR_HISTORY_PATH = Path("data/pair_divergence_history.json")
+try:
+    PAIR_HISTORY = json.loads(PAIR_HISTORY_PATH.read_text(encoding="utf-8")) if PAIR_HISTORY_PATH.exists() else {"schema_version": 1, "pairs": {}}
+except Exception:
+    PAIR_HISTORY = {"schema_version": 1, "pairs": {}}
+PAIR_HISTORY.setdefault("pairs", {})
+previous_currency_map = {c.get("code"): c for c in PREVIOUS_SNAPSHOT.get("currencies", [])}
+current_currency_map = {c.get("code"): c for c in currencies}
+pair_codes = ["EUR", "GBP", "AUD", "NZD", "USD", "CAD", "CHF", "JPY"]
+pair_change_count = 0
+for i, base_code in enumerate(pair_codes):
+    for quote_code in pair_codes[i + 1:]:
+        pair = base_code + "/" + quote_code
+        base = current_currency_map.get(base_code, {})
+        quote = current_currency_map.get(quote_code, {})
+        base_score, quote_score = base.get("score"), quote.get("score")
+        spread = round(float(base_score) - float(quote_score), 2) if base_score is not None and quote_score is not None else None
+        bias = "BULLISH" if spread is not None and spread > 0.35 else "BEARISH" if spread is not None and spread < -0.35 else "NEUTRAL" if spread is not None else "UNVERIFIED"
+        record = PAIR_HISTORY["pairs"].setdefault(pair, {"history": []})
+        old = record.get("current_bias")
+        old_spread = record.get("current_spread")
+        events_for_pair = []
+        if old is None:
+            events_for_pair.append("baseline")
+        elif bias != old:
+            events_for_pair.append("bias_change")
+        if spread is not None and old_spread is not None:
+            for level in (1.0, 2.0):
+                if (abs(float(old_spread)) < level <= abs(spread)) or (abs(float(old_spread)) >= level > abs(spread)):
+                    events_for_pair.append("threshold_" + str(int(level)) + ("_crossed" if abs(spread) >= level else "_lost"))
+        changed = bool(events_for_pair)
+        if changed:
+            entry = {
+                "timestamp": now.isoformat(),
+                "spread": spread,
+                "previous_spread": old_spread,
+                "bias": bias,
+                "previous_bias": old,
+                "events": events_for_pair
+            }
+            record.setdefault("history", []).append(entry)
+            record["history"] = record["history"][-120:]
+            record["last_changed_at"] = now.isoformat()
+            if old is None:
+                record["first_detected_at"] = now.isoformat()
+            pair_change_count += 1
+        elif not record.get("first_detected_at"):
+            record["first_detected_at"] = now.isoformat()
+        record["current_bias"] = bias
+        record["current_spread"] = spread
+        record["last_observed_at"] = now.isoformat()
+PAIR_HISTORY["generated_at"] = now.isoformat()
+PAIR_HISTORY["tracking_note"] = "Pair change history starts at first successful tracking run; no earlier dates are inferred."
+PAIR_HISTORY_PATH.parent.mkdir(parents=True, exist_ok=True)
+PAIR_HISTORY_PATH.write_text(json.dumps(PAIR_HISTORY, indent=2), encoding="utf-8")
+print("Pair divergence history updated; recorded", pair_change_count, "pair change events.")
+
 # Daily FX technical snapshot: Yahoo Finance chart endpoint (unofficial, best-effort).
 # Missing/failed symbols remain null; technical readings never alter macro scores.
 def fetch_pair_technical(pair):
