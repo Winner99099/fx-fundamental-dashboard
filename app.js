@@ -1,7 +1,8 @@
 const CURRENCIES = ["USD","EUR","GBP","JPY","CHF","CAD","AUD","NZD"];
 const $ = (id) => document.getElementById(id);
 let snapshot = null;
-let aiReview = null;\nlet pairDivergenceHistory = null;
+let aiReview = null;
+let pairDivergenceHistory = null;
 
 function safeText(value, fallback="—") {
   return value === null || value === undefined || value === "" ? fallback : String(value);
@@ -350,7 +351,8 @@ function setupAICurrencyFilter(){
 }
 function renderAIReviewText(value){
  const safe=escapeHtml(value||"Not available");
- return safe.replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>").replace(/\n/g,"<br>");
+ return safe.replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>").replace(/
+/g,"<br>");
 }
 function renderAIReview(){
  const root=$("ai-review-panel");if(!root)return;
@@ -450,7 +452,8 @@ async function loadPairDivergenceHistory(){
     renderPairDivergenceHistory();
   }catch(_){pairDivergenceHistory=null;const root=$("pair-divergence-history");if(root)root.innerHTML='<div class="empty">Pair history will appear after the next successful data-collection workflow.</div>';const status=$("pair-history-status");if(status)status.textContent="AWAITING FIRST BUILD";}
 }
-\nfunction renderPairs() {
+
+function renderPairs() {
   const all=(snapshot?.currencies||[]).filter(c=>CURRENCIES.includes(c.code));
   if (all.length < 2) {
     const msg = `<div class="empty">Currency list is incomplete. Pair research pages remain available once the currency snapshot loads.</div>`;
@@ -594,7 +597,8 @@ $("journal-add").addEventListener("click",()=>{
 });
 $("journal-export").addEventListener("click",()=>{
   const rows=[["Date","Pair","Bias","Thesis"],...journalRead().map(e=>[e.date,e.pair,e.bias,e.thesis])];
-  const csv=rows.map(r=>r.map(v=>`"${String(v).replace(/"/g,'""')}"`).join(",")).join("\n");
+  const csv=rows.map(r=>r.map(v=>`"${String(v).replace(/"/g,'""')}"`).join(",")).join("
+");
   const url=URL.createObjectURL(new Blob([csv],{type:"text/csv"}));const a=document.createElement("a");a.href=url;a.download="macropulse-journal.csv";a.click();URL.revokeObjectURL(url);
 });
 journalRender();
