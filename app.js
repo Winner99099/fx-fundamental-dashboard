@@ -1,7 +1,7 @@
 const CURRENCIES = ["USD","EUR","GBP","JPY","CHF","CAD","AUD","NZD"];
 const $ = (id) => document.getElementById(id);
 let snapshot = null;
-let aiReview = null;
+let aiReview = null;\nlet pairDivergenceHistory = null;
 
 function safeText(value, fallback="—") {
   return value === null || value === undefined || value === "" ? fallback : String(value);
@@ -421,7 +421,36 @@ const steps=[['Trading Workflow','Start here · follow each decision gate','work
 $('workflow-steps').innerHTML=steps.map(s=>'<button class="workflow-step" data-go="'+s[2]+'"><span><b>'+s[0]+'</b><small>'+s[1]+'</small></span><span class="step-arrow">↗</span></button>').join('');
 const checks=['Both currencies have verified scores','Relative pair spread supports a directional bias','Central-bank policy assessment reviewed','Recent currency score changes reviewed','No conflicting high-impact release imminent','D1 trend agrees with fundamental bias','H4 entry setup confirmed','Stop loss, target and position risk defined'];let saved=[];try{saved=JSON.parse(localStorage.getItem('macropulse-pretrade')||'[]')}catch{};$('pretrade-checklist').innerHTML=checks.map((c,i)=>'<label class="check-row"><input type="checkbox" data-check="'+i+'" '+(saved.includes(i)?'checked':'')+'><span>'+c+'</span></label>').join('');
 const count=()=>{$('checklist-count').textContent=document.querySelectorAll('[data-check]:checked').length+' / 8'};document.querySelectorAll('[data-check]').forEach(x=>x.addEventListener('change',()=>{localStorage.setItem('macropulse-pretrade',JSON.stringify([...document.querySelectorAll('[data-check]:checked')].map(v=>+v.dataset.check)));count()}));count();document.querySelectorAll('[data-go]').forEach(b=>{if(!b.dataset.bound){b.dataset.bound='1';b.addEventListener('click',()=>navigate(b.dataset.go));}});}
-function renderPairs() {
+function renderPairDivergenceHistory(){
+  const root=$("pair-divergence-history"), filter=$("pair-history-filter"), status=$("pair-history-status");
+  if(!root)return;
+  const pairs=pairDivergenceHistory?.pairs||{};
+  const keys=Object.keys(pairs).sort();
+  if(filter && !filter.dataset.ready){
+    filter.innerHTML='<option value="ALL">All 28 pairs</option>'+keys.map(k=>'<option value="'+escapeHtml(k)+'">'+escapeHtml(k)+'</option>').join('');
+    filter.dataset.ready="1";
+    filter.addEventListener("change",renderPairDivergenceHistory);
+  }
+  const selected=filter?.value||"ALL";
+  const rows=keys.filter(k=>selected==="ALL"||k===selected).flatMap(pair=>(pairs[pair].history||[]).map(item=>({...item,pair}))).sort((a,b)=>new Date(b.timestamp)-new Date(a.timestamp)).slice(0,selected==="ALL"?30:60);
+  if(status)status.textContent=pairDivergenceHistory?"TRACKING SINCE "+(pairDivergenceHistory.generated_at?new Date(pairDivergenceHistory.generated_at).toLocaleDateString("en-SG",{timeZone:"Asia/Singapore",day:"2-digit",month:"short",year:"numeric"}):"—"):"HISTORY UNAVAILABLE";
+  if(!rows.length){root.innerHTML='<div class="empty">No pair changes recorded yet. The system will record changes from its first successful tracking run.</div>';return;}
+  root.innerHTML=rows.map(item=>{
+    const date=new Date(item.timestamp).toLocaleString("en-SG",{timeZone:"Asia/Singapore",day:"2-digit",month:"short",year:"numeric",hour:"2-digit",minute:"2-digit",hour12:false});
+    const spread=item.spread==null?"N/A":(item.spread>0?"+":"")+Number(item.spread).toFixed(2);
+    const event=(item.events||[]).map(x=>x==="bias_change"?"Bias changed":x==="baseline"?"Initial baseline":x.replaceAll("_"," ")).join(" · ");
+    return '<div class="history-row"><div><b>'+escapeHtml(item.pair)+'</b><small>'+escapeHtml(event)+'</small></div><div><strong>'+escapeHtml(item.bias||"UNVERIFIED")+'</strong><small>Spread '+escapeHtml(spread)+'</small></div><time>'+escapeHtml(date)+' SGT</time></div>';
+  }).join("");
+}
+async function loadPairDivergenceHistory(){
+  try{
+    const response=await fetch('data/pair_divergence_history.json?ts='+Date.now(),{cache:'no-store'});
+    if(!response.ok)throw new Error("History file not published yet");
+    pairDivergenceHistory=await response.json();
+    renderPairDivergenceHistory();
+  }catch(_){pairDivergenceHistory=null;const root=$("pair-divergence-history");if(root)root.innerHTML='<div class="empty">Pair history will appear after the next successful data-collection workflow.</div>';const status=$("pair-history-status");if(status)status.textContent="AWAITING FIRST BUILD";}
+}
+\nfunction renderPairs() {
   const all=(snapshot?.currencies||[]).filter(c=>CURRENCIES.includes(c.code));
   if (all.length < 2) {
     const msg = `<div class="empty">Currency list is incomplete. Pair research pages remain available once the currency snapshot loads.</div>`;
@@ -500,7 +529,7 @@ async function loadSnapshot() {
     setupCalendarCurrencyFilter();
     renderOverviewCoreRows(); renderOverviewCurrencyStrength(); renderUpcomingHighImpactNews(); renderCurrencyStrengthRows();
     renderNews("release-news-list","ALL",100); renderNews("news-list",$("news-filter").value); renderNews("calendar-list","ALL",100);
-    renderPairs(); renderBiasCards(); renderAIReview(); renderWorkflow(); renderSources(); renderReleaseTracker();
+    renderPairs(); renderPairDivergenceHistory(); renderBiasCards(); renderAIReview(); renderWorkflow(); renderSources(); renderReleaseTracker();
     const metricNews=$("metric-news"); if(metricNews) metricNews.textContent=data.events.length;
     const ok=(data.sources||[]).filter(s=>s.status==="ok").length;
     const macro=(data.sources||[]).filter(s=>(String(s.name||"").includes("World Bank") || String(s.name||"").includes("OECD")));
@@ -547,7 +576,7 @@ function setupThemeSelector(){
   });
 }
 function clock(){ $("clock").textContent=new Date().toLocaleTimeString("en-SG",{timeZone:"Asia/Singapore",hour12:false})+" SGT"; }
-setupThemeSelector(); clock(); setInterval(clock,1000); loadSnapshot(); setInterval(loadSnapshot,5*60*1000);
+setupThemeSelector(); clock(); setInterval(clock,1000); loadSnapshot(); loadPairDivergenceHistory(); setInterval(loadSnapshot,5*60*1000); setInterval(loadPairDivergenceHistory,5*60*1000);
 
 // Local-only trading journal
 function journalRead(){try{return JSON.parse(localStorage.getItem("macropulse-journal")||"[]")}catch{return[]}}
