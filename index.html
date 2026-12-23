@@ -7,7 +7,7 @@
 <meta name="description" content="Eight-currency macroeconomic and FX research dashboard.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261126-overview-filter2">
+<link rel="stylesheet" href="styles.css?v=20261223-pair-history1">
 <link rel="stylesheet" href="central-bank.css?v=20261127-policy8">
 </head>
 <body>
@@ -88,6 +88,12 @@
       <div class="section-heading"><div><div class="eyebrow">RELATIVE CURRENCY STRENGTH</div><h2>Pair Divergence Watch</h2><p>Rank currency pairs by the difference between their structural scores. A wider positive spread means the base currency has stronger structural fundamentals than the quote currency.</p></div><button class="text-button" data-go="pairs">Open full pair universe ↗</button></div>
       <div class="strength-filter divergence-filter" id="divergence-threshold-filter"><div><b>Filter by absolute variance</b><small>Tick one or more thresholds to show qualifying positive and negative spreads.</small></div><div class="strength-filter-options"><label><input type="checkbox" class="divergence-threshold-check" value="2"><span>Variance ≥ +2.00 or ≤ −2.00</span></label><label><input type="checkbox" class="divergence-threshold-check" value="1"><span>Variance ≥ +1.00 or ≤ −1.00</span></label></div><button type="button" class="text-button" id="divergence-clear-filter">Clear filter</button></div>
       <div class="panel"><div class="panel-head"><div><b>Structural divergences</b><p id="divergence-watch-description">Top 5 pairs ranked by positive structural score spread · refreshed with the latest snapshot</p></div><span class="tag tag-neutral" id="divergence-watch-count">TOP 5 PAIRS</span></div><div id="overview-pairs" class="empty">Pair ranking is unavailable until scored inputs exist.</div></div>
+      <div class="panel" id="pair-divergence-history-panel">
+        <div class="panel-head"><div><b>Pair divergence change history</b><p>Recorded changes in directional bias and divergence thresholds (SGT).</p></div><span class="tag tag-neutral" id="pair-history-status">LOADING HISTORY</span></div>
+        <div class="history-controls"><label for="pair-history-filter">Currency pair</label><select id="pair-history-filter" class="select"><option value="ALL">All 28 pairs</option></select></div>
+        <div id="pair-divergence-history" class="history-list"><div class="empty">Loading pair history…</div></div>
+        <p class="history-footnote">History begins when tracking is deployed. Earlier change dates are not reconstructed unless verified historical snapshots exist. Directional bias uses the dashboard's existing ±0.35 spread threshold.</p>
+      </div>
       <div class="notice"><b>How to read this watchlist</b><p>The spread is calculated as the base currency's Structural Score minus the quote currency's Structural Score. Positive readings favour the base currency; negative readings favour the quote currency. This is a relative fundamental ranking, not an entry signal. Check Short-Term Score, event risk and technical structure before trading.</p></div>
     </section>
 
