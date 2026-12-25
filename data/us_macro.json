@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-24T18:45:50.322858+00:00",
-  "source_status": "PARTIAL",
-  "available_indicators": 7,
+  "generated_at": "2026-12-25T00:16:40.096869+00:00",
+  "source_status": "OK",
+  "available_indicators": 8,
   "indicators": {
     "core_cpi": {
       "value": 2.9268,
@@ -230,14 +230,10 @@
       ]
     },
     "treasury_2y": {
-      "value": 4.86,
-      "date": "2026-12-23",
-      "change": 0.01,
+      "value": 4.85,
+      "date": "2026-12-24",
+      "change": -0.01,
       "history": [
-        {
-          "date": "2026-11-19",
-          "value": 4.76
-        },
         {
           "date": "2026-11-20",
           "value": 4.63
@@ -329,18 +325,18 @@
         {
           "date": "2026-12-23",
           "value": 4.86
+        },
+        {
+          "date": "2026-12-24",
+          "value": 4.85
         }
       ]
     },
     "treasury_10y": {
-      "value": 5.03,
-      "date": "2026-12-23",
+      "value": 5.04,
+      "date": "2026-12-24",
       "change": 0.01,
       "history": [
-        {
-          "date": "2026-11-19",
-          "value": 5.04
-        },
         {
           "date": "2026-11-20",
           "value": 4.92
@@ -432,18 +428,18 @@
         {
           "date": "2026-12-23",
           "value": 5.03
+        },
+        {
+          "date": "2026-12-24",
+          "value": 5.04
         }
       ]
     },
     "treasury_10y_real": {
-      "value": 2.86,
-      "date": "2026-12-23",
-      "change": 0.0,
+      "value": 2.87,
+      "date": "2026-12-24",
+      "change": 0.01,
       "history": [
-        {
-          "date": "2026-11-19",
-          "value": 2.88
-        },
         {
           "date": "2026-11-20",
           "value": 2.77
@@ -535,24 +531,121 @@
         {
           "date": "2026-12-23",
           "value": 2.86
+        },
+        {
+          "date": "2026-12-24",
+          "value": 2.87
         }
       ]
     },
     "dxy": {
-      "value": null,
-      "date": null,
-      "change": null,
-      "history": []
-    },
-    "yield_spread": {
-      "value": 0.17,
-      "date": "2026-12-23",
-      "change": 0.0,
+      "value": 106.2112,
+      "date": "2026-12-24",
+      "change": -0.1121,
       "history": [
         {
-          "date": "2026-11-19",
-          "value": 0.28
+          "date": "2026-11-23",
+          "value": 104.0873
         },
+        {
+          "date": "2026-11-24",
+          "value": 103.8842
+        },
+        {
+          "date": "2026-11-25",
+          "value": 104.0372
+        },
+        {
+          "date": "2026-11-26",
+          "value": 103.7374
+        },
+        {
+          "date": "2026-11-27",
+          "value": 103.8707
+        },
+        {
+          "date": "2026-11-30",
+          "value": 104.3708
+        },
+        {
+          "date": "2026-12-01",
+          "value": 104.2916
+        },
+        {
+          "date": "2026-12-02",
+          "value": 104.8031
+        },
+        {
+          "date": "2026-12-03",
+          "value": 104.9179
+        },
+        {
+          "date": "2026-12-04",
+          "value": 105.2038
+        },
+        {
+          "date": "2026-12-07",
+          "value": 104.6795
+        },
+        {
+          "date": "2026-12-08",
+          "value": 104.8592
+        },
+        {
+          "date": "2026-12-09",
+          "value": 104.6367
+        },
+        {
+          "date": "2026-12-10",
+          "value": 104.8942
+        },
+        {
+          "date": "2026-12-11",
+          "value": 105.1875
+        },
+        {
+          "date": "2026-12-14",
+          "value": 105.8074
+        },
+        {
+          "date": "2026-12-15",
+          "value": 106.0414
+        },
+        {
+          "date": "2026-12-16",
+          "value": 106.3098
+        },
+        {
+          "date": "2026-12-17",
+          "value": 106.1502
+        },
+        {
+          "date": "2026-12-18",
+          "value": 106.1759
+        },
+        {
+          "date": "2026-12-21",
+          "value": 106.1408
+        },
+        {
+          "date": "2026-12-22",
+          "value": 106.2089
+        },
+        {
+          "date": "2026-12-23",
+          "value": 106.3233
+        },
+        {
+          "date": "2026-12-24",
+          "value": 106.2112
+        }
+      ]
+    },
+    "yield_spread": {
+      "value": 0.19,
+      "date": "2026-12-24",
+      "change": 0.02,
+      "history": [
         {
           "date": "2026-11-20",
           "value": 0.29
@@ -644,6 +737,10 @@
         {
           "date": "2026-12-23",
           "value": 0.17
+        },
+        {
+          "date": "2026-12-24",
+          "value": 0.19
         }
       ]
     }
@@ -660,9 +757,7 @@
     "probability_source": "CME FedWatch \u00b7 30-Day Fed Funds futures",
     "probability_url": "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html"
   },
-  "errors": {
-    "dxy": "The read operation timed out"
-  },
+  "errors": {},
   "sources": {
     "core_cpi": "BLS series CUSR0000SA0L1E (seasonally adjusted CPI less food and energy)",
     "core_pce": "BEA Core PCE via FXMacroData public USD endpoint; no API key, latest 90 days, 15-minute release delay",
