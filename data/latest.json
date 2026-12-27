@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-27T03:45:34.648751+00:00",
+  "generated_at": "2026-12-27T10:52:57.861369+00:00",
   "timezone": "UTC (displayed in SGT)",
   "model": "v8-event-aware-short-term-score",
   "history_window_days": 90,
@@ -30,7 +30,7 @@
   "currencies": [
     {
       "code": "USD",
-      "score": 0.94,
+      "score": 0.65,
       "confidence": "Low",
       "data_status": "Provisional \u00b7 80% model weight covered \u00b7 unemployment latest high-frequency source captured (2026-11) \u00b7 economic-surprise data not connected",
       "country_proxy": "United States",
@@ -43,7 +43,7 @@
       "inflation": 3.6770105083888227,
       "inflation_year": 2026,
       "inflation_period": "2026-11",
-      "gdp_growth": 2.282564492,
+      "gdp_growth": 2.290199389,
       "gdp_growth_year": 2026,
       "gdp_growth_period": "2026-Q3",
       "unemployment": 4.0,
@@ -91,13 +91,13 @@
           "url": "https://www.bls.gov/cpi/"
         },
         "gdp_growth": {
-          "value": 2.282564492,
+          "value": 2.290199389,
           "period": "2026-Q3",
           "year": 2026,
           "history": [
             {
               "period": "2026-Q3",
-              "value": 2.282564492
+              "value": 2.290199389
             },
             {
               "period": "2026-Q2",
@@ -120,7 +120,7 @@
               "value": 2.420614103
             }
           ],
-          "score": 2.01,
+          "score": 0.87,
           "label": "Real GDP growth, year-on-year (%)",
           "source": "OECD",
           "url": "https://data-explorer.oecd.org/"
@@ -155,7 +155,7 @@
               "value": 4.2
             }
           ],
-          "score": 0.75,
+          "score": 0.72,
           "label": "Unemployment rate, seasonally adjusted (%)",
           "source": "OECD",
           "url": "https://data-explorer.oecd.org/"
@@ -173,16 +173,16 @@
       "score_components": {
         "policy_rate_level": 1.3,
         "inflation_vs_target": -1.0,
-        "gdp_growth": 2.01,
-        "employment": 0.75,
+        "gdp_growth": 0.87,
+        "employment": 0.72,
         "economic_surprises": null
       },
-      "structural_update_status": "relative_score_changed",
-      "structural_update_note": "Relative score changed after peer-currency data updates",
-      "structural_update_date": "2026-12-27",
-      "structural_update_date_basis": "snapshot date",
-      "previous_structural_score": 0.93,
-      "structural_score_delta": 0.01,
+      "structural_update_status": "core_data_updated",
+      "structural_update_note": "Updated: GDP",
+      "structural_update_date": "2026-Q3",
+      "structural_update_date_basis": "data period",
+      "previous_structural_score": 0.94,
+      "structural_score_delta": -0.29,
       "fundamental_trend_score": 2.5,
       "fundamental_trend_status": "Trend from latest dated GDP, unemployment and inflation-vs-target series",
       "fundamental_trend_persistence": "Early \u00b7 needs confirmation",
@@ -191,9 +191,9 @@
       "event_surprise_count": 1,
       "event_score_half_life_hours": 36,
       "last_event_surprise_at": "2026-12-22T15:00:00+00:00",
-      "short_term_score": 1.52,
+      "short_term_score": 1.38,
       "short_term_score_components": {
-        "structural": 0.94,
+        "structural": 0.65,
         "recent_macro_trend": 2.5,
         "verified_event_surprise": 1.7
       },
@@ -204,9 +204,9 @@
       },
       "short_term_score_status": "Weighted structural + macro trend + verified event surprises; available weights renormalised",
       "momentum_persistence": "Fading",
-      "momentum_persistence_detail": "Latest scored catalyst was 109h ago; event impact decays with a 36h half-life",
+      "momentum_persistence_detail": "Latest scored catalyst was 116h ago; event impact decays with a 36h half-life",
       "momentum_aligned_count": 1,
-      "momentum_latest_age_hours": 108.8,
+      "momentum_latest_age_hours": 115.9,
       "last_release_reference": {
         "title": "Core PCE Price Index m/m",
         "time": "2026-12-23T13:30:00+00:00",
@@ -272,7 +272,7 @@
     },
     {
       "code": "EUR",
-      "score": -1.12,
+      "score": -1.07,
       "confidence": "Low",
       "data_status": "Provisional \u00b7 80% model weight covered \u00b7 unemployment latest high-frequency source captured (2026-10) \u00b7 economic-surprise data not connected",
       "country_proxy": "Euro area",
@@ -362,7 +362,7 @@
               "value": 1.382346609
             }
           ],
-          "score": -1.76,
+          "score": -1.53,
           "label": "Real GDP growth, year-on-year (%)",
           "source": "OECD",
           "url": "https://data-explorer.oecd.org/"
@@ -397,7 +397,7 @@
               "value": 6.4
             }
           ],
-          "score": -1.8,
+          "score": -1.84,
           "label": "Unemployment rate, seasonally adjusted (%)",
           "source": "OECD",
           "url": "https://data-explorer.oecd.org/"
@@ -415,16 +415,16 @@
       "score_components": {
         "policy_rate_level": -0.35,
         "inflation_vs_target": -1.14,
-        "gdp_growth": -1.76,
-        "employment": -1.8,
+        "gdp_growth": -1.53,
+        "employment": -1.84,
         "economic_surprises": null
       },
       "structural_update_status": "relative_score_changed",
       "structural_update_note": "Relative score changed after peer-currency data updates",
       "structural_update_date": "2026-12-27",
       "structural_update_date_basis": "snapshot date",
-      "previous_structural_score": -1.13,
-      "structural_score_delta": 0.01,
+      "previous_structural_score": -1.12,
+      "structural_score_delta": 0.05,
       "fundamental_trend_score": 0.83,
       "fundamental_trend_status": "Trend from latest dated GDP, unemployment and inflation-vs-target series",
       "fundamental_trend_persistence": "Mixed \u00b7 losing alignment",
@@ -433,9 +433,9 @@
       "event_surprise_count": 0,
       "event_score_half_life_hours": 36,
       "last_event_surprise_at": null,
-      "short_term_score": -0.47,
+      "short_term_score": -0.44,
       "short_term_score_components": {
-        "structural": -1.12,
+        "structural": -1.07,
         "recent_macro_trend": 0.83
       },
       "short_term_score_weights": {
@@ -510,9 +510,9 @@
     },
     {
       "code": "GBP",
-      "score": 0.38,
+      "score": 0.33,
       "confidence": "Low",
-      "data_status": "Provisional \u00b7 80% model weight covered \u00b7 unemployment latest high-frequency source captured (2026-09) \u00b7 economic-surprise data not connected",
+      "data_status": "Provisional \u00b7 80% model weight covered \u00b7 unemployment latest high-frequency source captured (2026-08) \u00b7 economic-surprise data not connected",
       "country_proxy": "United Kingdom",
       "data_year": 2026,
       "policy_rate": 4.0,
@@ -522,13 +522,13 @@
       "policy_rate_source": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026",
       "inflation": 3.6,
       "inflation_year": 2026,
-      "inflation_period": "2026-11",
-      "gdp_growth": 1.83136887,
+      "inflation_period": "2026-10",
+      "gdp_growth": 1.942205489,
       "gdp_growth_year": 2026,
       "gdp_growth_period": "2026-Q3",
-      "unemployment": 4.7,
+      "unemployment": 4.6,
       "unemployment_year": 2026,
-      "unemployment_period": "2026-09",
+      "unemployment_period": "2026-08",
       "unemployment_source": "OECD",
       "unemployment_source_url": "https://data-explorer.oecd.org/",
       "abs_employment_change_k": null,
@@ -537,13 +537,9 @@
       "metrics": {
         "inflation": {
           "value": 3.6,
-          "period": "2026-11",
+          "period": "2026-10",
           "year": 2026,
           "history": [
-            {
-              "period": "2026-11",
-              "value": 3.6
-            },
             {
               "period": "2026-10",
               "value": 3.6
@@ -563,6 +559,10 @@
             {
               "period": "2026-06",
               "value": 2.6
+            },
+            {
+              "period": "2026-05",
+              "value": 2.8
             }
           ],
           "score": -0.54,
@@ -571,49 +571,45 @@
           "url": "https://data-explorer.oecd.org/"
         },
         "gdp_growth": {
-          "value": 1.83136887,
+          "value": 1.942205489,
           "period": "2026-Q3",
           "year": 2026,
           "history": [
             {
               "period": "2026-Q3",
-              "value": 1.83136887
+              "value": 1.942205489
             },
             {
               "period": "2026-Q2",
-              "value": 1.393512288
+              "value": 1.372599483
             },
             {
               "period": "2026-Q1",
-              "value": 0.910210375
+              "value": 0.842683241
             },
             {
               "period": "2025-Q4",
-              "value": 0.853768803
+              "value": 0.801572732
             },
             {
               "period": "2025-Q3",
-              "value": 1.133606022
+              "value": 1.152854639
             },
             {
               "period": "2025-Q2",
-              "value": 1.116542094
+              "value": 1.142021345
             }
           ],
-          "score": 0.3,
+          "score": 0.04,
           "label": "Real GDP growth, year-on-year (%)",
           "source": "OECD",
           "url": "https://data-explorer.oecd.org/"
         },
         "unemployment": {
-          "value": 4.7,
-          "period": "2026-09",
+          "value": 4.6,
+          "period": "2026-08",
           "year": 2026,
           "history": [
-            {
-              "period": "2026-09",
-              "value": 4.7
-            },
             {
               "period": "2026-08",
               "value": 4.6
@@ -633,9 +629,13 @@
             {
               "period": "2026-04",
               "value": 4.9
+            },
+            {
+              "period": "2026-03",
+              "value": 4.9
             }
           ],
-          "score": 0.06,
+          "score": 0.13,
           "label": "Unemployment rate, seasonally adjusted (%)",
           "source": "OECD",
           "url": "https://data-explorer.oecd.org/"
@@ -653,28 +653,28 @@
       "score_components": {
         "policy_rate_level": 1.06,
         "inflation_vs_target": -0.54,
-        "gdp_growth": 0.3,
-        "employment": 0.06,
+        "gdp_growth": 0.04,
+        "employment": 0.13,
         "economic_surprises": null
       },
       "structural_update_status": "core_data_updated",
-      "structural_update_note": "Updated: Employment",
-      "structural_update_date": "2026-09",
-      "structural_update_date_basis": "data period",
-      "previous_structural_score": 0.39,
-      "structural_score_delta": -0.01,
-      "fundamental_trend_score": 0.0,
+      "structural_update_note": "Updated: Inflation, GDP, Employment",
+      "structural_update_date": "2026-12-11",
+      "structural_update_date_basis": "release date",
+      "previous_structural_score": 0.38,
+      "structural_score_delta": -0.05,
+      "fundamental_trend_score": 0.83,
       "fundamental_trend_status": "Trend from latest dated GDP, unemployment and inflation-vs-target series",
-      "fundamental_trend_persistence": "Mixed \u00b7 losing alignment",
-      "fundamental_trend_detail": "gdp growth improving; unemployment deteriorating \u00b7 0/8 recent changes aligned",
+      "fundamental_trend_persistence": "Building \u00b7 repeated trend",
+      "fundamental_trend_detail": "gdp growth improving; unemployment improving; inflation deteriorating \u00b7 5/8 recent changes aligned",
       "event_score": null,
       "event_surprise_count": 0,
       "event_score_half_life_hours": 36,
       "last_event_surprise_at": null,
-      "short_term_score": 0.25,
+      "short_term_score": 0.5,
       "short_term_score_components": {
-        "structural": 0.38,
-        "recent_macro_trend": 0.0
+        "structural": 0.33,
+        "recent_macro_trend": 0.83
       },
       "short_term_score_weights": {
         "structural": 66.7,
@@ -737,10 +737,10 @@
         {
           "key": "unemployment",
           "label": "Employment / unemployment",
-          "release_period": "2026-09",
-          "actual": "4.7%",
-          "previous": "4.6%",
-          "change": 0.1,
+          "release_period": "2026-08",
+          "actual": "4.6%",
+          "previous": "4.7%",
+          "change": -0.1,
           "status": "official_data",
           "url": "https://data-explorer.oecd.org/",
           "source": "OECD",
@@ -750,7 +750,7 @@
     },
     {
       "code": "JPY",
-      "score": 0.2,
+      "score": 0.31,
       "confidence": "Low",
       "data_status": "Provisional \u00b7 80% model weight covered \u00b7 unemployment latest high-frequency source captured (2026-10) \u00b7 economic-surprise data not connected",
       "country_proxy": "Japan",
@@ -760,9 +760,9 @@
       "policy_rate_basis": "BoJ short-term policy rate",
       "policy_rate_as_of": "2026-10-30",
       "policy_rate_source": "https://www.boj.or.jp/en/",
-      "inflation": 2.5,
+      "inflation": 2.3,
       "inflation_year": 2026,
-      "inflation_period": "2026-11",
+      "inflation_period": "2026-10",
       "gdp_growth": 1.112350793,
       "gdp_growth_year": 2026,
       "gdp_growth_period": "2026-Q3",
@@ -776,14 +776,10 @@
       "abs_employment_period": null,
       "metrics": {
         "inflation": {
-          "value": 2.5,
-          "period": "2026-11",
+          "value": 2.3,
+          "period": "2026-10",
           "year": 2026,
           "history": [
-            {
-              "period": "2026-11",
-              "value": 2.5
-            },
             {
               "period": "2026-10",
               "value": 2.3
@@ -803,6 +799,10 @@
             {
               "period": "2026-06",
               "value": 1.6
+            },
+            {
+              "period": "2026-05",
+              "value": 1.5
             }
           ],
           "score": 5.0,
@@ -840,7 +840,7 @@
               "value": 2.010505436
             }
           ],
-          "score": -2.42,
+          "score": -1.94,
           "label": "Real GDP growth, year-on-year (%)",
           "source": "OECD",
           "url": "https://data-explorer.oecd.org/"
@@ -875,7 +875,7 @@
               "value": 2.5
             }
           ],
-          "score": 2.33,
+          "score": 2.29,
           "label": "Unemployment rate, seasonally adjusted (%)",
           "source": "OECD",
           "url": "https://data-explorer.oecd.org/"
@@ -893,27 +893,27 @@
       "score_components": {
         "policy_rate_level": -1.53,
         "inflation_vs_target": 5.0,
-        "gdp_growth": -2.42,
-        "employment": 2.33,
+        "gdp_growth": -1.94,
+        "employment": 2.29,
         "economic_surprises": null
       },
-      "structural_update_status": "relative_score_changed",
-      "structural_update_note": "Relative score changed after peer-currency data updates",
-      "structural_update_date": "2026-12-27",
-      "structural_update_date_basis": "snapshot date",
-      "previous_structural_score": 0.19,
-      "structural_score_delta": 0.01,
+      "structural_update_status": "core_data_updated",
+      "structural_update_note": "Updated: Inflation",
+      "structural_update_date": "2026-10",
+      "structural_update_date_basis": "data period",
+      "previous_structural_score": 0.2,
+      "structural_score_delta": 0.11,
       "fundamental_trend_score": 0.0,
       "fundamental_trend_status": "Trend from latest dated GDP, unemployment and inflation-vs-target series",
       "fundamental_trend_persistence": "Mixed \u00b7 losing alignment",
-      "fundamental_trend_detail": "gdp growth improving; inflation deteriorating \u00b7 0/7 recent changes aligned",
+      "fundamental_trend_detail": "gdp growth improving; inflation deteriorating \u00b7 0/6 recent changes aligned",
       "event_score": null,
       "event_surprise_count": 0,
       "event_score_half_life_hours": 36,
       "last_event_surprise_at": null,
-      "short_term_score": 0.13,
+      "short_term_score": 0.21,
       "short_term_score_components": {
-        "structural": 0.2,
+        "structural": 0.31,
         "recent_macro_trend": 0.0
       },
       "short_term_score_weights": {
@@ -988,7 +988,7 @@
     },
     {
       "code": "CHF",
-      "score": 0.89,
+      "score": 0.4,
       "confidence": "Low",
       "data_status": "Provisional \u00b7 65% model weight covered \u00b7 unemployment annual fallback \u00b7 stale for short-term analysis (2025) \u00b7 economic-surprise data not connected",
       "country_proxy": "Switzerland",
@@ -1078,7 +1078,7 @@
               "value": 1.80853246
             }
           ],
-          "score": 3.22,
+          "score": 1.62,
           "label": "Real GDP growth, year-on-year (%)",
           "source": "OECD",
           "url": "https://data-explorer.oecd.org/"
@@ -1129,16 +1129,16 @@
       "score_components": {
         "policy_rate_level": -2.71,
         "inflation_vs_target": 5.0,
-        "gdp_growth": 3.22,
+        "gdp_growth": 1.62,
         "employment": null,
         "economic_surprises": null
       },
-      "structural_update_status": "core_data_updated",
-      "structural_update_note": "Updated: Employment",
-      "structural_update_date": "2025",
-      "structural_update_date_basis": "data period",
+      "structural_update_status": "relative_score_changed",
+      "structural_update_note": "Relative score changed after peer-currency data updates",
+      "structural_update_date": "2026-12-27",
+      "structural_update_date_basis": "snapshot date",
       "previous_structural_score": 0.89,
-      "structural_score_delta": 0.0,
+      "structural_score_delta": -0.49,
       "fundamental_trend_score": 0.0,
       "fundamental_trend_status": "Trend from latest dated GDP, unemployment and inflation-vs-target series",
       "fundamental_trend_persistence": "Mixed \u00b7 losing alignment",
@@ -1147,9 +1147,9 @@
       "event_surprise_count": 0,
       "event_score_half_life_hours": 36,
       "last_event_surprise_at": null,
-      "short_term_score": 0.59,
+      "short_term_score": 0.27,
       "short_term_score_components": {
-        "structural": 0.89,
+        "structural": 0.4,
         "recent_macro_trend": 0.0
       },
       "short_term_score_weights": {
@@ -1224,7 +1224,7 @@
     },
     {
       "code": "CAD",
-      "score": 0.47,
+      "score": -0.05,
       "confidence": "Low",
       "data_status": "Provisional \u00b7 80% model weight covered \u00b7 unemployment latest high-frequency source captured (2026-11) \u00b7 economic-surprise data not connected",
       "country_proxy": "Canada",
@@ -1234,9 +1234,9 @@
       "policy_rate_basis": "BoC overnight rate target",
       "policy_rate_as_of": "2026-12-09",
       "policy_rate_source": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "inflation": 2.35792,
+      "inflation": 3.085299,
       "inflation_year": 2026,
-      "inflation_period": "2026-11",
+      "inflation_period": "2026-10",
       "gdp_growth": 1.622555666,
       "gdp_growth_year": 2026,
       "gdp_growth_period": "2026-Q3",
@@ -1250,14 +1250,10 @@
       "abs_employment_period": null,
       "metrics": {
         "inflation": {
-          "value": 2.35792,
-          "period": "2026-11",
+          "value": 3.085299,
+          "period": "2026-10",
           "year": 2026,
           "history": [
-            {
-              "period": "2026-11",
-              "value": 2.35792
-            },
             {
               "period": "2026-10",
               "value": 3.085299
@@ -1277,9 +1273,13 @@
             {
               "period": "2026-06",
               "value": 2.798054
+            },
+            {
+              "period": "2026-05",
+              "value": 3.225806
             }
           ],
-          "score": 5.0,
+          "score": 2.55,
           "label": "CPI inflation, year-on-year (%)",
           "source": "OECD",
           "url": "https://data-explorer.oecd.org/"
@@ -1314,7 +1314,7 @@
               "value": 2.199263695
             }
           ],
-          "score": -0.49,
+          "score": -0.72,
           "label": "Real GDP growth, year-on-year (%)",
           "source": "OECD",
           "url": "https://data-explorer.oecd.org/"
@@ -1349,7 +1349,7 @@
               "value": 6.5
             }
           ],
-          "score": -1.61,
+          "score": -1.64,
           "label": "Unemployment rate, seasonally adjusted (%)",
           "source": "OECD",
           "url": "https://data-explorer.oecd.org/"
@@ -1366,28 +1366,28 @@
       "errors": [],
       "score_components": {
         "policy_rate_level": -0.12,
-        "inflation_vs_target": 5.0,
-        "gdp_growth": -0.49,
-        "employment": -1.61,
+        "inflation_vs_target": 2.55,
+        "gdp_growth": -0.72,
+        "employment": -1.64,
         "economic_surprises": null
       },
-      "structural_update_status": "relative_score_changed",
-      "structural_update_note": "Relative score changed after peer-currency data updates",
-      "structural_update_date": "2026-12-27",
-      "structural_update_date_basis": "snapshot date",
-      "previous_structural_score": 0.46,
-      "structural_score_delta": 0.01,
+      "structural_update_status": "core_data_updated",
+      "structural_update_note": "Updated: Inflation",
+      "structural_update_date": "2026-10",
+      "structural_update_date_basis": "data period",
+      "previous_structural_score": 0.47,
+      "structural_score_delta": -0.52,
       "fundamental_trend_score": 2.5,
       "fundamental_trend_status": "Trend from latest dated GDP, unemployment and inflation-vs-target series",
-      "fundamental_trend_persistence": "Early \u00b7 needs confirmation",
-      "fundamental_trend_detail": "gdp growth improving; unemployment improving; inflation improving \u00b7 5/9 recent changes aligned",
+      "fundamental_trend_persistence": "Mixed \u00b7 losing alignment",
+      "fundamental_trend_detail": "gdp growth improving; unemployment improving; inflation improving \u00b7 4/9 recent changes aligned",
       "event_score": null,
       "event_surprise_count": 0,
       "event_score_half_life_hours": 36,
       "last_event_surprise_at": null,
-      "short_term_score": 1.15,
+      "short_term_score": 0.8,
       "short_term_score_components": {
-        "structural": 0.47,
+        "structural": -0.05,
         "recent_macro_trend": 2.5
       },
       "short_term_score_weights": {
@@ -1462,9 +1462,9 @@
     },
     {
       "code": "AUD",
-      "score": 0.94,
+      "score": 0.76,
       "confidence": "Low",
-      "data_status": "Provisional \u00b7 80% model weight covered \u00b7 unemployment latest high-frequency source captured (2026-11) \u00b7 economic-surprise data not connected",
+      "data_status": "Provisional \u00b7 80% model weight covered \u00b7 unemployment latest high-frequency source captured (2026-10) \u00b7 economic-surprise data not connected",
       "country_proxy": "Australia",
       "data_year": 2026,
       "policy_rate": 4.85,
@@ -1478,9 +1478,9 @@
       "gdp_growth": 1.909206319,
       "gdp_growth_year": 2026,
       "gdp_growth_period": "2026-Q3",
-      "unemployment": 4.830832,
+      "unemployment": 4.864832,
       "unemployment_year": 2026,
-      "unemployment_period": "2026-11",
+      "unemployment_period": "2026-10",
       "unemployment_source": "OECD",
       "unemployment_source_url": "https://data-explorer.oecd.org/",
       "abs_employment_change_k": null,
@@ -1552,42 +1552,42 @@
               "value": 2.318967308
             }
           ],
-          "score": 0.6,
+          "score": -0.04,
           "label": "Real GDP growth, year-on-year (%)",
           "source": "OECD",
           "url": "https://data-explorer.oecd.org/"
         },
         "unemployment": {
-          "value": 4.830832,
-          "period": "2026-11",
+          "value": 4.864832,
+          "period": "2026-10",
           "year": 2026,
           "history": [
             {
-              "period": "2026-11",
-              "value": 4.830832
-            },
-            {
               "period": "2026-10",
-              "value": 4.86222
+              "value": 4.864832
             },
             {
               "period": "2026-09",
-              "value": 4.742366
+              "value": 4.741888
             },
             {
               "period": "2026-08",
-              "value": 4.668953
+              "value": 4.669275
             },
             {
               "period": "2026-07",
-              "value": 4.501497
+              "value": 4.501278
             },
             {
               "period": "2026-06",
-              "value": 4.450706
+              "value": 4.453831
+            },
+            {
+              "period": "2026-05",
+              "value": 4.395902
             }
           ],
-          "score": -0.06,
+          "score": -0.13,
           "label": "Unemployment rate, seasonally adjusted (%)",
           "source": "OECD",
           "url": "https://data-explorer.oecd.org/"
@@ -1607,28 +1607,28 @@
       "score_components": {
         "policy_rate_level": 1.86,
         "inflation_vs_target": 0.54,
-        "gdp_growth": 0.6,
-        "employment": -0.06,
+        "gdp_growth": -0.04,
+        "employment": -0.13,
         "economic_surprises": null
       },
-      "structural_update_status": "relative_score_changed",
-      "structural_update_note": "Relative score changed after peer-currency data updates",
-      "structural_update_date": "2026-12-27",
-      "structural_update_date_basis": "snapshot date",
-      "previous_structural_score": 0.93,
-      "structural_score_delta": 0.01,
-      "fundamental_trend_score": 0.83,
+      "structural_update_status": "core_data_updated",
+      "structural_update_note": "Updated: Employment",
+      "structural_update_date": "2026-12-17",
+      "structural_update_date_basis": "release date",
+      "previous_structural_score": 0.94,
+      "structural_score_delta": -0.18,
+      "fundamental_trend_score": -0.83,
       "fundamental_trend_status": "Trend from latest dated GDP, unemployment and inflation-vs-target series",
-      "fundamental_trend_persistence": "Mixed \u00b7 losing alignment",
-      "fundamental_trend_detail": "gdp growth deteriorating; unemployment improving; inflation improving \u00b7 3/9 recent changes aligned",
+      "fundamental_trend_persistence": "Persistent \u00b7 broadening",
+      "fundamental_trend_detail": "gdp growth deteriorating; unemployment deteriorating; inflation improving \u00b7 7/9 recent changes aligned",
       "event_score": null,
       "event_surprise_count": 0,
       "event_score_half_life_hours": 36,
       "last_event_surprise_at": null,
-      "short_term_score": 0.9,
+      "short_term_score": 0.23,
       "short_term_score_components": {
-        "structural": 0.94,
-        "recent_macro_trend": 0.83
+        "structural": 0.76,
+        "recent_macro_trend": -0.83
       },
       "short_term_score_weights": {
         "structural": 66.7,
@@ -1689,10 +1689,10 @@
         {
           "key": "unemployment",
           "label": "Employment / unemployment",
-          "release_period": "2026-11",
-          "actual": "4.8%",
-          "previous": "4.9%",
-          "change": -0.1,
+          "release_period": "2026-10",
+          "actual": "4.9%",
+          "previous": "4.7%",
+          "change": 0.2,
           "status": "official_data",
           "url": "https://data-explorer.oecd.org/",
           "source": "OECD",
@@ -1702,7 +1702,7 @@
     },
     {
       "code": "NZD",
-      "score": -0.32,
+      "score": 0.23,
       "confidence": "Low",
       "data_status": "Provisional \u00b7 65% model weight covered \u00b7 unemployment annual fallback \u00b7 stale for short-term analysis (2025) \u00b7 economic-surprise data not connected",
       "country_proxy": "New Zealand",
@@ -1715,9 +1715,9 @@
       "inflation": 3.714936,
       "inflation_year": 2026,
       "inflation_period": "2026-Q3",
-      "gdp_growth": 1.672126963,
+      "gdp_growth": 2.550736229,
       "gdp_growth_year": 2026,
-      "gdp_growth_period": "2026-Q3",
+      "gdp_growth_period": "2026-Q2",
       "unemployment": 5.076,
       "unemployment_year": 2025,
       "unemployment_period": "2025",
@@ -1763,36 +1763,36 @@
           "url": "https://data-explorer.oecd.org/"
         },
         "gdp_growth": {
-          "value": 1.672126963,
-          "period": "2026-Q3",
+          "value": 2.550736229,
+          "period": "2026-Q2",
           "year": 2026,
           "history": [
             {
-              "period": "2026-Q3",
-              "value": 1.672126963
-            },
-            {
               "period": "2026-Q2",
-              "value": 2.308232026
+              "value": 2.550736229
             },
             {
               "period": "2026-Q1",
-              "value": 1.316554826
+              "value": 1.667778519
             },
             {
               "period": "2025-Q4",
-              "value": 1.381057332
+              "value": 1.582985058
             },
             {
               "period": "2025-Q3",
-              "value": 1.008523745
+              "value": 1.200469874
             },
             {
               "period": "2025-Q2",
-              "value": -1.110151371
+              "value": -0.858053097
+            },
+            {
+              "period": "2025-Q1",
+              "value": -0.715886191
             }
           ],
-          "score": -0.3,
+          "score": 1.49,
           "label": "Real GDP growth, year-on-year (%)",
           "source": "OECD",
           "url": "https://data-explorer.oecd.org/"
@@ -1843,28 +1843,28 @@
       "score_components": {
         "policy_rate_level": 0.12,
         "inflation_vs_target": -1.23,
-        "gdp_growth": -0.3,
+        "gdp_growth": 1.49,
         "employment": null,
         "economic_surprises": null
       },
       "structural_update_status": "core_data_updated",
       "structural_update_note": "Updated: GDP",
-      "structural_update_date": "2026-Q3",
+      "structural_update_date": "2026-Q2",
       "structural_update_date_basis": "data period",
       "previous_structural_score": -0.32,
-      "structural_score_delta": 0.0,
-      "fundamental_trend_score": 0.0,
+      "structural_score_delta": 0.55,
+      "fundamental_trend_score": 2.5,
       "fundamental_trend_status": "Trend from latest dated GDP, unemployment and inflation-vs-target series",
-      "fundamental_trend_persistence": "Mixed \u00b7 losing alignment",
-      "fundamental_trend_detail": "gdp growth deteriorating; inflation improving \u00b7 0/6 recent changes aligned",
+      "fundamental_trend_persistence": "Persistent \u00b7 broadening",
+      "fundamental_trend_detail": "gdp growth improving; inflation improving \u00b7 5/6 recent changes aligned",
       "event_score": null,
       "event_surprise_count": 0,
       "event_score_half_life_hours": 36,
       "last_event_surprise_at": null,
-      "short_term_score": -0.21,
+      "short_term_score": 0.99,
       "short_term_score_components": {
-        "structural": -0.32,
-        "recent_macro_trend": 0.0
+        "structural": 0.23,
+        "recent_macro_trend": 2.5
       },
       "short_term_score_weights": {
         "structural": 66.7,
@@ -1938,6 +1938,384 @@
     }
   ],
   "events": [
+    {
+      "event_id": "4a8bcec7e6699dd98e017b04",
+      "currency": "JPY",
+      "title": "Prelim Industrial Production m/m",
+      "summary": "Low-impact scheduled economic release. Actual: pending Forecast: 1.3% Previous: -1.6%",
+      "url": "https://www.forexfactory.com/calendar/225-jn-prelim-industrial-production-mm",
+      "time": "2026-12-27T23:50:00+00:00",
+      "published_at": "2026-12-27T23:50:00+00:00",
+      "source": "Forex Factory",
+      "impact": "Low",
+      "actual": null,
+      "forecast": "1.3%",
+      "previous": "-1.6%",
+      "calendar_time_label": "11:50pm",
+      "event_type": "economic_calendar",
+      "bias": "Scheduled data release",
+      "direction": "Compare actual vs forecast",
+      "surprise_score": null,
+      "surprise_raw": null,
+      "surprise_interpretation": "growth / activity surprise"
+    },
+    {
+      "event_id": "5fd95899a59e60c2d2619489",
+      "currency": "JPY",
+      "title": "Retail Sales y/y",
+      "summary": "Low-impact scheduled economic release. Actual: pending Forecast: 2.7% Previous: 3.6%",
+      "url": "https://www.forexfactory.com/calendar/115-jn-retail-sales-yy",
+      "time": "2026-12-27T23:50:00+00:00",
+      "published_at": "2026-12-27T23:50:00+00:00",
+      "source": "Forex Factory",
+      "impact": "Low",
+      "actual": null,
+      "forecast": "2.7%",
+      "previous": "3.6%",
+      "calendar_time_label": "11:50pm",
+      "event_type": "economic_calendar",
+      "bias": "Scheduled data release",
+      "direction": "Compare actual vs forecast",
+      "surprise_score": null,
+      "surprise_raw": null,
+      "surprise_interpretation": "growth / activity surprise"
+    },
+    {
+      "event_id": "2ce370ae17d000ed64779223",
+      "currency": "JPY",
+      "title": "BOJ Summary of Opinions",
+      "summary": "Low-impact scheduled economic release. Actual: pending Forecast: not supplied Previous: not supplied",
+      "url": "https://www.forexfactory.com/calendar/633-jn-boj-summary-of-opinions",
+      "time": "2026-12-27T23:50:00+00:00",
+      "published_at": "2026-12-27T23:50:00+00:00",
+      "source": "Forex Factory",
+      "impact": "Low",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_time_label": "11:50pm",
+      "event_type": "economic_calendar",
+      "bias": "Scheduled data release",
+      "direction": "Compare actual vs forecast",
+      "surprise_score": null,
+      "surprise_raw": null,
+      "surprise_interpretation": "not scored: no reliable directional rule"
+    },
+    {
+      "event_id": "ec47b38ea5de097e38bb18a2",
+      "currency": "USD",
+      "title": "Goods Trade Balance",
+      "summary": "Low-impact scheduled economic release. Actual: pending Forecast: -145.7B Previous: -149.5B",
+      "url": "https://www.forexfactory.com/calendar/625-us-goods-trade-balance",
+      "time": "2026-12-28T13:30:00+00:00",
+      "published_at": "2026-12-28T13:30:00+00:00",
+      "source": "Forex Factory",
+      "impact": "Low",
+      "actual": null,
+      "forecast": "-145.7B",
+      "previous": "-149.5B",
+      "calendar_time_label": "1:30pm",
+      "event_type": "economic_calendar",
+      "bias": "Scheduled data release",
+      "direction": "Compare actual vs forecast",
+      "surprise_score": null,
+      "surprise_raw": null,
+      "surprise_interpretation": "growth / activity surprise"
+    },
+    {
+      "event_id": "5078b04d0fd1e590451101e8",
+      "currency": "USD",
+      "title": "Prelim Wholesale Inventories m/m",
+      "summary": "Low-impact scheduled economic release. Actual: pending Forecast: 0.5% Previous: 0.9%",
+      "url": "https://www.forexfactory.com/calendar/642-us-prelim-wholesale-inventories-mm",
+      "time": "2026-12-28T13:30:00+00:00",
+      "published_at": "2026-12-28T13:30:00+00:00",
+      "source": "Forex Factory",
+      "impact": "Low",
+      "actual": null,
+      "forecast": "0.5%",
+      "previous": "0.9%",
+      "calendar_time_label": "1:30pm",
+      "event_type": "economic_calendar",
+      "bias": "Scheduled data release",
+      "direction": "Compare actual vs forecast",
+      "surprise_score": null,
+      "surprise_raw": null,
+      "surprise_interpretation": "not scored: no reliable directional rule"
+    },
+    {
+      "event_id": "36da9b759200419bb71945e5",
+      "currency": "USD",
+      "title": "HPI m/m",
+      "summary": "Low-impact scheduled economic release. Actual: pending Forecast: 0.1% Previous: 0.0%",
+      "url": "https://www.forexfactory.com/calendar/239-us-hpi-mm",
+      "time": "2026-12-29T14:00:00+00:00",
+      "published_at": "2026-12-29T14:00:00+00:00",
+      "source": "Forex Factory",
+      "impact": "Low",
+      "actual": null,
+      "forecast": "0.1%",
+      "previous": "0.0%",
+      "calendar_time_label": "2:00pm",
+      "event_type": "economic_calendar",
+      "bias": "Scheduled data release",
+      "direction": "Compare actual vs forecast",
+      "surprise_score": null,
+      "surprise_raw": null,
+      "surprise_interpretation": "not scored: no reliable directional rule"
+    },
+    {
+      "event_id": "159327342c6a074143882778",
+      "currency": "USD",
+      "title": "S&P/CS Composite-20 HPI y/y",
+      "summary": "Low-impact scheduled economic release. Actual: pending Forecast: 2.4% Previous: 2.6%",
+      "url": "https://www.forexfactory.com/calendar/240-us-spcs-composite-20-hpi-yy",
+      "time": "2026-12-29T14:00:00+00:00",
+      "published_at": "2026-12-29T14:00:00+00:00",
+      "source": "Forex Factory",
+      "impact": "Low",
+      "actual": null,
+      "forecast": "2.4%",
+      "previous": "2.6%",
+      "calendar_time_label": "2:00pm",
+      "event_type": "economic_calendar",
+      "bias": "Scheduled data release",
+      "direction": "Compare actual vs forecast",
+      "surprise_score": null,
+      "surprise_raw": null,
+      "surprise_interpretation": "not scored: no reliable directional rule"
+    },
+    {
+      "event_id": "453e49c5a32dd72429279a59",
+      "currency": "USD",
+      "title": "API Weekly Statistical Bulletin",
+      "summary": "Low-impact scheduled economic release. Actual: pending Forecast: not supplied Previous: not supplied",
+      "url": "https://www.forexfactory.com/calendar/754-us-api-weekly-statistical-bulletin",
+      "time": "2026-12-29T21:30:00+00:00",
+      "published_at": "2026-12-29T21:30:00+00:00",
+      "source": "Forex Factory",
+      "impact": "Low",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_time_label": "9:30pm",
+      "event_type": "economic_calendar",
+      "bias": "Scheduled data release",
+      "direction": "Compare actual vs forecast",
+      "surprise_score": null,
+      "surprise_raw": null,
+      "surprise_interpretation": "not scored: no reliable directional rule"
+    },
+    {
+      "event_id": "db0b812efa3ac24f704542f4",
+      "currency": "GBP",
+      "title": "Nationwide HPI m/m",
+      "summary": "Low-impact scheduled economic release. Actual: pending Forecast: not supplied Previous: -0.2%",
+      "url": "https://www.forexfactory.com/calendar/242-uk-nationwide-hpi-mm",
+      "time": "2026-12-30T07:00:00+00:00",
+      "published_at": "2026-12-30T07:00:00+00:00",
+      "source": "Forex Factory",
+      "impact": "Low",
+      "actual": null,
+      "forecast": "-0.2%",
+      "previous": "-0.2%",
+      "calendar_time_label": "7:00am",
+      "event_type": "economic_calendar",
+      "bias": "Scheduled data release",
+      "direction": "Compare actual vs forecast",
+      "surprise_score": null,
+      "surprise_raw": null,
+      "surprise_interpretation": "not scored: no reliable directional rule"
+    },
+    {
+      "event_id": "57e153864f5a08f53499060f",
+      "currency": "CHF",
+      "title": "KOF Economic Barometer",
+      "summary": "Low-impact scheduled economic release. Actual: pending Forecast: 105.6 Previous: 106.1",
+      "url": "https://www.forexfactory.com/calendar/301-sz-kof-economic-barometer",
+      "time": "2026-12-30T08:00:00+00:00",
+      "published_at": "2026-12-30T08:00:00+00:00",
+      "source": "Forex Factory",
+      "impact": "Low",
+      "actual": null,
+      "forecast": "105.6",
+      "previous": "106.1",
+      "calendar_time_label": "8:00am",
+      "event_type": "economic_calendar",
+      "bias": "Scheduled data release",
+      "direction": "Compare actual vs forecast",
+      "surprise_score": null,
+      "surprise_raw": null,
+      "surprise_interpretation": "not scored: no reliable directional rule"
+    },
+    {
+      "event_id": "4dcf3140eadaf9bbb2f38f0b",
+      "currency": "EUR",
+      "title": "Spanish Flash CPI y/y",
+      "summary": "Low-impact scheduled economic release. Actual: pending Forecast: 3.7% Previous: 4.1%",
+      "url": "https://www.forexfactory.com/calendar/592-sp-flash-cpi-yy",
+      "time": "2026-12-30T08:00:00+00:00",
+      "published_at": "2026-12-30T08:00:00+00:00",
+      "source": "Forex Factory",
+      "impact": "Low",
+      "actual": null,
+      "forecast": "3.7%",
+      "previous": "4.1%",
+      "calendar_time_label": "8:00am",
+      "event_type": "economic_calendar",
+      "bias": "Scheduled data release",
+      "direction": "Compare actual vs forecast",
+      "surprise_score": null,
+      "surprise_raw": null,
+      "surprise_interpretation": "inflation / policy-path surprise"
+    },
+    {
+      "event_id": "7913dc2b7ba0171d289e5e2f",
+      "currency": "EUR",
+      "title": "M3 Money Supply y/y",
+      "summary": "Low-impact scheduled economic release. Actual: pending Forecast: 3.5% Previous: 3.6%",
+      "url": "https://www.forexfactory.com/calendar/375-ez-m3-money-supply-yy",
+      "time": "2026-12-30T09:00:00+00:00",
+      "published_at": "2026-12-30T09:00:00+00:00",
+      "source": "Forex Factory",
+      "impact": "Low",
+      "actual": null,
+      "forecast": "3.5%",
+      "previous": "3.6%",
+      "calendar_time_label": "9:00am",
+      "event_type": "economic_calendar",
+      "bias": "Scheduled data release",
+      "direction": "Compare actual vs forecast",
+      "surprise_score": null,
+      "surprise_raw": null,
+      "surprise_interpretation": "not scored: no reliable directional rule"
+    },
+    {
+      "event_id": "2f80625c076eec269c917b10",
+      "currency": "EUR",
+      "title": "Private Loans y/y",
+      "summary": "Low-impact scheduled economic release. Actual: pending Forecast: 3.1% Previous: 3.1%",
+      "url": "https://www.forexfactory.com/calendar/365-ez-private-loans-yy",
+      "time": "2026-12-30T09:00:00+00:00",
+      "published_at": "2026-12-30T09:00:00+00:00",
+      "source": "Forex Factory",
+      "impact": "Low",
+      "actual": null,
+      "forecast": "3.1%",
+      "previous": "3.1%",
+      "calendar_time_label": "9:00am",
+      "event_type": "economic_calendar",
+      "bias": "Scheduled data release",
+      "direction": "Compare actual vs forecast",
+      "surprise_score": null,
+      "surprise_raw": null,
+      "surprise_interpretation": "not scored: no reliable directional rule"
+    },
+    {
+      "event_id": "d14d8ec8bce000d6f01c43d5",
+      "currency": "USD",
+      "title": "Chicago PMI",
+      "summary": "Low-impact scheduled economic release. Actual: pending Forecast: 56.1 Previous: 57.4",
+      "url": "https://www.forexfactory.com/calendar/189-us-chicago-pmi",
+      "time": "2026-12-30T14:45:00+00:00",
+      "published_at": "2026-12-30T14:45:00+00:00",
+      "source": "Forex Factory",
+      "impact": "Low",
+      "actual": null,
+      "forecast": "56.1",
+      "previous": "57.4",
+      "calendar_time_label": "2:45pm",
+      "event_type": "economic_calendar",
+      "bias": "Scheduled data release",
+      "direction": "Compare actual vs forecast",
+      "surprise_score": null,
+      "surprise_raw": null,
+      "surprise_interpretation": "growth / activity surprise"
+    },
+    {
+      "event_id": "f22564a1ca0b9ff4b3a566e2",
+      "currency": "USD",
+      "title": "Crude Oil Inventories",
+      "summary": "Low-impact scheduled economic release. Actual: pending Forecast: not supplied Previous: 0.8M",
+      "url": "https://www.forexfactory.com/calendar/10-us-crude-oil-inventories",
+      "time": "2026-12-30T15:30:00+00:00",
+      "published_at": "2026-12-30T15:30:00+00:00",
+      "source": "Forex Factory",
+      "impact": "Low",
+      "actual": null,
+      "forecast": "-0.9M",
+      "previous": "0.8M",
+      "calendar_time_label": "3:30pm",
+      "event_type": "economic_calendar",
+      "bias": "Scheduled data release",
+      "direction": "Compare actual vs forecast",
+      "surprise_score": null,
+      "surprise_raw": null,
+      "surprise_interpretation": "not scored: no reliable directional rule"
+    },
+    {
+      "event_id": "4821a4f25b000e813cc89293",
+      "currency": "USD",
+      "title": "FOMC Meeting Minutes",
+      "summary": "High-impact scheduled economic release. Actual: pending Forecast: not supplied Previous: not supplied",
+      "url": "https://www.forexfactory.com/calendar/304-us-fomc-meeting-minutes",
+      "time": "2026-12-30T19:00:00+00:00",
+      "published_at": "2026-12-30T19:00:00+00:00",
+      "source": "Forex Factory",
+      "impact": "High",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_time_label": "7:00pm",
+      "event_type": "economic_calendar",
+      "bias": "Scheduled data release",
+      "direction": "Compare actual vs forecast",
+      "surprise_score": null,
+      "surprise_raw": null,
+      "surprise_interpretation": "not scored: no reliable directional rule"
+    },
+    {
+      "event_id": "b4ab5b1b9eda10d96cc74130",
+      "currency": "USD",
+      "title": "Unemployment Claims",
+      "summary": "Low-impact scheduled economic release. Actual: pending Forecast: 189K Previous: 181K",
+      "url": "https://www.forexfactory.com/calendar/11-us-unemployment-claims",
+      "time": "2026-12-31T13:30:00+00:00",
+      "published_at": "2026-12-31T13:30:00+00:00",
+      "source": "Forex Factory",
+      "impact": "Low",
+      "actual": null,
+      "forecast": "189K",
+      "previous": "181K",
+      "calendar_time_label": "1:30pm",
+      "event_type": "economic_calendar",
+      "bias": "Scheduled data release",
+      "direction": "Compare actual vs forecast",
+      "surprise_score": null,
+      "surprise_raw": null,
+      "surprise_interpretation": "labour-market surprise"
+    },
+    {
+      "event_id": "5bdee379d5b83b3da0d020b2",
+      "currency": "USD",
+      "title": "Natural Gas Storage",
+      "summary": "Low-impact scheduled economic release. Actual: pending Forecast: not supplied Previous: -101B",
+      "url": "https://www.forexfactory.com/calendar/26-us-natural-gas-storage",
+      "time": "2026-12-31T15:30:00+00:00",
+      "published_at": "2026-12-31T15:30:00+00:00",
+      "source": "Forex Factory",
+      "impact": "Low",
+      "actual": null,
+      "forecast": "-100B",
+      "previous": "-101B",
+      "calendar_time_label": "3:30pm",
+      "event_type": "economic_calendar",
+      "bias": "Scheduled data release",
+      "direction": "Compare actual vs forecast",
+      "surprise_score": null,
+      "surprise_raw": null,
+      "surprise_interpretation": "not scored: no reliable directional rule"
+    },
     {
       "event_id": "29ed56b18b18a99b7665010c",
       "currency": "JPY",
@@ -7593,48 +7971,6 @@
       "surprise_interpretation": "not scored: no reliable directional rule"
     },
     {
-      "event_id": "5bdee379d5b83b3da0d020b2",
-      "currency": "USD",
-      "title": "Natural Gas Storage",
-      "summary": "Low-impact scheduled economic release. Actual: pending Forecast: -100B Previous: -55B",
-      "url": "https://www.forexfactory.com/calendar/26-us-natural-gas-storage",
-      "time": "2026-12-23T17:00:00+00:00",
-      "published_at": "2026-12-23T17:00:00+00:00",
-      "source": "Forex Factory",
-      "impact": "Low",
-      "actual": null,
-      "forecast": "-100B",
-      "previous": "-55B",
-      "calendar_time_label": "5:00pm",
-      "event_type": "economic_calendar",
-      "bias": "Scheduled data release",
-      "direction": "Compare actual vs forecast",
-      "surprise_score": null,
-      "surprise_raw": null,
-      "surprise_interpretation": "not scored: no reliable directional rule"
-    },
-    {
-      "event_id": "f22564a1ca0b9ff4b3a566e2",
-      "currency": "USD",
-      "title": "Crude Oil Inventories",
-      "summary": "Low-impact scheduled economic release. Actual: pending Forecast: -0.9M Previous: -2.1M",
-      "url": "https://www.forexfactory.com/calendar/10-us-crude-oil-inventories",
-      "time": "2026-12-23T15:30:00+00:00",
-      "published_at": "2026-12-23T15:30:00+00:00",
-      "source": "Forex Factory",
-      "impact": "Low",
-      "actual": null,
-      "forecast": "-0.9M",
-      "previous": "-2.1M",
-      "calendar_time_label": "3:30pm",
-      "event_type": "economic_calendar",
-      "bias": "Scheduled data release",
-      "direction": "Compare actual vs forecast",
-      "surprise_score": null,
-      "surprise_raw": null,
-      "surprise_interpretation": "not scored: no reliable directional rule"
-    },
-    {
       "event_id": "61bd39788a5cc442cb9d692e",
       "currency": "USD",
       "title": "New Home Sales",
@@ -7824,27 +8160,6 @@
       "surprise_interpretation": "inflation / policy-path surprise"
     },
     {
-      "event_id": "b4ab5b1b9eda10d96cc74130",
-      "currency": "USD",
-      "title": "Unemployment Claims",
-      "summary": "Low-impact scheduled economic release. Actual: pending Forecast: 190K Previous: 181K",
-      "url": "https://www.forexfactory.com/calendar/11-us-unemployment-claims",
-      "time": "2026-12-23T13:30:00+00:00",
-      "published_at": "2026-12-23T13:30:00+00:00",
-      "source": "Forex Factory",
-      "impact": "Low",
-      "actual": null,
-      "forecast": "190K",
-      "previous": "181K",
-      "calendar_time_label": "1:30pm",
-      "event_type": "economic_calendar",
-      "bias": "Scheduled data release",
-      "direction": "Compare actual vs forecast",
-      "surprise_score": null,
-      "surprise_raw": null,
-      "surprise_interpretation": "labour-market surprise"
-    },
-    {
       "event_id": "777e56d04a0a7dd0a7f2cbc9",
       "currency": "CHF",
       "title": "UBS Economic Expectations",
@@ -7900,27 +8215,6 @@
       "forecast": null,
       "previous": null,
       "calendar_time_label": "11:50pm",
-      "event_type": "economic_calendar",
-      "bias": "Scheduled data release",
-      "direction": "Compare actual vs forecast",
-      "surprise_score": null,
-      "surprise_raw": null,
-      "surprise_interpretation": "not scored: no reliable directional rule"
-    },
-    {
-      "event_id": "453e49c5a32dd72429279a59",
-      "currency": "USD",
-      "title": "API Weekly Statistical Bulletin",
-      "summary": "Low-impact scheduled economic release. Actual: pending Forecast: not supplied Previous: not supplied",
-      "url": "https://www.forexfactory.com/calendar/754-us-api-weekly-statistical-bulletin",
-      "time": "2026-12-22T21:30:00+00:00",
-      "published_at": "2026-12-22T21:30:00+00:00",
-      "source": "Forex Factory",
-      "impact": "Low",
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_time_label": "9:30pm",
       "event_type": "economic_calendar",
       "bias": "Scheduled data release",
       "direction": "Compare actual vs forecast",
@@ -13788,27 +14082,6 @@
       "surprise_interpretation": "growth / activity surprise"
     },
     {
-      "event_id": "db0b812efa3ac24f704542f4",
-      "currency": "GBP",
-      "title": "Nationwide HPI m/m",
-      "summary": "Low-impact scheduled economic release. Actual: pending Forecast: -0.2% Previous: 0.0%",
-      "url": "https://www.forexfactory.com/calendar/242-uk-nationwide-hpi-mm",
-      "time": "2026-12-01T07:00:00+00:00",
-      "published_at": "2026-12-01T07:00:00+00:00",
-      "source": "Forex Factory",
-      "impact": "Low",
-      "actual": null,
-      "forecast": "-0.2%",
-      "previous": "0.0%",
-      "calendar_time_label": "7:00am",
-      "event_type": "economic_calendar",
-      "bias": "Scheduled data release",
-      "direction": "Compare actual vs forecast",
-      "surprise_score": null,
-      "surprise_raw": null,
-      "surprise_interpretation": "not scored: no reliable directional rule"
-    },
-    {
       "event_id": "edb4c73574925b681ef58169",
       "currency": "AUD",
       "title": "Commodity Prices y/y",
@@ -13935,27 +14208,6 @@
       "surprise_interpretation": "not scored: no reliable directional rule"
     },
     {
-      "event_id": "d14d8ec8bce000d6f01c43d5",
-      "currency": "USD",
-      "title": "Chicago PMI",
-      "summary": "Low-impact scheduled economic release. Actual: pending Forecast: 54.2 Previous: 55.3",
-      "url": "https://www.forexfactory.com/calendar/189-us-chicago-pmi",
-      "time": "2026-11-30T14:45:00+00:00",
-      "published_at": "2026-11-30T14:45:00+00:00",
-      "source": "Forex Factory",
-      "impact": "Low",
-      "actual": null,
-      "forecast": "54.2",
-      "previous": "55.3",
-      "calendar_time_label": "2:45pm",
-      "event_type": "economic_calendar",
-      "bias": "Scheduled data release",
-      "direction": "Compare actual vs forecast",
-      "surprise_score": null,
-      "surprise_raw": null,
-      "surprise_interpretation": "growth / activity surprise"
-    },
-    {
       "event_id": "5ee755c4f28e5a3317ac764b",
       "currency": "EUR",
       "title": "Italian Prelim CPI m/m",
@@ -14059,27 +14311,6 @@
       "surprise_score": null,
       "surprise_raw": null,
       "surprise_interpretation": "growth / activity surprise"
-    },
-    {
-      "event_id": "57e153864f5a08f53499060f",
-      "currency": "CHF",
-      "title": "KOF Economic Barometer",
-      "summary": "Low-impact scheduled economic release. Actual: pending Forecast: 107.9 Previous: 107.6",
-      "url": "https://www.forexfactory.com/calendar/301-sz-kof-economic-barometer",
-      "time": "2026-11-30T08:00:00+00:00",
-      "published_at": "2026-11-30T08:00:00+00:00",
-      "source": "Forex Factory",
-      "impact": "Low",
-      "actual": null,
-      "forecast": "107.9",
-      "previous": "107.6",
-      "calendar_time_label": "8:00am",
-      "event_type": "economic_calendar",
-      "bias": "Scheduled data release",
-      "direction": "Compare actual vs forecast",
-      "surprise_score": null,
-      "surprise_raw": null,
-      "surprise_interpretation": "not scored: no reliable directional rule"
     },
     {
       "event_id": "79ab3ba4f4070afa8099d6d3",
@@ -14187,48 +14418,6 @@
       "surprise_interpretation": "inflation / policy-path surprise"
     },
     {
-      "event_id": "4a8bcec7e6699dd98e017b04",
-      "currency": "JPY",
-      "title": "Prelim Industrial Production m/m",
-      "summary": "Low-impact scheduled economic release. Actual: pending Forecast: 2.0% Previous: 2.2%",
-      "url": "https://www.forexfactory.com/calendar/225-jn-prelim-industrial-production-mm",
-      "time": "2026-11-29T23:50:00+00:00",
-      "published_at": "2026-11-29T23:50:00+00:00",
-      "source": "Forex Factory",
-      "impact": "Low",
-      "actual": null,
-      "forecast": "2.0%",
-      "previous": "2.2%",
-      "calendar_time_label": "11:50pm",
-      "event_type": "economic_calendar",
-      "bias": "Scheduled data release",
-      "direction": "Compare actual vs forecast",
-      "surprise_score": null,
-      "surprise_raw": null,
-      "surprise_interpretation": "growth / activity surprise"
-    },
-    {
-      "event_id": "5fd95899a59e60c2d2619489",
-      "currency": "JPY",
-      "title": "Retail Sales y/y",
-      "summary": "Low-impact scheduled economic release. Actual: pending Forecast: 2.7% Previous: 2.3%",
-      "url": "https://www.forexfactory.com/calendar/115-jn-retail-sales-yy",
-      "time": "2026-11-29T23:50:00+00:00",
-      "published_at": "2026-11-29T23:50:00+00:00",
-      "source": "Forex Factory",
-      "impact": "Low",
-      "actual": null,
-      "forecast": "2.7%",
-      "previous": "2.3%",
-      "calendar_time_label": "11:50pm",
-      "event_type": "economic_calendar",
-      "bias": "Scheduled data release",
-      "direction": "Compare actual vs forecast",
-      "surprise_score": null,
-      "surprise_raw": null,
-      "surprise_interpretation": "growth / activity surprise"
-    },
-    {
       "event_id": "86e04106a2818cee9ad60f5d",
       "currency": "EUR",
       "title": "Spanish Parliamentary Election",
@@ -14271,48 +14460,6 @@
       "surprise_interpretation": "not scored: no reliable directional rule"
     },
     {
-      "event_id": "ec47b38ea5de097e38bb18a2",
-      "currency": "USD",
-      "title": "Goods Trade Balance",
-      "summary": "Low-impact scheduled economic release. Actual: pending Forecast: -135.9B Previous: -134.9B",
-      "url": "https://www.forexfactory.com/calendar/625-us-goods-trade-balance",
-      "time": "2026-11-27T13:30:00+00:00",
-      "published_at": "2026-11-27T13:30:00+00:00",
-      "source": "Forex Factory",
-      "impact": "Low",
-      "actual": null,
-      "forecast": "-135.9B",
-      "previous": "-134.9B",
-      "calendar_time_label": "1:30pm",
-      "event_type": "economic_calendar",
-      "bias": "Scheduled data release",
-      "direction": "Compare actual vs forecast",
-      "surprise_score": null,
-      "surprise_raw": null,
-      "surprise_interpretation": "growth / activity surprise"
-    },
-    {
-      "event_id": "5078b04d0fd1e590451101e8",
-      "currency": "USD",
-      "title": "Prelim Wholesale Inventories m/m",
-      "summary": "Low-impact scheduled economic release. Actual: pending Forecast: 0.5% Previous: 0.6%",
-      "url": "https://www.forexfactory.com/calendar/642-us-prelim-wholesale-inventories-mm",
-      "time": "2026-11-27T13:30:00+00:00",
-      "published_at": "2026-11-27T13:30:00+00:00",
-      "source": "Forex Factory",
-      "impact": "Low",
-      "actual": null,
-      "forecast": "0.5%",
-      "previous": "0.6%",
-      "calendar_time_label": "1:30pm",
-      "event_type": "economic_calendar",
-      "bias": "Scheduled data release",
-      "direction": "Compare actual vs forecast",
-      "surprise_score": null,
-      "surprise_raw": null,
-      "surprise_interpretation": "not scored: no reliable directional rule"
-    },
-    {
       "event_id": "063279b286e8f07b2b6818cb",
       "currency": "EUR",
       "title": "German Unemployment Change",
@@ -14332,27 +14479,6 @@
       "surprise_score": null,
       "surprise_raw": null,
       "surprise_interpretation": "labour-market surprise"
-    },
-    {
-      "event_id": "4dcf3140eadaf9bbb2f38f0b",
-      "currency": "EUR",
-      "title": "Spanish Flash CPI y/y",
-      "summary": "Low-impact scheduled economic release. Actual: pending Forecast: 4.7% Previous: 4.9%",
-      "url": "https://www.forexfactory.com/calendar/592-sp-flash-cpi-yy",
-      "time": "2026-11-27T08:00:00+00:00",
-      "published_at": "2026-11-27T08:00:00+00:00",
-      "source": "Forex Factory",
-      "impact": "Low",
-      "actual": null,
-      "forecast": "4.7%",
-      "previous": "4.9%",
-      "calendar_time_label": "8:00am",
-      "event_type": "economic_calendar",
-      "bias": "Scheduled data release",
-      "direction": "Compare actual vs forecast",
-      "surprise_score": null,
-      "surprise_raw": null,
-      "surprise_interpretation": "inflation / policy-path surprise"
     },
     {
       "event_id": "58cb683fa3ebf35b3fa4ed32",
@@ -14536,48 +14662,6 @@
       "forecast": null,
       "previous": null,
       "calendar_time_label": "9:15am",
-      "event_type": "economic_calendar",
-      "bias": "Scheduled data release",
-      "direction": "Compare actual vs forecast",
-      "surprise_score": null,
-      "surprise_raw": null,
-      "surprise_interpretation": "not scored: no reliable directional rule"
-    },
-    {
-      "event_id": "7913dc2b7ba0171d289e5e2f",
-      "currency": "EUR",
-      "title": "M3 Money Supply y/y",
-      "summary": "Low-impact scheduled economic release. Actual: pending Forecast: 3.5% Previous: 3.5%",
-      "url": "https://www.forexfactory.com/calendar/375-ez-m3-money-supply-yy",
-      "time": "2026-11-26T09:00:00+00:00",
-      "published_at": "2026-11-26T09:00:00+00:00",
-      "source": "Forex Factory",
-      "impact": "Low",
-      "actual": null,
-      "forecast": "3.5%",
-      "previous": "3.5%",
-      "calendar_time_label": "9:00am",
-      "event_type": "economic_calendar",
-      "bias": "Scheduled data release",
-      "direction": "Compare actual vs forecast",
-      "surprise_score": null,
-      "surprise_raw": null,
-      "surprise_interpretation": "not scored: no reliable directional rule"
-    },
-    {
-      "event_id": "2f80625c076eec269c917b10",
-      "currency": "EUR",
-      "title": "Private Loans y/y",
-      "summary": "Low-impact scheduled economic release. Actual: pending Forecast: 3.2% Previous: 3.1%",
-      "url": "https://www.forexfactory.com/calendar/365-ez-private-loans-yy",
-      "time": "2026-11-26T09:00:00+00:00",
-      "published_at": "2026-11-26T09:00:00+00:00",
-      "source": "Forex Factory",
-      "impact": "Low",
-      "actual": null,
-      "forecast": "3.2%",
-      "previous": "3.1%",
-      "calendar_time_label": "9:00am",
       "event_type": "economic_calendar",
       "bias": "Scheduled data release",
       "direction": "Compare actual vs forecast",
@@ -14838,48 +14922,6 @@
       "surprise_interpretation": "not scored: no reliable directional rule"
     },
     {
-      "event_id": "36da9b759200419bb71945e5",
-      "currency": "USD",
-      "title": "HPI m/m",
-      "summary": "Low-impact scheduled economic release. Actual: pending Forecast: 0.2% Previous: 0.3%",
-      "url": "https://www.forexfactory.com/calendar/239-us-hpi-mm",
-      "time": "2026-11-24T14:00:00+00:00",
-      "published_at": "2026-11-24T14:00:00+00:00",
-      "source": "Forex Factory",
-      "impact": "Low",
-      "actual": null,
-      "forecast": "0.2%",
-      "previous": "0.3%",
-      "calendar_time_label": "2:00pm",
-      "event_type": "economic_calendar",
-      "bias": "Scheduled data release",
-      "direction": "Compare actual vs forecast",
-      "surprise_score": null,
-      "surprise_raw": null,
-      "surprise_interpretation": "not scored: no reliable directional rule"
-    },
-    {
-      "event_id": "159327342c6a074143882778",
-      "currency": "USD",
-      "title": "S&P/CS Composite-20 HPI y/y",
-      "summary": "Low-impact scheduled economic release. Actual: pending Forecast: 2.7% Previous: 2.7%",
-      "url": "https://www.forexfactory.com/calendar/240-us-spcs-composite-20-hpi-yy",
-      "time": "2026-11-24T14:00:00+00:00",
-      "published_at": "2026-11-24T14:00:00+00:00",
-      "source": "Forex Factory",
-      "impact": "Low",
-      "actual": null,
-      "forecast": "2.7%",
-      "previous": "2.7%",
-      "calendar_time_label": "2:00pm",
-      "event_type": "economic_calendar",
-      "bias": "Scheduled data release",
-      "direction": "Compare actual vs forecast",
-      "surprise_score": null,
-      "surprise_raw": null,
-      "surprise_interpretation": "not scored: no reliable directional rule"
-    },
-    {
       "event_id": "11f9ef4b3b666ee511392a45",
       "currency": "GBP",
       "title": "MPC Member Greene Speaks",
@@ -15124,27 +15166,6 @@
       "forecast": null,
       "previous": null,
       "calendar_time_label": "9:15pm",
-      "event_type": "economic_calendar",
-      "bias": "Scheduled data release",
-      "direction": "Compare actual vs forecast",
-      "surprise_score": null,
-      "surprise_raw": null,
-      "surprise_interpretation": "not scored: no reliable directional rule"
-    },
-    {
-      "event_id": "4821a4f25b000e813cc89293",
-      "currency": "USD",
-      "title": "FOMC Meeting Minutes",
-      "summary": "High-impact scheduled economic release. Actual: pending Forecast: not supplied Previous: not supplied",
-      "url": "https://www.forexfactory.com/calendar/304-us-fomc-meeting-minutes",
-      "time": "2026-11-18T19:00:00+00:00",
-      "published_at": "2026-11-18T19:00:00+00:00",
-      "source": "Forex Factory",
-      "impact": "High",
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_time_label": "7:00pm",
       "event_type": "economic_calendar",
       "bias": "Scheduled data release",
       "direction": "Compare actual vs forecast",
@@ -15699,27 +15720,6 @@
       "surprise_interpretation": "not scored: no reliable directional rule"
     },
     {
-      "event_id": "2ce370ae17d000ed64779223",
-      "currency": "JPY",
-      "title": "BOJ Summary of Opinions",
-      "summary": "Low-impact scheduled economic release. Actual: pending Forecast: not supplied Previous: not supplied",
-      "url": "https://www.forexfactory.com/calendar/633-jn-boj-summary-of-opinions",
-      "time": "2026-11-10T04:50:00+00:00",
-      "published_at": "2026-11-10T04:50:00+00:00",
-      "source": "Forex Factory",
-      "impact": "Low",
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_time_label": "11:50pm",
-      "event_type": "economic_calendar",
-      "bias": "Scheduled data release",
-      "direction": "Compare actual vs forecast",
-      "surprise_score": null,
-      "surprise_raw": null,
-      "surprise_interpretation": "not scored: no reliable directional rule"
-    },
-    {
       "event_id": "5eda48d2e410629b7380167b",
       "currency": "AUD",
       "title": "RBA Assist Gov Hunter Speaks",
@@ -15763,7 +15763,7 @@
       "status": "ok",
       "source": "Yahoo Finance chart",
       "symbol": "EURAUD=X",
-      "updated_at": "2026-12-27T03:21:31+00:00",
+      "updated_at": "2026-12-27T05:20:14+00:00",
       "price": 1.6395,
       "change_1d_pct": -0.105,
       "change_5d_pct": -1.511,
@@ -15780,7 +15780,7 @@
       "status": "ok",
       "source": "Yahoo Finance chart",
       "symbol": "EURNZD=X",
-      "updated_at": "2026-12-27T03:21:31+00:00",
+      "updated_at": "2026-12-27T05:20:14+00:00",
       "price": 1.9815,
       "change_1d_pct": -0.171,
       "change_5d_pct": -1.256,
@@ -15814,7 +15814,7 @@
       "status": "ok",
       "source": "Yahoo Finance chart",
       "symbol": "EURCAD=X",
-      "updated_at": "2026-12-26T05:20:23+00:00",
+      "updated_at": "2026-12-27T05:20:14+00:00",
       "price": 1.5339,
       "change_1d_pct": 0.043,
       "change_5d_pct": -0.987,
@@ -15865,7 +15865,7 @@
       "status": "ok",
       "source": "Yahoo Finance chart",
       "symbol": "GBPAUD=X",
-      "updated_at": "2026-12-26T05:49:42+00:00",
+      "updated_at": "2026-12-27T05:49:45+00:00",
       "price": 1.96201,
       "change_1d_pct": 0.077,
       "change_5d_pct": -1.129,
@@ -15882,7 +15882,7 @@
       "status": "ok",
       "source": "Yahoo Finance chart",
       "symbol": "GBPNZD=X",
-      "updated_at": "2026-12-26T05:49:42+00:00",
+      "updated_at": "2026-12-27T05:49:45+00:00",
       "price": 2.37088,
       "change_1d_pct": -0.007,
       "change_5d_pct": -0.885,
@@ -15916,7 +15916,7 @@
       "status": "ok",
       "source": "Yahoo Finance chart",
       "symbol": "GBPCAD=X",
-      "updated_at": "2026-12-26T05:49:42+00:00",
+      "updated_at": "2026-12-27T05:49:45+00:00",
       "price": 1.83545,
       "change_1d_pct": 0.21,
       "change_5d_pct": -0.606,
@@ -15933,7 +15933,7 @@
       "status": "ok",
       "source": "Yahoo Finance chart",
       "symbol": "GBPCHF=X",
-      "updated_at": "2026-12-27T03:21:31+00:00",
+      "updated_at": "2026-12-27T05:20:14+00:00",
       "price": 1.1044,
       "change_1d_pct": 0.107,
       "change_5d_pct": -0.385,
@@ -15967,7 +15967,7 @@
       "status": "ok",
       "source": "Yahoo Finance chart",
       "symbol": "AUDNZD=X",
-      "updated_at": "2026-12-26T05:49:42+00:00",
+      "updated_at": "2026-12-27T05:49:45+00:00",
       "price": 1.20812,
       "change_1d_pct": -0.107,
       "change_5d_pct": 0.22,
@@ -15984,7 +15984,7 @@
       "status": "ok",
       "source": "Yahoo Finance chart",
       "symbol": "AUDUSD=X",
-      "updated_at": "2026-12-27T03:43:43+00:00",
+      "updated_at": "2026-12-27T05:49:45+00:00",
       "price": 0.65257,
       "change_1d_pct": 0.347,
       "change_5d_pct": 1.237,
@@ -16001,7 +16001,7 @@
       "status": "ok",
       "source": "Yahoo Finance chart",
       "symbol": "AUDCAD=X",
-      "updated_at": "2026-12-27T03:43:43+00:00",
+      "updated_at": "2026-12-27T05:49:45+00:00",
       "price": 0.9346,
       "change_1d_pct": 0.039,
       "change_5d_pct": 0.434,
@@ -16018,7 +16018,7 @@
       "status": "ok",
       "source": "Yahoo Finance chart",
       "symbol": "AUDCHF=X",
-      "updated_at": "2026-12-26T05:20:23+00:00",
+      "updated_at": "2026-12-27T05:20:14+00:00",
       "price": 0.5628,
       "change_1d_pct": 0.089,
       "change_5d_pct": 0.741,
@@ -16052,7 +16052,7 @@
       "status": "ok",
       "source": "Yahoo Finance chart",
       "symbol": "NZDUSD=X",
-      "updated_at": "2026-12-26T05:49:42+00:00",
+      "updated_at": "2026-12-27T05:49:45+00:00",
       "price": 0.5399,
       "change_1d_pct": 0.405,
       "change_5d_pct": 0.965,
@@ -16069,7 +16069,7 @@
       "status": "ok",
       "source": "Yahoo Finance chart",
       "symbol": "NZDCAD=X",
-      "updated_at": "2026-12-26T05:49:42+00:00",
+      "updated_at": "2026-12-27T05:49:45+00:00",
       "price": 0.77386,
       "change_1d_pct": 0.211,
       "change_5d_pct": 0.266,
@@ -16086,7 +16086,7 @@
       "status": "ok",
       "source": "Yahoo Finance chart",
       "symbol": "NZDCHF=X",
-      "updated_at": "2026-12-27T03:21:31+00:00",
+      "updated_at": "2026-12-27T05:20:14+00:00",
       "price": 0.4657,
       "change_1d_pct": 0.131,
       "change_5d_pct": 0.509,
@@ -16120,7 +16120,7 @@
       "status": "ok",
       "source": "Yahoo Finance chart",
       "symbol": "USDCAD=X",
-      "updated_at": "2026-12-27T03:21:31+00:00",
+      "updated_at": "2026-12-27T05:20:14+00:00",
       "price": 1.4341,
       "change_1d_pct": -0.179,
       "change_5d_pct": -0.673,
@@ -16171,7 +16171,7 @@
       "status": "ok",
       "source": "Yahoo Finance chart",
       "symbol": "CADCHF=X",
-      "updated_at": "2026-12-27T03:21:31+00:00",
+      "updated_at": "2026-12-27T05:20:14+00:00",
       "price": 0.6016,
       "change_1d_pct": -0.033,
       "change_5d_pct": 0.217,
@@ -16224,7 +16224,7 @@
       "name": "Federal Reserve",
       "url": "https://www.federalreserve.gov/feeds/press_all.xml",
       "status": "ok",
-      "checked_at": "2026-12-27T03:45:34.648751+00:00",
+      "checked_at": "2026-12-27T10:52:57.861369+00:00",
       "dated_releases_in_feed_90d": 20,
       "new_releases_added": 0
     },
@@ -16232,7 +16232,7 @@
       "name": "European Central Bank",
       "url": "https://www.ecb.europa.eu/rss/press.html",
       "status": "ok",
-      "checked_at": "2026-12-27T03:45:34.648751+00:00",
+      "checked_at": "2026-12-27T10:52:57.861369+00:00",
       "dated_releases_in_feed_90d": 15,
       "new_releases_added": 0
     },
@@ -16240,7 +16240,7 @@
       "name": "Bank of England",
       "url": "https://www.bankofengland.co.uk/rss/news",
       "status": "ok",
-      "checked_at": "2026-12-27T03:45:34.648751+00:00",
+      "checked_at": "2026-12-27T10:52:57.861369+00:00",
       "dated_releases_in_feed_90d": 48,
       "new_releases_added": 0
     },
@@ -16248,15 +16248,15 @@
       "name": "Bank of Japan",
       "url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
       "status": "ok",
-      "checked_at": "2026-12-27T03:45:34.648751+00:00",
-      "dated_releases_in_feed_90d": 49,
+      "checked_at": "2026-12-27T10:52:57.861369+00:00",
+      "dated_releases_in_feed_90d": 48,
       "new_releases_added": 0
     },
     {
       "name": "Swiss National Bank",
       "url": "https://www.snb.ch/public/en/rss/news",
       "status": "ok",
-      "checked_at": "2026-12-27T03:45:34.648751+00:00",
+      "checked_at": "2026-12-27T10:52:57.861369+00:00",
       "dated_releases_in_feed_90d": 0,
       "new_releases_added": 0
     },
@@ -16264,7 +16264,7 @@
       "name": "Bank of Canada",
       "url": "https://www.bankofcanada.ca/content_type/press-releases/feed/",
       "status": "ok",
-      "checked_at": "2026-12-27T03:45:34.648751+00:00",
+      "checked_at": "2026-12-27T10:52:57.861369+00:00",
       "dated_releases_in_feed_90d": 0,
       "new_releases_added": 0
     },
@@ -16272,7 +16272,7 @@
       "name": "Reserve Bank of Australia",
       "url": "https://www.rba.gov.au/rss/rss-cb-media-releases.xml",
       "status": "ok",
-      "checked_at": "2026-12-27T03:45:34.648751+00:00",
+      "checked_at": "2026-12-27T10:52:57.861369+00:00",
       "dated_releases_in_feed_90d": 0,
       "new_releases_added": 0
     },
@@ -16280,7 +16280,7 @@
       "name": "Reserve Bank of New Zealand",
       "url": "https://www.rbnz.govt.nz/feeds/news",
       "status": "ok",
-      "checked_at": "2026-12-27T03:45:34.648751+00:00",
+      "checked_at": "2026-12-27T10:52:57.861369+00:00",
       "dated_releases_in_feed_90d": 19,
       "new_releases_added": 0
     },
@@ -16288,9 +16288,9 @@
       "name": "Forex Factory Economic Calendar",
       "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.xml",
       "status": "ok",
-      "checked_at": "2026-12-27T03:45:34.648751+00:00",
-      "events_in_rolling_window": 37,
-      "new_or_updated_events": 37,
+      "checked_at": "2026-12-27T10:52:57.861369+00:00",
+      "events_in_rolling_window": 18,
+      "new_or_updated_events": 18,
       "html_secondary_rows_checked": 0,
       "html_secondary_updates": 0,
       "timezone_basis": "America/New_York XML export; converted to UTC and displayed in SGT"
@@ -16299,7 +16299,7 @@
       "name": "OECD Monthly Unemployment Rates",
       "url": "https://data-explorer.oecd.org/s/2ai",
       "status": "partial",
-      "checked_at": "2026-12-27T03:45:34.648751+00:00",
+      "checked_at": "2026-12-27T10:52:57.861369+00:00",
       "currencies_covered": [
         "USD",
         "EUR",
@@ -16313,14 +16313,14 @@
       "name": "Australian Bureau of Statistics \u00b7 Labour Force",
       "url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/latest-release",
       "status": "fallback",
-      "checked_at": "2026-12-27T03:45:34.648751+00:00",
-      "reference_period": "2026-11"
+      "checked_at": "2026-12-27T10:52:57.861369+00:00",
+      "reference_period": "2026-10"
     },
     {
       "name": "Official / OECD macro data \u00b7 United States",
       "url": "https://data-explorer.oecd.org/",
       "status": "ok",
-      "checked_at": "2026-12-27T03:45:34.648751+00:00",
+      "checked_at": "2026-12-27T10:52:57.861369+00:00",
       "data_year": 2026,
       "indicators_available": 3,
       "unemployment_period": "2026-11",
@@ -16330,7 +16330,7 @@
       "name": "Official / OECD macro data \u00b7 Euro area",
       "url": "https://data-explorer.oecd.org/",
       "status": "ok",
-      "checked_at": "2026-12-27T03:45:34.648751+00:00",
+      "checked_at": "2026-12-27T10:52:57.861369+00:00",
       "data_year": 2026,
       "indicators_available": 3,
       "unemployment_period": "2026-10",
@@ -16340,17 +16340,17 @@
       "name": "Official / OECD macro data \u00b7 United Kingdom",
       "url": "https://data-explorer.oecd.org/",
       "status": "ok",
-      "checked_at": "2026-12-27T03:45:34.648751+00:00",
+      "checked_at": "2026-12-27T10:52:57.861369+00:00",
       "data_year": 2026,
       "indicators_available": 3,
-      "unemployment_period": "2026-09",
+      "unemployment_period": "2026-08",
       "unemployment_source": "OECD"
     },
     {
       "name": "Official / OECD macro data \u00b7 Japan",
       "url": "https://data-explorer.oecd.org/",
       "status": "ok",
-      "checked_at": "2026-12-27T03:45:34.648751+00:00",
+      "checked_at": "2026-12-27T10:52:57.861369+00:00",
       "data_year": 2026,
       "indicators_available": 3,
       "unemployment_period": "2026-10",
@@ -16360,7 +16360,7 @@
       "name": "Official / OECD macro data \u00b7 Switzerland",
       "url": "https://data-explorer.oecd.org/",
       "status": "partial",
-      "checked_at": "2026-12-27T03:45:34.648751+00:00",
+      "checked_at": "2026-12-27T10:52:57.861369+00:00",
       "data_year": 2025,
       "indicators_available": 3,
       "unemployment_period": "2025",
@@ -16370,7 +16370,7 @@
       "name": "Official / OECD macro data \u00b7 Canada",
       "url": "https://data-explorer.oecd.org/",
       "status": "ok",
-      "checked_at": "2026-12-27T03:45:34.648751+00:00",
+      "checked_at": "2026-12-27T10:52:57.861369+00:00",
       "data_year": 2026,
       "indicators_available": 3,
       "unemployment_period": "2026-11",
@@ -16380,17 +16380,17 @@
       "name": "Official / OECD macro data \u00b7 Australia",
       "url": "https://data-explorer.oecd.org/",
       "status": "ok",
-      "checked_at": "2026-12-27T03:45:34.648751+00:00",
+      "checked_at": "2026-12-27T10:52:57.861369+00:00",
       "data_year": 2026,
       "indicators_available": 3,
-      "unemployment_period": "2026-11",
+      "unemployment_period": "2026-10",
       "unemployment_source": "OECD"
     },
     {
       "name": "Official / OECD macro data \u00b7 New Zealand",
       "url": "https://data-explorer.oecd.org/",
       "status": "partial",
-      "checked_at": "2026-12-27T03:45:34.648751+00:00",
+      "checked_at": "2026-12-27T10:52:57.861369+00:00",
       "data_year": 2025,
       "indicators_available": 3,
       "unemployment_period": "2025",
