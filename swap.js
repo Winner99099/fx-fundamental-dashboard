@@ -15,7 +15,7 @@ function renderSwapTable(){
  const body=document.getElementById("swap-rows");if(!body)return;
  body.innerHTML=rows.length?rows.map(r=>"<tr><td>"+escSwap(r.broker)+"</td><td>"+escSwap(r.platform)+"</td><td>"+escSwap(r.symbol)+"</td><td class='swap-positive'>"+escSwap(r.swap_long)+"</td><td class='swap-negative'>"+escSwap(r.swap_short)+"</td><td>"+escSwap(swapModeLabel(r.platform,r.swap_mode))+"</td><td>"+escSwap(r.contract_size)+"</td><td>"+escSwap(r.account_currency)+"</td><td>"+escSwap(r.captured_local)+"</td></tr>").join(""):"<tr><td colspan='9' class='empty'>No imported snapshots yet. Install the broker EA, then import its CSV here.</td></tr>";
  document.getElementById("swap-count").textContent=rows.length+" current symbols · "+all.length+" imported records";
- const latestTime=rows.reduce((a,b)=>String(a.captured_local)>String(b.captured_local)?a:b,null);
+ const latestTime=rows.reduce((a,b)=>!a||String(a.captured_local)>String(b.captured_local)?a:b,null);
  document.getElementById("swap-updated").textContent=latestTime?"Latest capture: "+latestTime.captured_local:"Awaiting first import";
 }
 async function importSwapCsv(file){
