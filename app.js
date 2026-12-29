@@ -1,5 +1,5 @@
 const CURRENCIES = ["USD","EUR","GBP","JPY","CHF","CAD","AUD","NZD"];
-const $ = (id) => document.getElementById(id);
+const $ = (id) => document.getElementById(id) || document.createElement("div"); // Keep optional/missing dashboard panels from aborting the entire render cycle.
 let snapshot = null;
 let aiReview = null;
 let pairDivergenceHistory = null;
