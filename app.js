@@ -351,8 +351,7 @@ function setupAICurrencyFilter(){
 }
 function renderAIReviewText(value){
  const safe=escapeHtml(value||"Not available");
- return safe.replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>").replace(/
-/g,"<br>");
+ return safe.replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>").replace(/\n/g,"<br>");
 }
 function renderAIReview(){
  const root=$("ai-review-panel");if(!root)return;
