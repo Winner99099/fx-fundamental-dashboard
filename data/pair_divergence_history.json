@@ -37,8 +37,8 @@
       "last_changed_at": "2026-12-25T04:05:33.632948+00:00",
       "first_detected_at": "2026-12-23T06:10:29.510919+00:00",
       "current_bias": "BEARISH",
-      "current_spread": -1.5,
-      "last_observed_at": "2026-12-28T18:23:34.647625+00:00"
+      "current_spread": -1.4,
+      "last_observed_at": "2026-12-29T02:43:06.220585+00:00"
     },
     "EUR/AUD": {
       "history": [
@@ -131,13 +131,23 @@
           "events": [
             "threshold_2_crossed"
           ]
+        },
+        {
+          "timestamp": "2026-12-29T02:43:06.220585+00:00",
+          "spread": -1.83,
+          "previous_spread": -2.06,
+          "bias": "BEARISH",
+          "previous_bias": "BEARISH",
+          "events": [
+            "threshold_2_lost"
+          ]
         }
       ],
-      "last_changed_at": "2026-12-28T18:23:34.647625+00:00",
+      "last_changed_at": "2026-12-29T02:43:06.220585+00:00",
       "first_detected_at": "2026-12-23T06:10:29.510919+00:00",
       "current_bias": "BEARISH",
-      "current_spread": -2.06,
-      "last_observed_at": "2026-12-28T18:23:34.647625+00:00"
+      "current_spread": -1.83,
+      "last_observed_at": "2026-12-29T02:43:06.220585+00:00"
     },
     "EUR/NZD": {
       "history": [
@@ -230,13 +240,23 @@
           "events": [
             "threshold_1_lost"
           ]
+        },
+        {
+          "timestamp": "2026-12-29T02:43:06.220585+00:00",
+          "spread": -1.3,
+          "previous_spread": -0.8,
+          "bias": "BEARISH",
+          "previous_bias": "BEARISH",
+          "events": [
+            "threshold_1_crossed"
+          ]
         }
       ],
-      "last_changed_at": "2026-12-28T18:23:34.647625+00:00",
+      "last_changed_at": "2026-12-29T02:43:06.220585+00:00",
       "first_detected_at": "2026-12-23T06:10:29.510919+00:00",
       "current_bias": "BEARISH",
-      "current_spread": -0.8,
-      "last_observed_at": "2026-12-28T18:23:34.647625+00:00"
+      "current_spread": -1.3,
+      "last_observed_at": "2026-12-29T02:43:06.220585+00:00"
     },
     "EUR/USD": {
       "history": [
@@ -329,13 +349,23 @@
           "events": [
             "threshold_2_crossed"
           ]
+        },
+        {
+          "timestamp": "2026-12-29T02:43:06.220585+00:00",
+          "spread": -1.72,
+          "previous_spread": -2.06,
+          "bias": "BEARISH",
+          "previous_bias": "BEARISH",
+          "events": [
+            "threshold_2_lost"
+          ]
         }
       ],
-      "last_changed_at": "2026-12-28T18:23:34.647625+00:00",
+      "last_changed_at": "2026-12-29T02:43:06.220585+00:00",
       "first_detected_at": "2026-12-23T06:10:29.510919+00:00",
       "current_bias": "BEARISH",
-      "current_spread": -2.06,
-      "last_observed_at": "2026-12-28T18:23:34.647625+00:00"
+      "current_spread": -1.72,
+      "last_observed_at": "2026-12-29T02:43:06.220585+00:00"
     },
     "EUR/CAD": {
       "history": [
@@ -375,8 +405,8 @@
       "last_changed_at": "2026-12-25T04:05:33.632948+00:00",
       "first_detected_at": "2026-12-25T04:05:33.632948+00:00",
       "current_bias": "BEARISH",
-      "current_spread": -1.59,
-      "last_observed_at": "2026-12-28T18:23:34.647625+00:00"
+      "current_spread": -1.02,
+      "last_observed_at": "2026-12-29T02:43:06.220585+00:00"
     },
     "EUR/CHF": {
       "history": [
@@ -471,13 +501,23 @@
           "events": [
             "threshold_2_crossed"
           ]
+        },
+        {
+          "timestamp": "2026-12-29T02:43:06.220585+00:00",
+          "spread": -1.47,
+          "previous_spread": -2.01,
+          "bias": "BEARISH",
+          "previous_bias": "BEARISH",
+          "events": [
+            "threshold_2_lost"
+          ]
         }
       ],
-      "last_changed_at": "2026-12-28T18:23:34.647625+00:00",
+      "last_changed_at": "2026-12-29T02:43:06.220585+00:00",
       "first_detected_at": "2026-12-25T04:05:33.632948+00:00",
       "current_bias": "BEARISH",
-      "current_spread": -2.01,
-      "last_observed_at": "2026-12-28T18:23:34.647625+00:00"
+      "current_spread": -1.47,
+      "last_observed_at": "2026-12-29T02:43:06.220585+00:00"
     },
     "EUR/JPY": {
       "history": [
@@ -517,8 +557,8 @@
       "last_changed_at": "2026-12-25T04:05:33.632948+00:00",
       "first_detected_at": "2026-12-25T04:05:33.632948+00:00",
       "current_bias": "BEARISH",
-      "current_spread": -1.32,
-      "last_observed_at": "2026-12-28T18:23:34.647625+00:00"
+      "current_spread": -1.38,
+      "last_observed_at": "2026-12-29T02:43:06.220585+00:00"
     },
     "GBP/AUD": {
       "history": [
@@ -556,8 +596,8 @@
       "last_changed_at": "2026-12-25T04:05:33.632948+00:00",
       "first_detected_at": "2026-12-25T04:05:33.632948+00:00",
       "current_bias": "BEARISH",
-      "current_spread": -0.56,
-      "last_observed_at": "2026-12-28T18:23:34.647625+00:00"
+      "current_spread": -0.43,
+      "last_observed_at": "2026-12-29T02:43:06.220585+00:00"
     },
     "GBP/NZD": {
       "history": [
@@ -630,13 +670,23 @@
           "events": [
             "bias_change"
           ]
+        },
+        {
+          "timestamp": "2026-12-29T02:43:06.220585+00:00",
+          "spread": 0.1,
+          "previous_spread": 0.7,
+          "bias": "NEUTRAL",
+          "previous_bias": "BULLISH",
+          "events": [
+            "bias_change"
+          ]
         }
       ],
-      "last_changed_at": "2026-12-28T18:23:34.647625+00:00",
-      "first_detected_at": "2026-12-28T18:23:34.647625+00:00",
-      "current_bias": "BULLISH",
-      "current_spread": 0.7,
-      "last_observed_at": "2026-12-28T18:23:34.647625+00:00"
+      "last_changed_at": "2026-12-29T02:43:06.220585+00:00",
+      "first_detected_at": "2026-12-29T02:43:06.220585+00:00",
+      "current_bias": "NEUTRAL",
+      "current_spread": 0.1,
+      "last_observed_at": "2026-12-29T02:43:06.220585+00:00"
     },
     "GBP/USD": {
       "history": [
@@ -729,13 +779,23 @@
           "events": [
             "bias_change"
           ]
+        },
+        {
+          "timestamp": "2026-12-29T02:43:06.220585+00:00",
+          "spread": -0.32,
+          "previous_spread": -0.56,
+          "bias": "NEUTRAL",
+          "previous_bias": "BEARISH",
+          "events": [
+            "bias_change"
+          ]
         }
       ],
-      "last_changed_at": "2026-12-28T18:23:34.647625+00:00",
-      "first_detected_at": "2026-12-28T18:23:34.647625+00:00",
-      "current_bias": "BEARISH",
-      "current_spread": -0.56,
-      "last_observed_at": "2026-12-28T18:23:34.647625+00:00"
+      "last_changed_at": "2026-12-29T02:43:06.220585+00:00",
+      "first_detected_at": "2026-12-29T02:43:06.220585+00:00",
+      "current_bias": "NEUTRAL",
+      "current_spread": -0.32,
+      "last_observed_at": "2026-12-29T02:43:06.220585+00:00"
     },
     "GBP/CAD": {
       "history": [
@@ -808,13 +868,23 @@
           "events": [
             "bias_change"
           ]
+        },
+        {
+          "timestamp": "2026-12-29T02:43:06.220585+00:00",
+          "spread": 0.38,
+          "previous_spread": -0.09,
+          "bias": "BULLISH",
+          "previous_bias": "NEUTRAL",
+          "events": [
+            "bias_change"
+          ]
         }
       ],
-      "last_changed_at": "2026-12-28T18:23:34.647625+00:00",
-      "first_detected_at": "2026-12-28T18:23:34.647625+00:00",
-      "current_bias": "NEUTRAL",
-      "current_spread": -0.09,
-      "last_observed_at": "2026-12-28T18:23:34.647625+00:00"
+      "last_changed_at": "2026-12-29T02:43:06.220585+00:00",
+      "first_detected_at": "2026-12-29T02:43:06.220585+00:00",
+      "current_bias": "BULLISH",
+      "current_spread": 0.38,
+      "last_observed_at": "2026-12-29T02:43:06.220585+00:00"
     },
     "GBP/CHF": {
       "history": [
@@ -907,13 +977,23 @@
           "events": [
             "bias_change"
           ]
+        },
+        {
+          "timestamp": "2026-12-29T02:43:06.220585+00:00",
+          "spread": -0.07,
+          "previous_spread": -0.51,
+          "bias": "NEUTRAL",
+          "previous_bias": "BEARISH",
+          "events": [
+            "bias_change"
+          ]
         }
       ],
-      "last_changed_at": "2026-12-28T18:23:34.647625+00:00",
-      "first_detected_at": "2026-12-28T18:23:34.647625+00:00",
-      "current_bias": "BEARISH",
-      "current_spread": -0.51,
-      "last_observed_at": "2026-12-28T18:23:34.647625+00:00"
+      "last_changed_at": "2026-12-29T02:43:06.220585+00:00",
+      "first_detected_at": "2026-12-29T02:43:06.220585+00:00",
+      "current_bias": "NEUTRAL",
+      "current_spread": -0.07,
+      "last_observed_at": "2026-12-29T02:43:06.220585+00:00"
     },
     "GBP/JPY": {
       "history": [
@@ -951,8 +1031,8 @@
       "last_changed_at": "2026-12-25T04:05:33.632948+00:00",
       "first_detected_at": "2026-12-25T04:05:33.632948+00:00",
       "current_bias": "NEUTRAL",
-      "current_spread": 0.18,
-      "last_observed_at": "2026-12-28T18:23:34.647625+00:00"
+      "current_spread": 0.02,
+      "last_observed_at": "2026-12-29T02:43:06.220585+00:00"
     },
     "AUD/NZD": {
       "history": [
@@ -1045,13 +1125,23 @@
           "events": [
             "threshold_1_crossed"
           ]
+        },
+        {
+          "timestamp": "2026-12-29T02:43:06.220585+00:00",
+          "spread": 0.53,
+          "previous_spread": 1.26,
+          "bias": "BULLISH",
+          "previous_bias": "BULLISH",
+          "events": [
+            "threshold_1_lost"
+          ]
         }
       ],
-      "last_changed_at": "2026-12-28T18:23:34.647625+00:00",
+      "last_changed_at": "2026-12-29T02:43:06.220585+00:00",
       "first_detected_at": "2026-12-25T04:05:33.632948+00:00",
       "current_bias": "BULLISH",
-      "current_spread": 1.26,
-      "last_observed_at": "2026-12-28T18:23:34.647625+00:00"
+      "current_spread": 0.53,
+      "last_observed_at": "2026-12-29T02:43:06.220585+00:00"
     },
     "AUD/USD": {
       "history": [
@@ -1069,8 +1159,8 @@
       "last_changed_at": "2026-12-23T06:10:29.510919+00:00",
       "first_detected_at": "2026-12-23T06:10:29.510919+00:00",
       "current_bias": "NEUTRAL",
-      "current_spread": 0.0,
-      "last_observed_at": "2026-12-28T18:23:34.647625+00:00"
+      "current_spread": 0.11,
+      "last_observed_at": "2026-12-29T02:43:06.220585+00:00"
     },
     "AUD/CAD": {
       "history": [
@@ -1108,8 +1198,8 @@
       "last_changed_at": "2026-12-25T04:05:33.632948+00:00",
       "first_detected_at": "2026-12-23T06:10:29.510919+00:00",
       "current_bias": "BULLISH",
-      "current_spread": 0.47,
-      "last_observed_at": "2026-12-28T18:23:34.647625+00:00"
+      "current_spread": 0.81,
+      "last_observed_at": "2026-12-29T02:43:06.220585+00:00"
     },
     "AUD/CHF": {
       "history": [
@@ -1182,13 +1272,23 @@
           "events": [
             "bias_change"
           ]
+        },
+        {
+          "timestamp": "2026-12-29T02:43:06.220585+00:00",
+          "spread": 0.36,
+          "previous_spread": 0.05,
+          "bias": "BULLISH",
+          "previous_bias": "NEUTRAL",
+          "events": [
+            "bias_change"
+          ]
         }
       ],
-      "last_changed_at": "2026-12-28T18:23:34.647625+00:00",
-      "first_detected_at": "2026-12-28T18:23:34.647625+00:00",
-      "current_bias": "NEUTRAL",
-      "current_spread": 0.05,
-      "last_observed_at": "2026-12-28T18:23:34.647625+00:00"
+      "last_changed_at": "2026-12-29T02:43:06.220585+00:00",
+      "first_detected_at": "2026-12-29T02:43:06.220585+00:00",
+      "current_bias": "BULLISH",
+      "current_spread": 0.36,
+      "last_observed_at": "2026-12-29T02:43:06.220585+00:00"
     },
     "AUD/JPY": {
       "history": [
@@ -1206,8 +1306,8 @@
       "last_changed_at": "2026-12-23T06:10:29.510919+00:00",
       "first_detected_at": "2026-12-23T06:10:29.510919+00:00",
       "current_bias": "BULLISH",
-      "current_spread": 0.74,
-      "last_observed_at": "2026-12-28T18:23:34.647625+00:00"
+      "current_spread": 0.45,
+      "last_observed_at": "2026-12-29T02:43:06.220585+00:00"
     },
     "NZD/USD": {
       "history": [
@@ -1280,13 +1380,23 @@
           "events": [
             "threshold_1_crossed"
           ]
+        },
+        {
+          "timestamp": "2026-12-29T02:43:06.220585+00:00",
+          "spread": -0.42,
+          "previous_spread": -1.26,
+          "bias": "BEARISH",
+          "previous_bias": "BEARISH",
+          "events": [
+            "threshold_1_lost"
+          ]
         }
       ],
-      "last_changed_at": "2026-12-28T18:23:34.647625+00:00",
+      "last_changed_at": "2026-12-29T02:43:06.220585+00:00",
       "first_detected_at": "2026-12-23T06:10:29.510919+00:00",
       "current_bias": "BEARISH",
-      "current_spread": -1.26,
-      "last_observed_at": "2026-12-28T18:23:34.647625+00:00"
+      "current_spread": -0.42,
+      "last_observed_at": "2026-12-29T02:43:06.220585+00:00"
     },
     "NZD/CAD": {
       "history": [
@@ -1379,13 +1489,23 @@
           "events": [
             "bias_change"
           ]
+        },
+        {
+          "timestamp": "2026-12-29T02:43:06.220585+00:00",
+          "spread": 0.28,
+          "previous_spread": -0.79,
+          "bias": "NEUTRAL",
+          "previous_bias": "BEARISH",
+          "events": [
+            "bias_change"
+          ]
         }
       ],
-      "last_changed_at": "2026-12-28T18:23:34.647625+00:00",
-      "first_detected_at": "2026-12-28T18:23:34.647625+00:00",
-      "current_bias": "BEARISH",
-      "current_spread": -0.79,
-      "last_observed_at": "2026-12-28T18:23:34.647625+00:00"
+      "last_changed_at": "2026-12-29T02:43:06.220585+00:00",
+      "first_detected_at": "2026-12-29T02:43:06.220585+00:00",
+      "current_bias": "NEUTRAL",
+      "current_spread": 0.28,
+      "last_observed_at": "2026-12-29T02:43:06.220585+00:00"
     },
     "NZD/CHF": {
       "history": [
@@ -1484,13 +1604,24 @@
             "bias_change",
             "threshold_1_crossed"
           ]
+        },
+        {
+          "timestamp": "2026-12-29T02:43:06.220585+00:00",
+          "spread": -0.17,
+          "previous_spread": -1.21,
+          "bias": "NEUTRAL",
+          "previous_bias": "BEARISH",
+          "events": [
+            "bias_change",
+            "threshold_1_lost"
+          ]
         }
       ],
-      "last_changed_at": "2026-12-28T18:23:34.647625+00:00",
-      "first_detected_at": "2026-12-28T18:23:34.647625+00:00",
-      "current_bias": "BEARISH",
-      "current_spread": -1.21,
-      "last_observed_at": "2026-12-28T18:23:34.647625+00:00"
+      "last_changed_at": "2026-12-29T02:43:06.220585+00:00",
+      "first_detected_at": "2026-12-29T02:43:06.220585+00:00",
+      "current_bias": "NEUTRAL",
+      "current_spread": -0.17,
+      "last_observed_at": "2026-12-29T02:43:06.220585+00:00"
     },
     "NZD/JPY": {
       "history": [
@@ -1583,13 +1714,23 @@
           "events": [
             "bias_change"
           ]
+        },
+        {
+          "timestamp": "2026-12-29T02:43:06.220585+00:00",
+          "spread": -0.08,
+          "previous_spread": -0.52,
+          "bias": "NEUTRAL",
+          "previous_bias": "BEARISH",
+          "events": [
+            "bias_change"
+          ]
         }
       ],
-      "last_changed_at": "2026-12-28T18:23:34.647625+00:00",
-      "first_detected_at": "2026-12-28T18:23:34.647625+00:00",
-      "current_bias": "BEARISH",
-      "current_spread": -0.52,
-      "last_observed_at": "2026-12-28T18:23:34.647625+00:00"
+      "last_changed_at": "2026-12-29T02:43:06.220585+00:00",
+      "first_detected_at": "2026-12-29T02:43:06.220585+00:00",
+      "current_bias": "NEUTRAL",
+      "current_spread": -0.08,
+      "last_observed_at": "2026-12-29T02:43:06.220585+00:00"
     },
     "USD/CAD": {
       "history": [
@@ -1627,8 +1768,8 @@
       "last_changed_at": "2026-12-25T04:05:33.632948+00:00",
       "first_detected_at": "2026-12-23T06:10:29.510919+00:00",
       "current_bias": "BULLISH",
-      "current_spread": 0.47,
-      "last_observed_at": "2026-12-28T18:23:34.647625+00:00"
+      "current_spread": 0.7,
+      "last_observed_at": "2026-12-29T02:43:06.220585+00:00"
     },
     "USD/CHF": {
       "history": [
@@ -1666,8 +1807,8 @@
       "last_changed_at": "2026-12-25T04:05:33.632948+00:00",
       "first_detected_at": "2026-12-25T04:05:33.632948+00:00",
       "current_bias": "NEUTRAL",
-      "current_spread": 0.05,
-      "last_observed_at": "2026-12-28T18:23:34.647625+00:00"
+      "current_spread": 0.25,
+      "last_observed_at": "2026-12-29T02:43:06.220585+00:00"
     },
     "USD/JPY": {
       "history": [
@@ -1760,13 +1901,23 @@
           "events": [
             "bias_change"
           ]
+        },
+        {
+          "timestamp": "2026-12-29T02:43:06.220585+00:00",
+          "spread": 0.34,
+          "previous_spread": 0.74,
+          "bias": "NEUTRAL",
+          "previous_bias": "BULLISH",
+          "events": [
+            "bias_change"
+          ]
         }
       ],
-      "last_changed_at": "2026-12-28T18:23:34.647625+00:00",
-      "first_detected_at": "2026-12-28T18:23:34.647625+00:00",
-      "current_bias": "BULLISH",
-      "current_spread": 0.74,
-      "last_observed_at": "2026-12-28T18:23:34.647625+00:00"
+      "last_changed_at": "2026-12-29T02:43:06.220585+00:00",
+      "first_detected_at": "2026-12-29T02:43:06.220585+00:00",
+      "current_bias": "NEUTRAL",
+      "current_spread": 0.34,
+      "last_observed_at": "2026-12-29T02:43:06.220585+00:00"
     },
     "CAD/CHF": {
       "history": [
@@ -1804,8 +1955,8 @@
       "last_changed_at": "2026-12-25T04:05:33.632948+00:00",
       "first_detected_at": "2026-12-25T04:05:33.632948+00:00",
       "current_bias": "BEARISH",
-      "current_spread": -0.42,
-      "last_observed_at": "2026-12-28T18:23:34.647625+00:00"
+      "current_spread": -0.45,
+      "last_observed_at": "2026-12-29T02:43:06.220585+00:00"
     },
     "CAD/JPY": {
       "history": [
@@ -1898,13 +2049,23 @@
           "events": [
             "bias_change"
           ]
+        },
+        {
+          "timestamp": "2026-12-29T02:43:06.220585+00:00",
+          "spread": -0.36,
+          "previous_spread": 0.27,
+          "bias": "BEARISH",
+          "previous_bias": "NEUTRAL",
+          "events": [
+            "bias_change"
+          ]
         }
       ],
-      "last_changed_at": "2026-12-28T18:23:34.647625+00:00",
-      "first_detected_at": "2026-12-28T18:23:34.647625+00:00",
-      "current_bias": "NEUTRAL",
-      "current_spread": 0.27,
-      "last_observed_at": "2026-12-28T18:23:34.647625+00:00"
+      "last_changed_at": "2026-12-29T02:43:06.220585+00:00",
+      "first_detected_at": "2026-12-29T02:43:06.220585+00:00",
+      "current_bias": "BEARISH",
+      "current_spread": -0.36,
+      "last_observed_at": "2026-12-29T02:43:06.220585+00:00"
     },
     "CHF/JPY": {
       "history": [
@@ -1977,15 +2138,25 @@
           "events": [
             "bias_change"
           ]
+        },
+        {
+          "timestamp": "2026-12-29T02:43:06.220585+00:00",
+          "spread": 0.09,
+          "previous_spread": 0.69,
+          "bias": "NEUTRAL",
+          "previous_bias": "BULLISH",
+          "events": [
+            "bias_change"
+          ]
         }
       ],
-      "last_changed_at": "2026-12-28T18:23:34.647625+00:00",
-      "first_detected_at": "2026-12-28T18:23:34.647625+00:00",
-      "current_bias": "BULLISH",
-      "current_spread": 0.69,
-      "last_observed_at": "2026-12-28T18:23:34.647625+00:00"
+      "last_changed_at": "2026-12-29T02:43:06.220585+00:00",
+      "first_detected_at": "2026-12-29T02:43:06.220585+00:00",
+      "current_bias": "NEUTRAL",
+      "current_spread": 0.09,
+      "last_observed_at": "2026-12-29T02:43:06.220585+00:00"
     }
   },
-  "generated_at": "2026-12-28T18:23:34.647625+00:00",
+  "generated_at": "2026-12-29T02:43:06.220585+00:00",
   "tracking_note": "Pair change history starts at first successful tracking run; no earlier dates are inferred."
 }
