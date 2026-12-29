@@ -1,5 +1,5 @@
 (()=>{"use strict";
-const $=id=>document.getElementById(id);
+const $=id=>document.getElementById(id)||document.createElement("div");
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const pill=(s,k="neutral")=>'<span class="cb-pill '+esc(k)+'">'+esc(s)+'</span>';
 function render(d){
