@@ -90,7 +90,8 @@
       <div class="panel"><div class="panel-head"><div><b>Structural divergences</b><p id="divergence-watch-description">Top 5 pairs ranked by positive structural score spread · refreshed with the latest snapshot</p></div><span class="tag tag-neutral" id="divergence-watch-count">TOP 5 PAIRS</span></div><div id="overview-pairs" class="empty">Pair ranking is unavailable until scored inputs exist.</div></div>
       <div class="panel" id="pair-divergence-history-panel">
         <div class="panel-head"><div><b>Pair divergence change history</b><p>Recorded changes in directional bias and divergence thresholds (SGT).</p></div><span class="tag tag-neutral" id="pair-history-status">LOADING HISTORY</span></div>
-        <div class="history-controls"><label for="pair-history-filter">Currency pair</label><select id="pair-history-filter" class="select"><option value="ALL">All 28 pairs</option></select></div>
+        <div class="history-controls"><label for="pair-history-filter">Currency pair</label><select id="pair-history-filter" class="select"><option value="ALL">All 28 pairs</option></select><label for="pair-history-type-filter">Change type</label><select id="pair-history-type-filter" class="select"><option value="ALL">All changes</option><option value="REVERSAL">Bias changes</option><option value="THRESHOLD">±1 / ±2 crossings</option><option value="STRENGTHENING">Divergence strengthening</option><option value="WEAKENING">Divergence weakening</option><option value="BASELINE">Initial baseline</option></select></div>
+        <div id="pair-history-summary" class="history-summary"></div>
         <div id="pair-divergence-history" class="history-list"><div class="empty">Loading pair history…</div></div>
         <p class="history-footnote">History begins when tracking is deployed. Earlier change dates are not reconstructed unless verified historical snapshots exist. Directional bias uses the dashboard's existing ±0.35 spread threshold.</p>
       </div>
