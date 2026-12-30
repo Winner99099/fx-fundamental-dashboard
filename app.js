@@ -423,24 +423,38 @@ $('workflow-steps').innerHTML=steps.map(s=>'<button class="workflow-step" data-g
 const checks=['Both currencies have verified scores','Relative pair spread supports a directional bias','Central-bank policy assessment reviewed','Recent currency score changes reviewed','No conflicting high-impact release imminent','D1 trend agrees with fundamental bias','H4 entry setup confirmed','Stop loss, target and position risk defined'];let saved=[];try{saved=JSON.parse(localStorage.getItem('macropulse-pretrade')||'[]')}catch{};$('pretrade-checklist').innerHTML=checks.map((c,i)=>'<label class="check-row"><input type="checkbox" data-check="'+i+'" '+(saved.includes(i)?'checked':'')+'><span>'+c+'</span></label>').join('');
 const count=()=>{$('checklist-count').textContent=document.querySelectorAll('[data-check]:checked').length+' / 8'};document.querySelectorAll('[data-check]').forEach(x=>x.addEventListener('change',()=>{localStorage.setItem('macropulse-pretrade',JSON.stringify([...document.querySelectorAll('[data-check]:checked')].map(v=>+v.dataset.check)));count()}));count();document.querySelectorAll('[data-go]').forEach(b=>{if(!b.dataset.bound){b.dataset.bound='1';b.addEventListener('click',()=>navigate(b.dataset.go));}});}
 function renderPairDivergenceHistory(){
-  const root=$("pair-divergence-history"), filter=$("pair-history-filter"), status=$("pair-history-status");
+  const root=$("pair-divergence-history"), filter=$("pair-history-filter"), typeFilter=$("pair-history-type-filter"), status=$("pair-history-status"), summary=$("pair-history-summary");
   if(!root)return;
-  const pairs=pairDivergenceHistory?.pairs||{};
-  const keys=Object.keys(pairs).sort();
-  if(filter && !filter.dataset.ready){
-    filter.innerHTML='<option value="ALL">All 28 pairs</option>'+keys.map(k=>'<option value="'+escapeHtml(k)+'">'+escapeHtml(k)+'</option>').join('');
-    filter.dataset.ready="1";
-    filter.addEventListener("change",renderPairDivergenceHistory);
-  }
-  const selected=filter?.value||"ALL";
-  const rows=keys.filter(k=>selected==="ALL"||k===selected).flatMap(pair=>(pairs[pair].history||[]).map(item=>({...item,pair}))).sort((a,b)=>new Date(b.timestamp)-new Date(a.timestamp)).slice(0,selected==="ALL"?30:60);
+  const pairs=pairDivergenceHistory?.pairs||{}, keys=Object.keys(pairs).sort();
+  if(filter&&!filter.dataset.ready){filter.innerHTML='<option value="ALL">All 28 pairs</option>'+keys.map(k=>'<option value="'+escapeHtml(k)+'">'+escapeHtml(k)+'</option>').join('');filter.dataset.ready="1";filter.addEventListener("change",renderPairDivergenceHistory);}
+  if(typeFilter&&!typeFilter.dataset.ready){typeFilter.dataset.ready="1";typeFilter.addEventListener("change",renderPairDivergenceHistory);}
+  const selected=filter?.value||"ALL", selectedType=typeFilter?.value||"ALL";
+  const allRows=keys.flatMap(pair=>(pairs[pair].history||[]).map(item=>({...item,pair}))).sort((a,b)=>new Date(b.timestamp)-new Date(a.timestamp));
+  const classify=item=>{
+    const events=item.events||[];
+    if(events.includes("bias_change"))return "REVERSAL";
+    if(events.some(x=>x.endsWith("_crossed")||x.endsWith("_lost")))return "THRESHOLD";
+    if(item.previous_spread!=null&&item.spread!=null){if(Math.abs(Number(item.spread))>Math.abs(Number(item.previous_spread)))return "STRENGTHENING";if(Math.abs(Number(item.spread))<Math.abs(Number(item.previous_spread)))return "WEAKENING";}
+    return "BASELINE";
+  };
+  const pairRows=allRows.filter(x=>selected==="ALL"||x.pair===selected);
+  const rows=pairRows.filter(x=>selectedType==="ALL"||classify(x)===selectedType).slice(0,selected==="ALL"?60:100);
+  const reversals=pairRows.filter(x=>classify(x)==="REVERSAL").length;
+  const strongEvents=pairRows.filter(x=>(x.events||[]).some(e=>e==="threshold_2_crossed"||e==="threshold_2_lost")).length;
   if(status)status.textContent=pairDivergenceHistory?"TRACKING SINCE "+(pairDivergenceHistory.generated_at?new Date(pairDivergenceHistory.generated_at).toLocaleDateString("en-SG",{timeZone:"Asia/Singapore",day:"2-digit",month:"short",year:"numeric"}):"—"):"HISTORY UNAVAILABLE";
-  if(!rows.length){root.innerHTML='<div class="empty">No pair changes recorded yet. The system will record changes from its first successful tracking run.</div>';return;}
+  if(summary)summary.innerHTML='<div class="history-stat"><b>'+pairRows.length+'</b><small>Recorded changes</small></div><div class="history-stat"><b>'+reversals+'</b><small>Bias changes</small></div><div class="history-stat"><b>'+strongEvents+'</b><small>±2 threshold events</small></div>';
+  if(!rows.length){root.innerHTML='<div class="empty">No changes match this filter. Detection dates are recorded when a change first appears in a successful data refresh.</div>';return;}
+  const fmt=value=>value==null?"—":(Number(value)>0?"+":"")+Number(value).toFixed(2);
+  const label=item=>{
+    const events=item.events||[], names=events.filter(x=>x!=="baseline").map(x=>({bias_change:"Bias changed",threshold_1_crossed:"Crossed ±1",threshold_1_lost:"Lost ±1",threshold_2_crossed:"Crossed ±2",threshold_2_lost:"Lost ±2"}[x]||x.replaceAll("_"," ")));
+    if(events.includes("baseline"))names.push("Initial baseline");
+    if(!names.length&&item.previous_spread!=null)names.push(classify(item)==="STRENGTHENING"?"Divergence strengthening":"Divergence weakening");
+    return names.join(" · ")||"Score updated";
+  };
   root.innerHTML=rows.map(item=>{
     const date=new Date(item.timestamp).toLocaleString("en-SG",{timeZone:"Asia/Singapore",day:"2-digit",month:"short",year:"numeric",hour:"2-digit",minute:"2-digit",hour12:false});
-    const spread=item.spread==null?"N/A":(item.spread>0?"+":"")+Number(item.spread).toFixed(2);
-    const event=(item.events||[]).map(x=>x==="bias_change"?"Bias changed":x==="baseline"?"Initial baseline":x.replaceAll("_"," ")).join(" · ");
-    return '<div class="history-row"><div><b>'+escapeHtml(item.pair)+'</b><small>'+escapeHtml(event)+'</small></div><div><strong>'+escapeHtml(item.bias||"UNVERIFIED")+'</strong><small>Spread '+escapeHtml(spread)+'</small></div><time>'+escapeHtml(date)+' SGT</time></div>';
+    const kind=classify(item), tone=kind==="REVERSAL"?"history-reversal":kind==="THRESHOLD"?"history-threshold":kind==="STRENGTHENING"?"history-strengthening":"history-weakening";
+    return '<div class="history-row history-row-detailed"><div class="history-pair"><b>'+escapeHtml(item.pair)+'</b><small>'+escapeHtml(label(item))+'</small></div><div class="history-change"><strong>'+escapeHtml(fmt(item.previous_spread))+' → '+escapeHtml(fmt(item.spread))+'</strong><small>'+escapeHtml(item.previous_bias||"—")+' → '+escapeHtml(item.bias||"UNVERIFIED")+'</small></div><div class="history-detected"><span class="history-kind '+tone+'">'+escapeHtml(kind)+'</span><time>'+escapeHtml(date)+' SGT</time><small>Detection time</small></div></div>';
   }).join("");
 }
 async function loadPairDivergenceHistory(){
