@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-31T00:48:01.235839+00:00",
+  "generated_at": "2026-12-31T11:49:29.918794+00:00",
   "timezone": "UTC (displayed in SGT)",
   "model": "v8-event-aware-short-term-score",
   "history_window_days": 90,
@@ -30,7 +30,7 @@
   "currencies": [
     {
       "code": "USD",
-      "score": 0.94,
+      "score": 0.65,
       "confidence": "Low",
       "data_status": "Provisional \u00b7 80% model weight covered \u00b7 unemployment latest high-frequency source captured (2026-11) \u00b7 economic-surprise data not connected",
       "country_proxy": "United States",
@@ -43,7 +43,7 @@
       "inflation": 3.6770105083888227,
       "inflation_year": 2026,
       "inflation_period": "2026-11",
-      "gdp_growth": 2.282564492,
+      "gdp_growth": 2.290199389,
       "gdp_growth_year": 2026,
       "gdp_growth_period": "2026-Q3",
       "unemployment": 4.0,
@@ -91,13 +91,13 @@
           "url": "https://www.bls.gov/cpi/"
         },
         "gdp_growth": {
-          "value": 2.282564492,
+          "value": 2.290199389,
           "period": "2026-Q3",
           "year": 2026,
           "history": [
             {
               "period": "2026-Q3",
-              "value": 2.282564492
+              "value": 2.290199389
             },
             {
               "period": "2026-Q2",
@@ -120,7 +120,7 @@
               "value": 2.420614103
             }
           ],
-          "score": 2.01,
+          "score": 0.87,
           "label": "Real GDP growth, year-on-year (%)",
           "source": "OECD",
           "url": "https://data-explorer.oecd.org/"
@@ -155,7 +155,7 @@
               "value": 4.2
             }
           ],
-          "score": 0.75,
+          "score": 0.72,
           "label": "Unemployment rate, seasonally adjusted (%)",
           "source": "OECD",
           "url": "https://data-explorer.oecd.org/"
@@ -173,16 +173,16 @@
       "score_components": {
         "policy_rate_level": 1.3,
         "inflation_vs_target": -1.0,
-        "gdp_growth": 2.01,
-        "employment": 0.75,
+        "gdp_growth": 0.87,
+        "employment": 0.72,
         "economic_surprises": null
       },
       "structural_update_status": "core_data_updated",
       "structural_update_note": "Updated: GDP",
       "structural_update_date": "2026-Q3",
       "structural_update_date_basis": "data period",
-      "previous_structural_score": 0.65,
-      "structural_score_delta": 0.29,
+      "previous_structural_score": 0.94,
+      "structural_score_delta": -0.29,
       "fundamental_trend_score": 2.5,
       "fundamental_trend_status": "Trend from latest dated GDP, unemployment and inflation-vs-target series",
       "fundamental_trend_persistence": "Early \u00b7 needs confirmation",
@@ -191,9 +191,9 @@
       "event_surprise_count": 0,
       "event_score_half_life_hours": 36,
       "last_event_surprise_at": null,
-      "short_term_score": 1.46,
+      "short_term_score": 1.27,
       "short_term_score_components": {
-        "structural": 0.94,
+        "structural": 0.65,
         "recent_macro_trend": 2.5
       },
       "short_term_score_weights": {
@@ -270,7 +270,7 @@
     },
     {
       "code": "EUR",
-      "score": -1.12,
+      "score": -1.07,
       "confidence": "Low",
       "data_status": "Provisional \u00b7 80% model weight covered \u00b7 unemployment latest high-frequency source captured (2026-10) \u00b7 economic-surprise data not connected",
       "country_proxy": "Euro area",
@@ -360,7 +360,7 @@
               "value": 1.382346609
             }
           ],
-          "score": -1.76,
+          "score": -1.53,
           "label": "Real GDP growth, year-on-year (%)",
           "source": "OECD",
           "url": "https://data-explorer.oecd.org/"
@@ -395,7 +395,7 @@
               "value": 6.4
             }
           ],
-          "score": -1.8,
+          "score": -1.84,
           "label": "Unemployment rate, seasonally adjusted (%)",
           "source": "OECD",
           "url": "https://data-explorer.oecd.org/"
@@ -413,16 +413,16 @@
       "score_components": {
         "policy_rate_level": -0.35,
         "inflation_vs_target": -1.14,
-        "gdp_growth": -1.76,
-        "employment": -1.8,
+        "gdp_growth": -1.53,
+        "employment": -1.84,
         "economic_surprises": null
       },
       "structural_update_status": "relative_score_changed",
       "structural_update_note": "Relative score changed after peer-currency data updates",
       "structural_update_date": "2026-12-31",
       "structural_update_date_basis": "snapshot date",
-      "previous_structural_score": -1.07,
-      "structural_score_delta": -0.05,
+      "previous_structural_score": -1.12,
+      "structural_score_delta": 0.05,
       "fundamental_trend_score": 0.83,
       "fundamental_trend_status": "Trend from latest dated GDP, unemployment and inflation-vs-target series",
       "fundamental_trend_persistence": "Mixed \u00b7 losing alignment",
@@ -431,9 +431,9 @@
       "event_surprise_count": 0,
       "event_score_half_life_hours": 36,
       "last_event_surprise_at": null,
-      "short_term_score": -0.47,
+      "short_term_score": -0.44,
       "short_term_score_components": {
-        "structural": -1.12,
+        "structural": -1.07,
         "recent_macro_trend": 0.83
       },
       "short_term_score_weights": {
@@ -508,9 +508,9 @@
     },
     {
       "code": "GBP",
-      "score": 0.38,
+      "score": 0.33,
       "confidence": "Low",
-      "data_status": "Provisional \u00b7 80% model weight covered \u00b7 unemployment latest high-frequency source captured (2026-09) \u00b7 economic-surprise data not connected",
+      "data_status": "Provisional \u00b7 80% model weight covered \u00b7 unemployment latest high-frequency source captured (2026-08) \u00b7 economic-surprise data not connected",
       "country_proxy": "United Kingdom",
       "data_year": 2026,
       "policy_rate": 4.0,
@@ -520,13 +520,13 @@
       "policy_rate_source": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026",
       "inflation": 3.6,
       "inflation_year": 2026,
-      "inflation_period": "2026-11",
-      "gdp_growth": 1.83136887,
+      "inflation_period": "2026-10",
+      "gdp_growth": 1.942205489,
       "gdp_growth_year": 2026,
       "gdp_growth_period": "2026-Q3",
-      "unemployment": 4.7,
+      "unemployment": 4.6,
       "unemployment_year": 2026,
-      "unemployment_period": "2026-09",
+      "unemployment_period": "2026-08",
       "unemployment_source": "OECD",
       "unemployment_source_url": "https://data-explorer.oecd.org/",
       "abs_employment_change_k": null,
@@ -535,13 +535,9 @@
       "metrics": {
         "inflation": {
           "value": 3.6,
-          "period": "2026-11",
+          "period": "2026-10",
           "year": 2026,
           "history": [
-            {
-              "period": "2026-11",
-              "value": 3.6
-            },
             {
               "period": "2026-10",
               "value": 3.6
@@ -561,6 +557,10 @@
             {
               "period": "2026-06",
               "value": 2.6
+            },
+            {
+              "period": "2026-05",
+              "value": 2.8
             }
           ],
           "score": -0.54,
@@ -569,49 +569,45 @@
           "url": "https://data-explorer.oecd.org/"
         },
         "gdp_growth": {
-          "value": 1.83136887,
+          "value": 1.942205489,
           "period": "2026-Q3",
           "year": 2026,
           "history": [
             {
               "period": "2026-Q3",
-              "value": 1.83136887
+              "value": 1.942205489
             },
             {
               "period": "2026-Q2",
-              "value": 1.393512288
+              "value": 1.372599483
             },
             {
               "period": "2026-Q1",
-              "value": 0.910210375
+              "value": 0.842683241
             },
             {
               "period": "2025-Q4",
-              "value": 0.853768803
+              "value": 0.801572732
             },
             {
               "period": "2025-Q3",
-              "value": 1.133606022
+              "value": 1.152854639
             },
             {
               "period": "2025-Q2",
-              "value": 1.116542094
+              "value": 1.142021345
             }
           ],
-          "score": 0.3,
+          "score": 0.04,
           "label": "Real GDP growth, year-on-year (%)",
           "source": "OECD",
           "url": "https://data-explorer.oecd.org/"
         },
         "unemployment": {
-          "value": 4.7,
-          "period": "2026-09",
+          "value": 4.6,
+          "period": "2026-08",
           "year": 2026,
           "history": [
-            {
-              "period": "2026-09",
-              "value": 4.7
-            },
             {
               "period": "2026-08",
               "value": 4.6
@@ -631,9 +627,13 @@
             {
               "period": "2026-04",
               "value": 4.9
+            },
+            {
+              "period": "2026-03",
+              "value": 4.9
             }
           ],
-          "score": 0.06,
+          "score": 0.13,
           "label": "Unemployment rate, seasonally adjusted (%)",
           "source": "OECD",
           "url": "https://data-explorer.oecd.org/"
@@ -651,28 +651,28 @@
       "score_components": {
         "policy_rate_level": 1.06,
         "inflation_vs_target": -0.54,
-        "gdp_growth": 0.3,
-        "employment": 0.06,
+        "gdp_growth": 0.04,
+        "employment": 0.13,
         "economic_surprises": null
       },
       "structural_update_status": "core_data_updated",
       "structural_update_note": "Updated: Inflation, GDP, Employment",
       "structural_update_date": "2026-12-11",
       "structural_update_date_basis": "release date",
-      "previous_structural_score": 0.33,
-      "structural_score_delta": 0.05,
-      "fundamental_trend_score": 0.0,
+      "previous_structural_score": 0.38,
+      "structural_score_delta": -0.05,
+      "fundamental_trend_score": 0.83,
       "fundamental_trend_status": "Trend from latest dated GDP, unemployment and inflation-vs-target series",
-      "fundamental_trend_persistence": "Mixed \u00b7 losing alignment",
-      "fundamental_trend_detail": "gdp growth improving; unemployment deteriorating \u00b7 0/8 recent changes aligned",
+      "fundamental_trend_persistence": "Building \u00b7 repeated trend",
+      "fundamental_trend_detail": "gdp growth improving; unemployment improving; inflation deteriorating \u00b7 5/8 recent changes aligned",
       "event_score": null,
       "event_surprise_count": 0,
       "event_score_half_life_hours": 36,
       "last_event_surprise_at": null,
-      "short_term_score": 0.25,
+      "short_term_score": 0.5,
       "short_term_score_components": {
-        "structural": 0.38,
-        "recent_macro_trend": 0.0
+        "structural": 0.33,
+        "recent_macro_trend": 0.83
       },
       "short_term_score_weights": {
         "structural": 66.7,
@@ -735,10 +735,10 @@
         {
           "key": "unemployment",
           "label": "Employment / unemployment",
-          "release_period": "2026-09",
-          "actual": "4.7%",
-          "previous": "4.6%",
-          "change": 0.1,
+          "release_period": "2026-08",
+          "actual": "4.6%",
+          "previous": "4.7%",
+          "change": -0.1,
           "status": "official_data",
           "url": "https://data-explorer.oecd.org/",
           "source": "OECD",
@@ -748,7 +748,7 @@
     },
     {
       "code": "JPY",
-      "score": 0.2,
+      "score": 0.31,
       "confidence": "Low",
       "data_status": "Provisional \u00b7 80% model weight covered \u00b7 unemployment latest high-frequency source captured (2026-10) \u00b7 economic-surprise data not connected",
       "country_proxy": "Japan",
@@ -838,7 +838,7 @@
               "value": 2.010505436
             }
           ],
-          "score": -2.42,
+          "score": -1.94,
           "label": "Real GDP growth, year-on-year (%)",
           "source": "OECD",
           "url": "https://data-explorer.oecd.org/"
@@ -873,7 +873,7 @@
               "value": 2.5
             }
           ],
-          "score": 2.33,
+          "score": 2.29,
           "label": "Unemployment rate, seasonally adjusted (%)",
           "source": "OECD",
           "url": "https://data-explorer.oecd.org/"
@@ -891,16 +891,16 @@
       "score_components": {
         "policy_rate_level": -1.53,
         "inflation_vs_target": 5.0,
-        "gdp_growth": -2.42,
-        "employment": 2.33,
+        "gdp_growth": -1.94,
+        "employment": 2.29,
         "economic_surprises": null
       },
-      "structural_update_status": "core_data_updated",
-      "structural_update_note": "Updated: Inflation",
-      "structural_update_date": "2026-11",
-      "structural_update_date_basis": "data period",
-      "previous_structural_score": 0.31,
-      "structural_score_delta": -0.11,
+      "structural_update_status": "relative_score_changed",
+      "structural_update_note": "Relative score changed after peer-currency data updates",
+      "structural_update_date": "2026-12-31",
+      "structural_update_date_basis": "snapshot date",
+      "previous_structural_score": 0.2,
+      "structural_score_delta": 0.11,
       "fundamental_trend_score": 0.0,
       "fundamental_trend_status": "Trend from latest dated GDP, unemployment and inflation-vs-target series",
       "fundamental_trend_persistence": "Mixed \u00b7 losing alignment",
@@ -909,9 +909,9 @@
       "event_surprise_count": 0,
       "event_score_half_life_hours": 36,
       "last_event_surprise_at": null,
-      "short_term_score": 0.13,
+      "short_term_score": 0.21,
       "short_term_score_components": {
-        "structural": 0.2,
+        "structural": 0.31,
         "recent_macro_trend": 0.0
       },
       "short_term_score_weights": {
@@ -986,7 +986,7 @@
     },
     {
       "code": "CHF",
-      "score": 0.89,
+      "score": 0.4,
       "confidence": "Low",
       "data_status": "Provisional \u00b7 65% model weight covered \u00b7 unemployment annual fallback \u00b7 stale for short-term analysis (2025) \u00b7 economic-surprise data not connected",
       "country_proxy": "Switzerland",
@@ -1076,7 +1076,7 @@
               "value": 1.80853246
             }
           ],
-          "score": 3.22,
+          "score": 1.62,
           "label": "Real GDP growth, year-on-year (%)",
           "source": "OECD",
           "url": "https://data-explorer.oecd.org/"
@@ -1127,7 +1127,7 @@
       "score_components": {
         "policy_rate_level": -2.71,
         "inflation_vs_target": 5.0,
-        "gdp_growth": 3.22,
+        "gdp_growth": 1.62,
         "employment": null,
         "economic_surprises": null
       },
@@ -1135,8 +1135,8 @@
       "structural_update_note": "Relative score changed after peer-currency data updates",
       "structural_update_date": "2026-12-31",
       "structural_update_date_basis": "snapshot date",
-      "previous_structural_score": 0.4,
-      "structural_score_delta": 0.49,
+      "previous_structural_score": 0.89,
+      "structural_score_delta": -0.49,
       "fundamental_trend_score": 0.0,
       "fundamental_trend_status": "Trend from latest dated GDP, unemployment and inflation-vs-target series",
       "fundamental_trend_persistence": "Mixed \u00b7 losing alignment",
@@ -1145,9 +1145,9 @@
       "event_surprise_count": 0,
       "event_score_half_life_hours": 36,
       "last_event_surprise_at": null,
-      "short_term_score": 0.59,
+      "short_term_score": 0.27,
       "short_term_score_components": {
-        "structural": 0.89,
+        "structural": 0.4,
         "recent_macro_trend": 0.0
       },
       "short_term_score_weights": {
@@ -1222,7 +1222,7 @@
     },
     {
       "code": "CAD",
-      "score": 0.47,
+      "score": -0.05,
       "confidence": "Low",
       "data_status": "Provisional \u00b7 80% model weight covered \u00b7 unemployment latest high-frequency source captured (2026-11) \u00b7 economic-surprise data not connected",
       "country_proxy": "Canada",
@@ -1232,9 +1232,9 @@
       "policy_rate_basis": "BoC overnight rate target",
       "policy_rate_as_of": "2026-12-09",
       "policy_rate_source": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
-      "inflation": 2.35792,
+      "inflation": 3.085299,
       "inflation_year": 2026,
-      "inflation_period": "2026-11",
+      "inflation_period": "2026-10",
       "gdp_growth": 1.622555666,
       "gdp_growth_year": 2026,
       "gdp_growth_period": "2026-Q3",
@@ -1248,14 +1248,10 @@
       "abs_employment_period": null,
       "metrics": {
         "inflation": {
-          "value": 2.35792,
-          "period": "2026-11",
+          "value": 3.085299,
+          "period": "2026-10",
           "year": 2026,
           "history": [
-            {
-              "period": "2026-11",
-              "value": 2.35792
-            },
             {
               "period": "2026-10",
               "value": 3.085299
@@ -1275,9 +1271,13 @@
             {
               "period": "2026-06",
               "value": 2.798054
+            },
+            {
+              "period": "2026-05",
+              "value": 3.225806
             }
           ],
-          "score": 5.0,
+          "score": 2.55,
           "label": "CPI inflation, year-on-year (%)",
           "source": "OECD",
           "url": "https://data-explorer.oecd.org/"
@@ -1312,7 +1312,7 @@
               "value": 2.199263695
             }
           ],
-          "score": -0.49,
+          "score": -0.72,
           "label": "Real GDP growth, year-on-year (%)",
           "source": "OECD",
           "url": "https://data-explorer.oecd.org/"
@@ -1347,7 +1347,7 @@
               "value": 6.5
             }
           ],
-          "score": -1.61,
+          "score": -1.64,
           "label": "Unemployment rate, seasonally adjusted (%)",
           "source": "OECD",
           "url": "https://data-explorer.oecd.org/"
@@ -1364,28 +1364,28 @@
       "errors": [],
       "score_components": {
         "policy_rate_level": -0.12,
-        "inflation_vs_target": 5.0,
-        "gdp_growth": -0.49,
-        "employment": -1.61,
+        "inflation_vs_target": 2.55,
+        "gdp_growth": -0.72,
+        "employment": -1.64,
         "economic_surprises": null
       },
       "structural_update_status": "core_data_updated",
       "structural_update_note": "Updated: Inflation",
-      "structural_update_date": "2026-11",
+      "structural_update_date": "2026-10",
       "structural_update_date_basis": "data period",
-      "previous_structural_score": -0.05,
-      "structural_score_delta": 0.52,
+      "previous_structural_score": 0.47,
+      "structural_score_delta": -0.52,
       "fundamental_trend_score": 2.5,
       "fundamental_trend_status": "Trend from latest dated GDP, unemployment and inflation-vs-target series",
-      "fundamental_trend_persistence": "Early \u00b7 needs confirmation",
-      "fundamental_trend_detail": "gdp growth improving; unemployment improving; inflation improving \u00b7 5/9 recent changes aligned",
+      "fundamental_trend_persistence": "Mixed \u00b7 losing alignment",
+      "fundamental_trend_detail": "gdp growth improving; unemployment improving; inflation improving \u00b7 4/9 recent changes aligned",
       "event_score": null,
       "event_surprise_count": 0,
       "event_score_half_life_hours": 36,
       "last_event_surprise_at": null,
-      "short_term_score": 1.15,
+      "short_term_score": 0.8,
       "short_term_score_components": {
-        "structural": 0.47,
+        "structural": -0.05,
         "recent_macro_trend": 2.5
       },
       "short_term_score_weights": {
@@ -1460,9 +1460,9 @@
     },
     {
       "code": "AUD",
-      "score": 0.94,
+      "score": 0.76,
       "confidence": "Low",
-      "data_status": "Provisional \u00b7 80% model weight covered \u00b7 unemployment latest high-frequency source captured (2026-11) \u00b7 economic-surprise data not connected",
+      "data_status": "Provisional \u00b7 80% model weight covered \u00b7 unemployment latest high-frequency source captured (2026-10) \u00b7 economic-surprise data not connected",
       "country_proxy": "Australia",
       "data_year": 2026,
       "policy_rate": 4.85,
@@ -1476,9 +1476,9 @@
       "gdp_growth": 1.909206319,
       "gdp_growth_year": 2026,
       "gdp_growth_period": "2026-Q3",
-      "unemployment": 4.830832,
+      "unemployment": 4.864832,
       "unemployment_year": 2026,
-      "unemployment_period": "2026-11",
+      "unemployment_period": "2026-10",
       "unemployment_source": "OECD",
       "unemployment_source_url": "https://data-explorer.oecd.org/",
       "abs_employment_change_k": null,
@@ -1550,42 +1550,42 @@
               "value": 2.318967308
             }
           ],
-          "score": 0.6,
+          "score": -0.04,
           "label": "Real GDP growth, year-on-year (%)",
           "source": "OECD",
           "url": "https://data-explorer.oecd.org/"
         },
         "unemployment": {
-          "value": 4.830832,
-          "period": "2026-11",
+          "value": 4.864832,
+          "period": "2026-10",
           "year": 2026,
           "history": [
             {
-              "period": "2026-11",
-              "value": 4.830832
-            },
-            {
               "period": "2026-10",
-              "value": 4.86222
+              "value": 4.864832
             },
             {
               "period": "2026-09",
-              "value": 4.742366
+              "value": 4.741888
             },
             {
               "period": "2026-08",
-              "value": 4.668953
+              "value": 4.669275
             },
             {
               "period": "2026-07",
-              "value": 4.501497
+              "value": 4.501278
             },
             {
               "period": "2026-06",
-              "value": 4.450706
+              "value": 4.453831
+            },
+            {
+              "period": "2026-05",
+              "value": 4.395902
             }
           ],
-          "score": -0.06,
+          "score": -0.13,
           "label": "Unemployment rate, seasonally adjusted (%)",
           "source": "OECD",
           "url": "https://data-explorer.oecd.org/"
@@ -1605,28 +1605,28 @@
       "score_components": {
         "policy_rate_level": 1.86,
         "inflation_vs_target": 0.54,
-        "gdp_growth": 0.6,
-        "employment": -0.06,
+        "gdp_growth": -0.04,
+        "employment": -0.13,
         "economic_surprises": null
       },
       "structural_update_status": "core_data_updated",
       "structural_update_note": "Updated: Employment",
       "structural_update_date": "2026-12-17",
       "structural_update_date_basis": "release date",
-      "previous_structural_score": 0.76,
-      "structural_score_delta": 0.18,
-      "fundamental_trend_score": 0.83,
+      "previous_structural_score": 0.94,
+      "structural_score_delta": -0.18,
+      "fundamental_trend_score": -0.83,
       "fundamental_trend_status": "Trend from latest dated GDP, unemployment and inflation-vs-target series",
-      "fundamental_trend_persistence": "Mixed \u00b7 losing alignment",
-      "fundamental_trend_detail": "gdp growth deteriorating; unemployment improving; inflation improving \u00b7 3/9 recent changes aligned",
+      "fundamental_trend_persistence": "Persistent \u00b7 broadening",
+      "fundamental_trend_detail": "gdp growth deteriorating; unemployment deteriorating; inflation improving \u00b7 7/9 recent changes aligned",
       "event_score": null,
       "event_surprise_count": 0,
       "event_score_half_life_hours": 36,
       "last_event_surprise_at": null,
-      "short_term_score": 0.9,
+      "short_term_score": 0.23,
       "short_term_score_components": {
-        "structural": 0.94,
-        "recent_macro_trend": 0.83
+        "structural": 0.76,
+        "recent_macro_trend": -0.83
       },
       "short_term_score_weights": {
         "structural": 66.7,
@@ -1687,10 +1687,10 @@
         {
           "key": "unemployment",
           "label": "Employment / unemployment",
-          "release_period": "2026-11",
-          "actual": "4.8%",
-          "previous": "4.9%",
-          "change": -0.1,
+          "release_period": "2026-10",
+          "actual": "4.9%",
+          "previous": "4.7%",
+          "change": 0.2,
           "status": "official_data",
           "url": "https://data-explorer.oecd.org/",
           "source": "OECD",
@@ -1700,7 +1700,7 @@
     },
     {
       "code": "NZD",
-      "score": -0.32,
+      "score": 0.23,
       "confidence": "Low",
       "data_status": "Provisional \u00b7 65% model weight covered \u00b7 unemployment annual fallback \u00b7 stale for short-term analysis (2025) \u00b7 economic-surprise data not connected",
       "country_proxy": "New Zealand",
@@ -1713,9 +1713,9 @@
       "inflation": 3.714936,
       "inflation_year": 2026,
       "inflation_period": "2026-Q3",
-      "gdp_growth": 1.672126963,
+      "gdp_growth": 2.550736229,
       "gdp_growth_year": 2026,
-      "gdp_growth_period": "2026-Q3",
+      "gdp_growth_period": "2026-Q2",
       "unemployment": 5.076,
       "unemployment_year": 2025,
       "unemployment_period": "2025",
@@ -1761,36 +1761,36 @@
           "url": "https://data-explorer.oecd.org/"
         },
         "gdp_growth": {
-          "value": 1.672126963,
-          "period": "2026-Q3",
+          "value": 2.550736229,
+          "period": "2026-Q2",
           "year": 2026,
           "history": [
             {
-              "period": "2026-Q3",
-              "value": 1.672126963
-            },
-            {
               "period": "2026-Q2",
-              "value": 2.308232026
+              "value": 2.550736229
             },
             {
               "period": "2026-Q1",
-              "value": 1.316554826
+              "value": 1.667778519
             },
             {
               "period": "2025-Q4",
-              "value": 1.381057332
+              "value": 1.582985058
             },
             {
               "period": "2025-Q3",
-              "value": 1.008523745
+              "value": 1.200469874
             },
             {
               "period": "2025-Q2",
-              "value": -1.110151371
+              "value": -0.858053097
+            },
+            {
+              "period": "2025-Q1",
+              "value": -0.715886191
             }
           ],
-          "score": -0.3,
+          "score": 1.49,
           "label": "Real GDP growth, year-on-year (%)",
           "source": "OECD",
           "url": "https://data-explorer.oecd.org/"
@@ -1841,28 +1841,28 @@
       "score_components": {
         "policy_rate_level": 0.12,
         "inflation_vs_target": -1.23,
-        "gdp_growth": -0.3,
+        "gdp_growth": 1.49,
         "employment": null,
         "economic_surprises": null
       },
       "structural_update_status": "core_data_updated",
       "structural_update_note": "Updated: GDP",
-      "structural_update_date": "2026-Q3",
+      "structural_update_date": "2026-Q2",
       "structural_update_date_basis": "data period",
-      "previous_structural_score": 0.23,
-      "structural_score_delta": -0.55,
-      "fundamental_trend_score": 0.0,
+      "previous_structural_score": -0.32,
+      "structural_score_delta": 0.55,
+      "fundamental_trend_score": 2.5,
       "fundamental_trend_status": "Trend from latest dated GDP, unemployment and inflation-vs-target series",
-      "fundamental_trend_persistence": "Mixed \u00b7 losing alignment",
-      "fundamental_trend_detail": "gdp growth deteriorating; inflation improving \u00b7 0/6 recent changes aligned",
+      "fundamental_trend_persistence": "Persistent \u00b7 broadening",
+      "fundamental_trend_detail": "gdp growth improving; inflation improving \u00b7 5/6 recent changes aligned",
       "event_score": null,
       "event_surprise_count": 0,
       "event_score_half_life_hours": 36,
       "last_event_surprise_at": null,
-      "short_term_score": -0.21,
+      "short_term_score": 0.99,
       "short_term_score_components": {
-        "structural": -0.32,
-        "recent_macro_trend": 0.0
+        "structural": 0.23,
+        "recent_macro_trend": 2.5
       },
       "short_term_score_weights": {
         "structural": 66.7,
@@ -7499,22 +7499,6 @@
       "time": "2026-10-02T15:00:00+00:00",
       "published_at": "2026-10-02T15:00:00+00:00",
       "source": "Federal Reserve",
-      "impact": "Low",
-      "bias": "No clear policy bias",
-      "direction": "Context only",
-      "surprise_score": null,
-      "surprise_raw": null,
-      "surprise_interpretation": "not scored: no reliable directional rule"
-    },
-    {
-      "event_id": "c398676b161da42de99157f7",
-      "currency": "GBP",
-      "title": "Appointment of members of the Enforcement Decision Making Committee (EDMC)",
-      "summary": "Following an external recruitment process, the Bank of England has appointed Carlos Conceicao and Alexander Justham as members of its Enforcement Decision Making Committee, with effect from September 2026.",
-      "url": "https://www.bankofengland.co.uk/news/2026/october/appointment-of-members-of-the-edmc",
-      "time": "2026-10-02T08:00:00+00:00",
-      "published_at": "2026-10-02T08:00:00+00:00",
-      "source": "Bank of England",
       "impact": "Low",
       "bias": "No clear policy bias",
       "direction": "Context only",
@@ -15761,16 +15745,16 @@
       "source": "Yahoo Finance chart",
       "symbol": "EURGBP=X",
       "updated_at": "2026-12-31T00:00:00+00:00",
-      "price": 0.83462,
-      "change_1d_pct": -0.01,
-      "change_5d_pct": -0.202,
-      "change_20d_pct": 0.044,
-      "sma20": 0.83557,
-      "sma50": 0.83559,
-      "rsi14": 50.3,
-      "macd": -0.000227,
-      "macd_signal": -0.000183,
-      "support_20d": 0.83289,
+      "price": 0.83307,
+      "change_1d_pct": -0.195,
+      "change_5d_pct": -0.387,
+      "change_20d_pct": -0.141,
+      "sma20": 0.83549,
+      "sma50": 0.83556,
+      "rsi14": 46.5,
+      "macd": -0.00035,
+      "macd_signal": -0.000208,
+      "support_20d": 0.83283,
       "resistance_20d": 0.84089
     },
     "EUR/AUD": {
@@ -15778,16 +15762,16 @@
       "source": "Yahoo Finance chart",
       "symbol": "EURAUD=X",
       "updated_at": "2026-12-31T00:00:00+00:00",
-      "price": 1.63709,
-      "change_1d_pct": 0.058,
-      "change_5d_pct": -0.494,
-      "change_20d_pct": -0.143,
-      "sma20": 1.64945,
-      "sma50": 1.63238,
-      "rsi14": 41.3,
-      "macd": 0.000667,
-      "macd_signal": 0.004373,
-      "support_20d": 1.6311,
+      "price": 1.63129,
+      "change_1d_pct": -0.296,
+      "change_5d_pct": -0.846,
+      "change_20d_pct": -0.497,
+      "sma20": 1.64916,
+      "sma50": 1.63227,
+      "rsi14": 38.1,
+      "macd": 0.000205,
+      "macd_signal": 0.004281,
+      "support_20d": 1.62871,
       "resistance_20d": 1.67617
     },
     "EUR/NZD": {
@@ -15795,15 +15779,15 @@
       "source": "Yahoo Finance chart",
       "symbol": "EURNZD=X",
       "updated_at": "2026-12-31T00:00:00+00:00",
-      "price": 1.98172,
-      "change_1d_pct": -0.007,
-      "change_5d_pct": -0.201,
-      "change_20d_pct": -1.17,
-      "sma20": 1.99833,
+      "price": 1.98186,
+      "change_1d_pct": 0.001,
+      "change_5d_pct": -0.194,
+      "change_20d_pct": -1.163,
+      "sma20": 1.99834,
       "sma50": 1.99482,
-      "rsi14": 29.8,
-      "macd": -0.004708,
-      "macd_signal": -0.001894,
+      "rsi14": 29.9,
+      "macd": -0.004696,
+      "macd_signal": -0.001892,
       "support_20d": 1.9758,
       "resistance_20d": 2.01525
     },
@@ -15812,16 +15796,16 @@
       "source": "Yahoo Finance chart",
       "symbol": "EURUSD=X",
       "updated_at": "2026-12-31T00:00:00+00:00",
-      "price": 1.06033,
-      "change_1d_pct": -0.244,
-      "change_5d_pct": -0.931,
-      "change_20d_pct": -2.35,
-      "sma20": 1.07466,
-      "sma50": 1.09474,
-      "rsi14": 25.3,
-      "macd": -0.008936,
-      "macd_signal": -0.008834,
-      "support_20d": 1.0597,
+      "price": 1.05899,
+      "change_1d_pct": -0.371,
+      "change_5d_pct": -1.057,
+      "change_20d_pct": -2.474,
+      "sma20": 1.07459,
+      "sma50": 1.09471,
+      "rsi14": 24.8,
+      "macd": -0.009044,
+      "macd_signal": -0.008856,
+      "support_20d": 1.05619,
       "resistance_20d": 1.08944
     },
     "EUR/CAD": {
@@ -15829,16 +15813,16 @@
       "source": "Yahoo Finance chart",
       "symbol": "EURCAD=X",
       "updated_at": "2026-12-31T00:00:00+00:00",
-      "price": 1.52876,
-      "change_1d_pct": -0.157,
-      "change_5d_pct": -0.403,
-      "change_20d_pct": -1.349,
-      "sma20": 1.54238,
-      "sma50": 1.5581,
-      "rsi14": 18.8,
-      "macd": -0.008506,
-      "macd_signal": -0.007761,
-      "support_20d": 1.52763,
+      "price": 1.52685,
+      "change_1d_pct": -0.282,
+      "change_5d_pct": -0.528,
+      "change_20d_pct": -1.472,
+      "sma20": 1.54229,
+      "sma50": 1.55807,
+      "rsi14": 18.0,
+      "macd": -0.008658,
+      "macd_signal": -0.007791,
+      "support_20d": 1.5241,
       "resistance_20d": 1.55652
     },
     "EUR/CHF": {
@@ -15846,15 +15830,15 @@
       "source": "Yahoo Finance chart",
       "symbol": "EURCHF=X",
       "updated_at": "2026-12-31T00:00:00+00:00",
-      "price": 0.92067,
-      "change_1d_pct": -0.177,
-      "change_5d_pct": -0.528,
-      "change_20d_pct": 0.107,
-      "sma20": 0.92653,
-      "sma50": 0.9228,
-      "rsi14": 27.5,
-      "macd": -0.000245,
-      "macd_signal": 0.000746,
+      "price": 0.92214,
+      "change_1d_pct": -0.017,
+      "change_5d_pct": -0.37,
+      "change_20d_pct": 0.266,
+      "sma20": 0.9266,
+      "sma50": 0.92283,
+      "rsi14": 29.7,
+      "macd": -0.000128,
+      "macd_signal": 0.000769,
       "support_20d": 0.9177,
       "resistance_20d": 0.93534
     },
@@ -15863,16 +15847,16 @@
       "source": "Yahoo Finance chart",
       "symbol": "EURJPY=X",
       "updated_at": "2026-12-31T00:00:00+00:00",
-      "price": 172.08501,
-      "change_1d_pct": -0.494,
-      "change_5d_pct": -0.494,
-      "change_20d_pct": -1.383,
-      "sma20": 173.5896,
-      "sma50": 174.93058,
+      "price": 172.061,
+      "change_1d_pct": -0.508,
+      "change_5d_pct": -0.508,
+      "change_20d_pct": -1.397,
+      "sma20": 173.5884,
+      "sma50": 174.9301,
       "rsi14": 27.2,
-      "macd": -0.661363,
-      "macd_signal": -0.648259,
-      "support_20d": 172.02499,
+      "macd": -0.663278,
+      "macd_signal": -0.648642,
+      "support_20d": 171.502,
       "resistance_20d": 175.569
     },
     "GBP/AUD": {
@@ -15880,16 +15864,16 @@
       "source": "Yahoo Finance chart",
       "symbol": "GBPAUD=X",
       "updated_at": "2026-12-31T00:00:00+00:00",
-      "price": 1.9614,
-      "change_1d_pct": 0.079,
-      "change_5d_pct": -0.289,
-      "change_20d_pct": -0.186,
-      "sma20": 1.97388,
-      "sma50": 1.95342,
-      "rsi14": 40.3,
-      "macd": 0.001305,
-      "macd_signal": 0.005626,
-      "support_20d": 1.95503,
+      "price": 1.95794,
+      "change_1d_pct": -0.097,
+      "change_5d_pct": -0.465,
+      "change_20d_pct": -0.362,
+      "sma20": 1.97371,
+      "sma50": 1.95335,
+      "rsi14": 38.3,
+      "macd": 0.001029,
+      "macd_signal": 0.00557,
+      "support_20d": 1.95355,
       "resistance_20d": 1.99903
     },
     "GBP/NZD": {
@@ -15897,15 +15881,15 @@
       "source": "Yahoo Finance chart",
       "symbol": "GBPNZD=X",
       "updated_at": "2026-12-31T00:00:00+00:00",
-      "price": 2.37396,
-      "change_1d_pct": -0.001,
-      "change_5d_pct": -0.015,
-      "change_20d_pct": -1.234,
-      "sma20": 2.39154,
-      "sma50": 2.38724,
-      "rsi14": 33.6,
-      "macd": -0.005068,
-      "macd_signal": -0.001788,
+      "price": 2.3789,
+      "change_1d_pct": 0.207,
+      "change_5d_pct": 0.193,
+      "change_20d_pct": -1.029,
+      "sma20": 2.39178,
+      "sma50": 2.38734,
+      "rsi14": 37.6,
+      "macd": -0.004674,
+      "macd_signal": -0.001709,
       "support_20d": 2.3669,
       "resistance_20d": 2.41663
     },
@@ -15914,16 +15898,16 @@
       "source": "Yahoo Finance chart",
       "symbol": "GBPUSD=X",
       "updated_at": "2026-12-31T00:00:00+00:00",
-      "price": 1.27012,
-      "change_1d_pct": -0.245,
-      "change_5d_pct": -0.754,
-      "change_20d_pct": -2.413,
-      "sma20": 1.28604,
-      "sma50": 1.31004,
-      "rsi14": 17.8,
-      "macd": -0.010375,
-      "macd_signal": -0.010285,
-      "support_20d": 1.26987,
+      "price": 1.27081,
+      "change_1d_pct": -0.191,
+      "change_5d_pct": -0.7,
+      "change_20d_pct": -2.36,
+      "sma20": 1.28607,
+      "sma50": 1.31005,
+      "rsi14": 18.0,
+      "macd": -0.01032,
+      "macd_signal": -0.010274,
+      "support_20d": 1.26629,
       "resistance_20d": 1.30617
     },
     "GBP/CAD": {
@@ -15931,16 +15915,16 @@
       "source": "Yahoo Finance chart",
       "symbol": "GBPCAD=X",
       "updated_at": "2026-12-31T00:00:00+00:00",
-      "price": 1.8316,
-      "change_1d_pct": -0.135,
-      "change_5d_pct": -0.194,
-      "change_20d_pct": -1.395,
-      "sma20": 1.84577,
-      "sma50": 1.86452,
-      "rsi14": 8.8,
-      "macd": -0.009678,
-      "macd_signal": -0.008869,
-      "support_20d": 1.8305,
+      "price": 1.8326,
+      "change_1d_pct": -0.081,
+      "change_5d_pct": -0.139,
+      "change_20d_pct": -1.341,
+      "sma20": 1.84582,
+      "sma50": 1.86454,
+      "rsi14": 9.0,
+      "macd": -0.009599,
+      "macd_signal": -0.008853,
+      "support_20d": 1.82828,
       "resistance_20d": 1.86681
     },
     "GBP/CHF": {
@@ -15948,15 +15932,15 @@
       "source": "Yahoo Finance chart",
       "symbol": "GBPCHF=X",
       "updated_at": "2026-12-31T00:00:00+00:00",
-      "price": 1.10298,
-      "change_1d_pct": -0.156,
-      "change_5d_pct": -0.318,
-      "change_20d_pct": 0.057,
-      "sma20": 1.10873,
-      "sma50": 1.10423,
-      "rsi14": 29.6,
-      "macd": -2e-06,
-      "macd_signal": 0.001129,
+      "price": 1.1069,
+      "change_1d_pct": 0.199,
+      "change_5d_pct": 0.036,
+      "change_20d_pct": 0.413,
+      "sma20": 1.10893,
+      "sma50": 1.10431,
+      "rsi14": 37.3,
+      "macd": 0.000311,
+      "macd_signal": 0.001191,
       "support_20d": 1.09965,
       "resistance_20d": 1.11997
     },
@@ -15965,15 +15949,15 @@
       "source": "Yahoo Finance chart",
       "symbol": "GBPJPY=X",
       "updated_at": "2026-12-31T00:00:00+00:00",
-      "price": 206.16901,
-      "change_1d_pct": -0.487,
-      "change_5d_pct": -0.298,
-      "change_20d_pct": -1.43,
-      "sma20": 207.7333,
-      "sma50": 209.33266,
-      "rsi14": 23.2,
-      "macd": -0.736004,
-      "macd_signal": -0.729571,
+      "price": 206.526,
+      "change_1d_pct": -0.314,
+      "change_5d_pct": -0.125,
+      "change_20d_pct": -1.259,
+      "sma20": 207.75115,
+      "sma50": 209.3398,
+      "rsi14": 24.3,
+      "macd": -0.707525,
+      "macd_signal": -0.723876,
       "support_20d": 205.44099,
       "resistance_20d": 210.569
     },
@@ -15982,15 +15966,15 @@
       "source": "Yahoo Finance chart",
       "symbol": "AUDNZD=X",
       "updated_at": "2026-12-31T00:00:00+00:00",
-      "price": 1.21031,
-      "change_1d_pct": -0.074,
-      "change_5d_pct": 0.281,
-      "change_20d_pct": -0.973,
-      "sma20": 1.21156,
-      "sma50": 1.22216,
-      "rsi14": 45.0,
-      "macd": -0.003423,
-      "macd_signal": -0.004432,
+      "price": 1.21483,
+      "change_1d_pct": 0.299,
+      "change_5d_pct": 0.655,
+      "change_20d_pct": -0.603,
+      "sma20": 1.21178,
+      "sma50": 1.22226,
+      "rsi14": 51.5,
+      "macd": -0.003063,
+      "macd_signal": -0.00436,
       "support_20d": 1.1974,
       "resistance_20d": 1.22942
     },
@@ -15999,15 +15983,15 @@
       "source": "Yahoo Finance chart",
       "symbol": "AUDUSD=X",
       "updated_at": "2026-12-31T00:00:00+00:00",
-      "price": 0.64771,
-      "change_1d_pct": -0.28,
-      "change_5d_pct": -0.433,
-      "change_20d_pct": -2.202,
-      "sma20": 0.65151,
-      "sma50": 0.67087,
-      "rsi14": 35.8,
-      "macd": -0.005789,
-      "macd_signal": -0.007214,
+      "price": 0.64918,
+      "change_1d_pct": -0.054,
+      "change_5d_pct": -0.207,
+      "change_20d_pct": -1.979,
+      "sma20": 0.65158,
+      "sma50": 0.6709,
+      "rsi14": 37.0,
+      "macd": -0.005672,
+      "macd_signal": -0.007191,
       "support_20d": 0.63771,
       "resistance_20d": 0.66388
     },
@@ -16016,15 +16000,15 @@
       "source": "Yahoo Finance chart",
       "symbol": "AUDCAD=X",
       "updated_at": "2026-12-31T00:00:00+00:00",
-      "price": 0.93376,
-      "change_1d_pct": -0.213,
-      "change_5d_pct": 0.092,
-      "change_20d_pct": -1.214,
-      "sma20": 0.93503,
-      "sma50": 0.95468,
-      "rsi14": 37.0,
-      "macd": -0.005622,
-      "macd_signal": -0.0073,
+      "price": 0.93588,
+      "change_1d_pct": 0.014,
+      "change_5d_pct": 0.319,
+      "change_20d_pct": -0.99,
+      "sma20": 0.93514,
+      "sma50": 0.95472,
+      "rsi14": 39.5,
+      "macd": -0.005453,
+      "macd_signal": -0.007266,
       "support_20d": 0.92312,
       "resistance_20d": 0.94654
     },
@@ -16033,15 +16017,15 @@
       "source": "Yahoo Finance chart",
       "symbol": "AUDCHF=X",
       "updated_at": "2026-12-31T00:00:00+00:00",
-      "price": 0.56234,
-      "change_1d_pct": -0.234,
-      "change_5d_pct": -0.041,
-      "change_20d_pct": 0.253,
-      "sma20": 0.56166,
-      "sma50": 0.56535,
-      "rsi14": 47.3,
-      "macd": -0.000414,
-      "macd_signal": -0.001086,
+      "price": 0.56523,
+      "change_1d_pct": 0.279,
+      "change_5d_pct": 0.472,
+      "change_20d_pct": 0.768,
+      "sma20": 0.56181,
+      "sma50": 0.56541,
+      "rsi14": 55.7,
+      "macd": -0.000184,
+      "macd_signal": -0.00104,
       "support_20d": 0.55626,
       "resistance_20d": 0.56618
     },
@@ -16050,15 +16034,15 @@
       "source": "Yahoo Finance chart",
       "symbol": "AUDJPY=X",
       "updated_at": "2026-12-31T00:00:00+00:00",
-      "price": 105.105,
-      "change_1d_pct": -0.552,
-      "change_5d_pct": -0.008,
-      "change_20d_pct": -1.242,
-      "sma20": 105.2325,
-      "sma50": 107.1825,
-      "rsi14": 40.6,
-      "macd": -0.454233,
-      "macd_signal": -0.684969,
+      "price": 105.469,
+      "change_1d_pct": -0.207,
+      "change_5d_pct": 0.339,
+      "change_20d_pct": -0.9,
+      "sma20": 105.2507,
+      "sma50": 107.18978,
+      "rsi14": 43.0,
+      "macd": -0.425196,
+      "macd_signal": -0.679162,
       "support_20d": 103.41,
       "resistance_20d": 106.756
     },
@@ -16067,15 +16051,15 @@
       "source": "Yahoo Finance chart",
       "symbol": "NZDUSD=X",
       "updated_at": "2026-12-31T00:00:00+00:00",
-      "price": 0.53505,
-      "change_1d_pct": -0.224,
-      "change_5d_pct": -0.734,
-      "change_20d_pct": -1.192,
-      "sma20": 0.53772,
-      "sma50": 0.54879,
-      "rsi14": 37.9,
-      "macd": -0.003218,
-      "macd_signal": -0.003926,
+      "price": 0.53427,
+      "change_1d_pct": -0.368,
+      "change_5d_pct": -0.877,
+      "change_20d_pct": -1.334,
+      "sma20": 0.53768,
+      "sma50": 0.54877,
+      "rsi14": 37.1,
+      "macd": -0.003279,
+      "macd_signal": -0.003939,
       "support_20d": 0.53067,
       "resistance_20d": 0.54476
     },
@@ -16084,15 +16068,15 @@
       "source": "Yahoo Finance chart",
       "symbol": "NZDCAD=X",
       "updated_at": "2026-12-31T00:00:00+00:00",
-      "price": 0.77133,
-      "change_1d_pct": -0.174,
-      "change_5d_pct": -0.193,
-      "change_20d_pct": -0.172,
-      "sma20": 0.7716,
-      "sma50": 0.78089,
-      "rsi14": 40.4,
-      "macd": -0.002408,
-      "macd_signal": -0.003147,
+      "price": 0.77025,
+      "change_1d_pct": -0.314,
+      "change_5d_pct": -0.333,
+      "change_20d_pct": -0.312,
+      "sma20": 0.77155,
+      "sma50": 0.78087,
+      "rsi14": 38.9,
+      "macd": -0.002494,
+      "macd_signal": -0.003164,
       "support_20d": 0.7639,
       "resistance_20d": 0.777
     },
@@ -16101,15 +16085,15 @@
       "source": "Yahoo Finance chart",
       "symbol": "NZDCHF=X",
       "updated_at": "2026-12-31T00:00:00+00:00",
-      "price": 0.46449,
-      "change_1d_pct": -0.153,
-      "change_5d_pct": -0.309,
-      "change_20d_pct": 1.3,
-      "sma20": 0.46348,
-      "sma50": 0.46244,
-      "rsi14": 51.8,
-      "macd": 0.000981,
-      "macd_signal": 0.000815,
+      "price": 0.46516,
+      "change_1d_pct": -0.009,
+      "change_5d_pct": -0.165,
+      "change_20d_pct": 1.446,
+      "sma20": 0.46351,
+      "sma50": 0.46246,
+      "rsi14": 54.5,
+      "macd": 0.001034,
+      "macd_signal": 0.000826,
       "support_20d": 0.4571,
       "resistance_20d": 0.4662
     },
@@ -16118,15 +16102,15 @@
       "source": "Yahoo Finance chart",
       "symbol": "NZDJPY=X",
       "updated_at": "2026-12-31T00:00:00+00:00",
-      "price": 86.819,
-      "change_1d_pct": -0.46,
-      "change_5d_pct": -0.295,
-      "change_20d_pct": -0.215,
-      "sma20": 86.84085,
-      "sma50": 87.67442,
-      "rsi14": 42.4,
-      "macd": -0.128428,
-      "macd_signal": -0.244182,
+      "price": 86.798,
+      "change_1d_pct": -0.484,
+      "change_5d_pct": -0.319,
+      "change_20d_pct": -0.239,
+      "sma20": 86.8398,
+      "sma50": 87.674,
+      "rsi14": 42.2,
+      "macd": -0.130103,
+      "macd_signal": -0.244518,
       "support_20d": 85.814,
       "resistance_20d": 87.705
     },
@@ -16152,15 +16136,15 @@
       "source": "Yahoo Finance chart",
       "symbol": "USDCHF=X",
       "updated_at": "2026-12-31T00:00:00+00:00",
-      "price": 0.86852,
-      "change_1d_pct": 0.073,
-      "change_5d_pct": 0.426,
-      "change_20d_pct": 2.536,
-      "sma20": 0.86229,
-      "sma50": 0.84329,
-      "rsi14": 67.0,
-      "macd": 0.006818,
-      "macd_signal": 0.00759,
+      "price": 0.87102,
+      "change_1d_pct": 0.361,
+      "change_5d_pct": 0.715,
+      "change_20d_pct": 2.831,
+      "sma20": 0.86242,
+      "sma50": 0.84334,
+      "rsi14": 68.8,
+      "macd": 0.007018,
+      "macd_signal": 0.00763,
       "support_20d": 0.84724,
       "resistance_20d": 0.87381
     },
@@ -16169,15 +16153,15 @@
       "source": "Yahoo Finance chart",
       "symbol": "USDJPY=X",
       "updated_at": "2026-12-31T00:00:00+00:00",
-      "price": 162.327,
-      "change_1d_pct": -0.251,
-      "change_5d_pct": 0.444,
-      "change_20d_pct": 1.006,
-      "sma20": 161.5466,
-      "sma50": 159.83052,
-      "rsi14": 66.2,
-      "macd": 0.719417,
-      "macd_signal": 0.70846,
+      "price": 162.52,
+      "change_1d_pct": -0.133,
+      "change_5d_pct": 0.564,
+      "change_20d_pct": 1.126,
+      "sma20": 161.55625,
+      "sma50": 159.83438,
+      "rsi14": 69.7,
+      "macd": 0.734814,
+      "macd_signal": 0.711539,
       "support_20d": 160.147,
       "resistance_20d": 162.903
     },
@@ -16186,32 +16170,32 @@
       "source": "Yahoo Finance chart",
       "symbol": "CADCHF=X",
       "updated_at": "2026-12-31T00:00:00+00:00",
-      "price": 0.60215,
-      "change_1d_pct": -0.018,
-      "change_5d_pct": -0.116,
-      "change_20d_pct": 1.475,
-      "sma20": 0.60061,
-      "sma50": 0.59222,
-      "rsi14": 66.4,
-      "macd": 0.003096,
-      "macd_signal": 0.003434,
+      "price": 0.60391,
+      "change_1d_pct": 0.274,
+      "change_5d_pct": 0.176,
+      "change_20d_pct": 1.771,
+      "sma20": 0.6007,
+      "sma50": 0.59226,
+      "rsi14": 70.2,
+      "macd": 0.003237,
+      "macd_signal": 0.003462,
       "support_20d": 0.59365,
-      "resistance_20d": 0.60399
+      "resistance_20d": 0.60481
     },
     "CAD/JPY": {
       "status": "ok",
       "source": "Yahoo Finance chart",
       "symbol": "CADJPY=X",
       "updated_at": "2026-12-31T00:00:00+00:00",
-      "price": 112.555,
-      "change_1d_pct": -0.341,
-      "change_5d_pct": -0.098,
-      "change_20d_pct": -0.035,
-      "sma20": 112.5363,
-      "sma50": 112.26344,
-      "rsi14": 47.3,
-      "macd": 0.190963,
-      "macd_signal": 0.144273,
+      "price": 112.685,
+      "change_1d_pct": -0.226,
+      "change_5d_pct": 0.018,
+      "change_20d_pct": 0.081,
+      "sma20": 112.5428,
+      "sma50": 112.26604,
+      "rsi14": 49.1,
+      "macd": 0.201333,
+      "macd_signal": 0.146347,
       "support_20d": 111.555,
       "resistance_20d": 113.452
     },
@@ -16220,15 +16204,15 @@
       "source": "Yahoo Finance chart",
       "symbol": "CHFJPY=X",
       "updated_at": "2026-12-31T00:00:00+00:00",
-      "price": 186.897,
-      "change_1d_pct": -0.321,
-      "change_5d_pct": 0.038,
-      "change_20d_pct": -1.486,
-      "sma20": 187.33388,
-      "sma50": 189.54841,
-      "rsi14": 37.5,
-      "macd": -0.661782,
-      "macd_signal": -0.850808,
+      "price": 186.56799,
+      "change_1d_pct": -0.496,
+      "change_5d_pct": -0.138,
+      "change_20d_pct": -1.66,
+      "sma20": 187.31743,
+      "sma50": 189.54183,
+      "rsi14": 35.9,
+      "macd": -0.688028,
+      "macd_signal": -0.856058,
       "support_20d": 185.27499,
       "resistance_20d": 189.38547
     }
@@ -16238,15 +16222,15 @@
       "name": "Federal Reserve",
       "url": "https://www.federalreserve.gov/feeds/press_all.xml",
       "status": "ok",
-      "checked_at": "2026-12-31T00:48:01.235839+00:00",
+      "checked_at": "2026-12-31T11:49:29.918794+00:00",
       "dated_releases_in_feed_90d": 20,
-      "new_releases_added": 1
+      "new_releases_added": 0
     },
     {
       "name": "European Central Bank",
       "url": "https://www.ecb.europa.eu/rss/press.html",
       "status": "ok",
-      "checked_at": "2026-12-31T00:48:01.235839+00:00",
+      "checked_at": "2026-12-31T11:49:29.918794+00:00",
       "dated_releases_in_feed_90d": 15,
       "new_releases_added": 0
     },
@@ -16254,15 +16238,15 @@
       "name": "Bank of England",
       "url": "https://www.bankofengland.co.uk/rss/news",
       "status": "ok",
-      "checked_at": "2026-12-31T00:48:01.235839+00:00",
-      "dated_releases_in_feed_90d": 47,
+      "checked_at": "2026-12-31T11:49:29.918794+00:00",
+      "dated_releases_in_feed_90d": 46,
       "new_releases_added": 0
     },
     {
       "name": "Bank of Japan",
       "url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
       "status": "ok",
-      "checked_at": "2026-12-31T00:48:01.235839+00:00",
+      "checked_at": "2026-12-31T11:49:29.918794+00:00",
       "dated_releases_in_feed_90d": 49,
       "new_releases_added": 0
     },
@@ -16270,7 +16254,7 @@
       "name": "Swiss National Bank",
       "url": "https://www.snb.ch/public/en/rss/news",
       "status": "ok",
-      "checked_at": "2026-12-31T00:48:01.235839+00:00",
+      "checked_at": "2026-12-31T11:49:29.918794+00:00",
       "dated_releases_in_feed_90d": 0,
       "new_releases_added": 0
     },
@@ -16278,7 +16262,7 @@
       "name": "Bank of Canada",
       "url": "https://www.bankofcanada.ca/content_type/press-releases/feed/",
       "status": "ok",
-      "checked_at": "2026-12-31T00:48:01.235839+00:00",
+      "checked_at": "2026-12-31T11:49:29.918794+00:00",
       "dated_releases_in_feed_90d": 0,
       "new_releases_added": 0
     },
@@ -16286,7 +16270,7 @@
       "name": "Reserve Bank of Australia",
       "url": "https://www.rba.gov.au/rss/rss-cb-media-releases.xml",
       "status": "ok",
-      "checked_at": "2026-12-31T00:48:01.235839+00:00",
+      "checked_at": "2026-12-31T11:49:29.918794+00:00",
       "dated_releases_in_feed_90d": 0,
       "new_releases_added": 0
     },
@@ -16294,7 +16278,7 @@
       "name": "Reserve Bank of New Zealand",
       "url": "https://www.rbnz.govt.nz/feeds/news",
       "status": "ok",
-      "checked_at": "2026-12-31T00:48:01.235839+00:00",
+      "checked_at": "2026-12-31T11:49:29.918794+00:00",
       "dated_releases_in_feed_90d": 18,
       "new_releases_added": 0
     },
@@ -16302,7 +16286,7 @@
       "name": "Forex Factory Economic Calendar",
       "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.xml",
       "status": "ok",
-      "checked_at": "2026-12-31T00:48:01.235839+00:00",
+      "checked_at": "2026-12-31T11:49:29.918794+00:00",
       "events_in_rolling_window": 19,
       "new_or_updated_events": 19,
       "html_secondary_rows_checked": 0,
@@ -16313,7 +16297,7 @@
       "name": "OECD Monthly Unemployment Rates",
       "url": "https://data-explorer.oecd.org/s/2ai",
       "status": "partial",
-      "checked_at": "2026-12-31T00:48:01.235839+00:00",
+      "checked_at": "2026-12-31T11:49:29.918794+00:00",
       "currencies_covered": [
         "USD",
         "EUR",
@@ -16327,14 +16311,14 @@
       "name": "Australian Bureau of Statistics \u00b7 Labour Force",
       "url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/latest-release",
       "status": "fallback",
-      "checked_at": "2026-12-31T00:48:01.235839+00:00",
-      "reference_period": "2026-11"
+      "checked_at": "2026-12-31T11:49:29.918794+00:00",
+      "reference_period": "2026-10"
     },
     {
       "name": "Official / OECD macro data \u00b7 United States",
       "url": "https://data-explorer.oecd.org/",
       "status": "ok",
-      "checked_at": "2026-12-31T00:48:01.235839+00:00",
+      "checked_at": "2026-12-31T11:49:29.918794+00:00",
       "data_year": 2026,
       "indicators_available": 3,
       "unemployment_period": "2026-11",
@@ -16344,7 +16328,7 @@
       "name": "Official / OECD macro data \u00b7 Euro area",
       "url": "https://data-explorer.oecd.org/",
       "status": "ok",
-      "checked_at": "2026-12-31T00:48:01.235839+00:00",
+      "checked_at": "2026-12-31T11:49:29.918794+00:00",
       "data_year": 2026,
       "indicators_available": 3,
       "unemployment_period": "2026-10",
@@ -16354,17 +16338,17 @@
       "name": "Official / OECD macro data \u00b7 United Kingdom",
       "url": "https://data-explorer.oecd.org/",
       "status": "ok",
-      "checked_at": "2026-12-31T00:48:01.235839+00:00",
+      "checked_at": "2026-12-31T11:49:29.918794+00:00",
       "data_year": 2026,
       "indicators_available": 3,
-      "unemployment_period": "2026-09",
+      "unemployment_period": "2026-08",
       "unemployment_source": "OECD"
     },
     {
       "name": "Official / OECD macro data \u00b7 Japan",
       "url": "https://data-explorer.oecd.org/",
       "status": "ok",
-      "checked_at": "2026-12-31T00:48:01.235839+00:00",
+      "checked_at": "2026-12-31T11:49:29.918794+00:00",
       "data_year": 2026,
       "indicators_available": 3,
       "unemployment_period": "2026-10",
@@ -16374,7 +16358,7 @@
       "name": "Official / OECD macro data \u00b7 Switzerland",
       "url": "https://data-explorer.oecd.org/",
       "status": "partial",
-      "checked_at": "2026-12-31T00:48:01.235839+00:00",
+      "checked_at": "2026-12-31T11:49:29.918794+00:00",
       "data_year": 2025,
       "indicators_available": 3,
       "unemployment_period": "2025",
@@ -16384,7 +16368,7 @@
       "name": "Official / OECD macro data \u00b7 Canada",
       "url": "https://data-explorer.oecd.org/",
       "status": "ok",
-      "checked_at": "2026-12-31T00:48:01.235839+00:00",
+      "checked_at": "2026-12-31T11:49:29.918794+00:00",
       "data_year": 2026,
       "indicators_available": 3,
       "unemployment_period": "2026-11",
@@ -16394,17 +16378,17 @@
       "name": "Official / OECD macro data \u00b7 Australia",
       "url": "https://data-explorer.oecd.org/",
       "status": "ok",
-      "checked_at": "2026-12-31T00:48:01.235839+00:00",
+      "checked_at": "2026-12-31T11:49:29.918794+00:00",
       "data_year": 2026,
       "indicators_available": 3,
-      "unemployment_period": "2026-11",
+      "unemployment_period": "2026-10",
       "unemployment_source": "OECD"
     },
     {
       "name": "Official / OECD macro data \u00b7 New Zealand",
       "url": "https://data-explorer.oecd.org/",
       "status": "partial",
-      "checked_at": "2026-12-31T00:48:01.235839+00:00",
+      "checked_at": "2026-12-31T11:49:29.918794+00:00",
       "data_year": 2025,
       "indicators_available": 3,
       "unemployment_period": "2025",
