@@ -76,6 +76,7 @@
   root.addEventListener("change",e=>{
     if(e.target?.classList?.contains("divergence-currency-check")||e.target?.classList?.contains("divergence-threshold-check")||e.target?.id==="pair-history-type-filter")update();
   });
+  $("divergence-clear-filter")?.addEventListener("click",()=>setTimeout(update,0));
   $("divergence-currency-select-all")?.addEventListener("click",()=>{root.querySelectorAll(".divergence-currency-check").forEach(x=>x.checked=true);update();});
   $("divergence-currency-clear-all")?.addEventListener("click",()=>{root.querySelectorAll(".divergence-currency-check").forEach(x=>x.checked=false);update();});
   const originalRenderPairs=window.renderPairs;
