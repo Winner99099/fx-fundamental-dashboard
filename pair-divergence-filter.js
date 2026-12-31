@@ -46,25 +46,37 @@
     const keys=Object.keys(pairs).filter(pair=>{const [b,q]=pair.split("/");return codes.includes(b)&&codes.includes(q);});
     const type=$("pair-history-type-filter")?.value||"ALL";
     const all=keys.flatMap(pair=>(pairs[pair].history||[]).map(item=>({...item,pair}))).sort((a,b)=>new Date(b.timestamp)-new Date(a.timestamp));
+    const trend=item=>{
+      if(item.previous_spread==null||item.spread==null)return "BASELINE";
+      const prev=Number(item.previous_spread), next=Number(item.spread);
+      if(!Number.isFinite(prev)||!Number.isFinite(next))return "BASELINE";
+      if(prev*next<0)return "REVERSAL";
+      const delta=Math.abs(next)-Math.abs(prev);
+      if(Math.abs(delta)<0.05)return "STABLE";
+      return delta>0?"STRENGTHENING":"WEAKENING";
+    };
     const classify=item=>{
       const e=item.events||[];
       if(e.includes("bias_change"))return "REVERSAL";
       if(e.some(x=>x.endsWith("_crossed")||x.endsWith("_lost")))return "THRESHOLD";
-      if(item.previous_spread!=null&&item.spread!=null){if(Math.abs(Number(item.spread))>Math.abs(Number(item.previous_spread)))return "STRENGTHENING";if(Math.abs(Number(item.spread))<Math.abs(Number(item.previous_spread)))return "WEAKENING";}
-      return "BASELINE";
+      return trend(item);
     };
     const rows=all.filter(x=>type==="ALL"||classify(x)===type).slice(0,keys.length===28?60:100);
     const reversals=all.filter(x=>classify(x)==="REVERSAL").length;
     const thresholdEvents=all.filter(x=>(x.events||[]).some(e=>e==="threshold_2_crossed"||e==="threshold_2_lost")).length;
-    if(status)status.textContent=data?"TRACKING SINCE "+(data.generated_at?new Date(data.generated_at).toLocaleDateString("en-SG",{timeZone:"Asia/Singapore",day:"2-digit",month:"short",year:"numeric"}):"—"):"HISTORY UNAVAILABLE";
+    const timestamps=Object.values(pairs).flatMap(p=>(p.history||[]).map(x=>new Date(x.timestamp).getTime())).filter(Number.isFinite);
+    const firstRecorded=timestamps.length?new Date(Math.min(...timestamps)):null;
+    if(status)status.textContent=data?"TRACKING SINCE "+(firstRecorded?firstRecorded.toLocaleDateString("en-SG",{timeZone:"Asia/Singapore",day:"2-digit",month:"short",year:"numeric"}):"—"):"HISTORY UNAVAILABLE";
     if(summary)summary.innerHTML='<div class="history-stat"><b>'+all.length+'</b><small>Recorded changes</small></div><div class="history-stat"><b>'+reversals+'</b><small>Bias changes</small></div><div class="history-stat"><b>'+thresholdEvents+'</b><small>±2 threshold events</small></div>';
     if(!rows.length){target.innerHTML='<div class="empty">No changes match the selected currencies and change type.</div>';return;}
     const fmt=v=>v==null?"—":(Number(v)>0?"+":"")+Number(v).toFixed(2);
     target.innerHTML=rows.map(item=>{
       const date=new Date(item.timestamp).toLocaleString("en-SG",{timeZone:"Asia/Singapore",day:"2-digit",month:"short",year:"numeric",hour:"2-digit",minute:"2-digit",hour12:false});
-      const kind=classify(item), tone=kind==="REVERSAL"?"history-reversal":kind==="THRESHOLD"?"history-threshold":kind==="STRENGTHENING"?"history-strengthening":"history-weakening";
+      const kind=classify(item), direction=trend(item);
+      const tone=kind==="REVERSAL"?"history-reversal":kind==="THRESHOLD"?"history-threshold":direction==="STRENGTHENING"?"history-strengthening":direction==="WEAKENING"?"history-weakening":"history-stable";
+      const trendLabel=({STRENGTHENING:"Divergence strengthening",WEAKENING:"Divergence weakening",STABLE:"Divergence stable",REVERSAL:"Directional reversal",BASELINE:"Baseline"})[direction];
       const labels=(item.events||[]).map(e=>({bias_change:"Bias changed",threshold_1_crossed:"Crossed ±1",threshold_1_lost:"Lost ±1",threshold_2_crossed:"Crossed ±2",threshold_2_lost:"Lost ±2",baseline:"Initial baseline"}[e]||e.replaceAll("_"," "))).join(" · ");
-      return '<div class="history-row history-row-detailed"><div class="history-pair"><b>'+item.pair+'</b><small>'+labels+'</small></div><div class="history-change"><strong>'+fmt(item.previous_spread)+' → '+fmt(item.spread)+'</strong><small>'+(item.previous_bias||"—")+' → '+(item.bias||"UNVERIFIED")+'</small></div><div class="history-detected"><span class="history-kind '+tone+'">'+kind+'</span><time>'+date+' SGT</time><small>Detection time</small></div></div>';
+      return '<div class="history-row history-row-detailed"><div class="history-pair"><b>'+item.pair+'</b><small>'+labels+'</small></div><div class="history-change"><strong>'+fmt(item.previous_spread)+' → '+fmt(item.spread)+'</strong><small>'+(item.previous_bias||"—")+' → '+(item.bias||"UNVERIFIED")+'</small></div><div class="history-detected"><span class="history-kind '+tone+'">'+kind+'</span><span class="history-kind '+tone+'">'+trendLabel+'</span><time>'+date+' SGT</time><small>Detection time</small></div></div>';
     }).join("");
   };
 
